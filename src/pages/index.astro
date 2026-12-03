@@ -297,11 +297,21 @@ const competences = [
     <div class="wrap">
       <h2>Mon parcours</h2>
       <hr class="accent" />
-      <p class="intro">
-        Ingénieure de formation (master de mécanique, Université Bordeaux I), je conduis depuis plus de vingt ans des
-        projets dans l'énergie, l'industrie et le numérique. Black Belt en Lean management, j'aide les organisations à
-        clarifier leurs processus et à faire vivre l'amélioration continue, avec les personnes qui y travaillent.
-      </p>
+      <div class="presentation">
+        <img
+          class="portrait"
+          src={url('/portrait-karine.jpg')}
+          alt="Portrait de Karine Renouil, souriante"
+          width="480"
+          height="480"
+          loading="lazy"
+        />
+        <p class="intro">
+          Ingénieure de formation (master de mécanique, Université Bordeaux I), je conduis depuis plus de vingt ans des
+          projets dans l'énergie, l'industrie et le numérique. Black Belt en Lean management, j'aide les organisations à
+          clarifier leurs processus et à faire vivre l'amélioration continue, avec les personnes qui y travaillent.
+        </p>
+      </div>
       <ol class="frise">
         {
           parcours.map((p) => (
@@ -738,6 +748,25 @@ const competences = [
   }
 
   /* Parcours */
+  .presentation {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem 2rem;
+    margin-bottom: 2rem;
+  }
+  .presentation .intro {
+    flex: 1 1 320px;
+    margin: 0;
+  }
+  .portrait {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--color-accent);
+    flex: none;
+  }
   .frise {
     list-style: none;
     margin: 0;
