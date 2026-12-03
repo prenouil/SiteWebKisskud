@@ -20,7 +20,7 @@ const pointsDeDepart = [
   {
     id: 'o-audit',
     etiquette: 'Pour commencer',
-    titre: 'Audit de la performance humaine et organisationnelle',
+    titre: "État des lieux de l'organisation et des équipes",
     besoin: "J'ai besoin d'un état des lieux de mon service",
     description:
       "Un état des lieux d'un premier service : comment les personnes et l'organisation fonctionnent aujourd'hui.",
@@ -41,25 +41,21 @@ const pointsDeDepart = [
     description: "Sortir du mode pompier et reprendre la main sur l'activité, avec vos équipes.",
     resultat: 'retrouver une organisation maîtrisée.',
   },
+];
+
+const accompagnements = [
   {
     id: 'o-durable',
     titre: 'Amélioration durable',
-    besoin: 'Je veux que mon service fonctionne mieux',
-    description: 'Ancrer de bonnes pratiques dans le quotidien pour que les progrès tiennent dans le temps.',
-    resultat: 'installer une dynamique de performance.',
+    description:
+      'Ancrer de bonnes pratiques dans le quotidien, avec vos équipes, pour que les progrès tiennent dans le temps.',
   },
   {
     id: 'o-besoin',
     titre: 'Expression et formalisation du besoin',
-    besoin: "Je n'arrive pas à me faire comprendre de mon prestataire",
     description:
       'Clarifier ce dont vous avez vraiment besoin, et vous orienter vers le bon professionnel : expert technique, industriel, psychologue…',
-    resultat:
-      "un besoin explicite, compris des deux parties, avec un point d'entrée ou un cahier des charges formalisé.",
   },
-];
-
-const accompagnements = [
   {
     titre: "Définition d'un processus de service",
     description:
@@ -67,7 +63,6 @@ const accompagnements = [
     details: [
       ['Outils', 'SIPOC, carte de flux, répartition des rôles.'],
       ['Livrable', 'le processus cible et la liste des prérequis (ressources, formation, procédures).'],
-      ['Exemple', "la migration d'applicatifs vers le cloud dans une DSI."],
     ],
   },
   {
@@ -89,7 +84,7 @@ const accompagnements = [
     description:
       'Des interventions à distance sur des formats courts, par exemple une demi-heure pour recadrer une situation.',
   },
-] as { titre: string; description: string; details?: string[][] }[];
+] as { id?: string; titre: string; description: string; details?: string[][] }[];
 ---
 
 <BaseLayout>
@@ -207,7 +202,7 @@ const accompagnements = [
       <div class="liste">
         {
           accompagnements.map((a) => (
-            <details class="offre">
+            <details class="offre" id={a.id}>
               <summary>{a.titre}</summary>
               <div class="corps">
                 <p>{a.description}</p>
@@ -227,21 +222,6 @@ const accompagnements = [
             </details>
           ))
         }
-      </div>
-
-      <h3 class="groupe">Les contenus pédagogiques</h3>
-      <div class="liste">
-        <details class="offre">
-          <summary>
-            Vidéos pédagogiques <span class="etiquette">À venir</span>
-          </summary>
-          <div class="corps">
-            <p>
-              Des vidéos courtes, une notion par vidéo, pour expliquer les concepts et les outils que j'utilise, adaptés aux
-              sociétés de service. Une série s'adressera aussi aux jeunes.
-            </p>
-          </div>
-        </details>
       </div>
 
       <p class="note">Vous ne savez pas quelle offre choisir ? <a href="#contact">Écrivez-moi</a> : on en parle ensemble.</p>
@@ -349,6 +329,7 @@ const accompagnements = [
       if (!el) return;
       document.querySelectorAll('.offre.cible').forEach((o) => o.classList.remove('cible'));
       el.classList.add('cible');
+      if (el instanceof HTMLDetailsElement) el.open = true;
       el.scrollIntoView({ behavior: 'smooth', block: 'start' });
       el.setAttribute('tabindex', '-1');
       el.focus({ preventScroll: true });
