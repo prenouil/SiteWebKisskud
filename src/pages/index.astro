@@ -85,6 +85,59 @@ const accompagnements = [
       'Des interventions à distance sur des formats courts, par exemple une demi-heure pour recadrer une situation.',
   },
 ] as { id?: string; titre: string; description: string; details?: string[][] }[];
+
+/** Parcours (source : profil LinkedIn exporté le 03/12/2026). */
+const parcours = [
+  {
+    periode: 'Depuis 2024',
+    poste: 'Chef de projet organisation · Black Belt Lean',
+    structure: "SIAé – Service industriel de l'aéronautique (DSI)",
+    texte:
+      "Accompagnement au changement et déploiement de l'amélioration continue, clarification des processus, appui à la stratégie et au schéma directeur SI, construction d'indicateurs.",
+  },
+  {
+    periode: '2023 – 2024',
+    poste: 'Chef de projet software',
+    structure: 'Lectra',
+    texte: "Pilotage du développement et de la livraison de solutions logicielles pour l'industrie de la mode.",
+  },
+  {
+    periode: '2019 – 2023',
+    poste: 'Chef de projet Lean management · Black Belt',
+    structure: 'VALOREM',
+    texte:
+      "Mise en place du Lean et des projets d'amélioration continue, chantiers de performance surtout aux interfaces entre services, formation des équipes au niveau Yellow Belt. Domaines : administration, bureau d'études, construction, exploitation et maintenance.",
+  },
+  {
+    periode: '2008 – 2019',
+    poste: "Ingénieure études, chef de projet R&D, chargée d'études marché",
+    structure: 'VALOREM',
+    texte:
+      "Évaluation de la ressource éolienne, projets R&D collaboratifs sur les matériaux de pales d'éolienne (budgets, consortiums, livrables), modèles économiques de l'autoconsommation photovoltaïque.",
+  },
+  {
+    periode: '2006 – 2008',
+    poste: 'Cofondatrice',
+    structure: 'Carpe Ludem',
+    texte: "Création d'une société de jeux en ligne : statuts, gestion de projet, communauté et communication.",
+  },
+  {
+    periode: '2002 – 2006',
+    poste: 'Ingénieure R&D en dynamique des fluides',
+    structure: 'Météo-France',
+    texte:
+      "Animation d'une équipe de 5 personnes, métrologie et analyse de données en veine hydraulique, publications scientifiques.",
+  },
+];
+
+const competences = [
+  'Gestion de projet',
+  'Amélioration continue et qualité',
+  'Conduite du changement',
+  'Clarification des processus',
+  'Analyse de données et indicateurs',
+  "Valorisation de l'innovation",
+];
 ---
 
 <BaseLayout>
@@ -237,6 +290,37 @@ const accompagnements = [
         <li>Les sociétés de service en difficulté, et leurs managers.</li>
         <li>La fonction publique et les administrations.</li>
       </ul>
+    </div>
+  </section>
+
+  <section class="parcours" id="parcours">
+    <div class="wrap">
+      <h2>Mon parcours</h2>
+      <hr class="accent" />
+      <p class="intro">
+        Ingénieure de formation (master de mécanique, Université Bordeaux I), je conduis depuis plus de vingt ans des
+        projets dans l'énergie, l'industrie et le numérique. Black Belt en Lean management, j'aide les organisations à
+        clarifier leurs processus et à faire vivre l'amélioration continue, avec les personnes qui y travaillent.
+      </p>
+      <ol class="frise">
+        {
+          parcours.map((p) => (
+            <li>
+              <span class="periode">{p.periode}</span>
+              <div>
+                <h3>{p.poste}</h3>
+                <p class="structure">{p.structure}</p>
+                <p>{p.texte}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+      <h3 class="groupe">Compétences</h3>
+      <ul class="tags">
+        {competences.map((c) => <li>{c}</li>)}
+      </ul>
+      <p class="note">Langues : français (langue maternelle), anglais (niveau professionnel).</p>
     </div>
   </section>
 
@@ -651,6 +735,68 @@ const accompagnements = [
   }
   .public li {
     margin: 0.4rem 0;
+  }
+
+  /* Parcours */
+  .frise {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-left: 2px solid var(--color-secondary);
+  }
+  .frise li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.2rem 1.5rem;
+    padding: 0 0 1.6rem 1.5rem;
+  }
+  .frise li::before {
+    content: '';
+    position: absolute;
+    left: -7px;
+    top: 0.45rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--color-accent);
+  }
+  @media (min-width: 700px) {
+    .frise li {
+      grid-template-columns: 9rem 1fr;
+    }
+  }
+  .periode {
+    font-weight: 700;
+    color: var(--color-accent-ink);
+    font-size: 0.95rem;
+  }
+  .frise h3 {
+    margin: 0;
+    font-size: 1.1rem;
+  }
+  .frise p {
+    margin: 0.2rem 0 0;
+    font-size: 1rem;
+  }
+  .frise .structure {
+    color: var(--color-primary-light);
+    font-style: italic;
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .tags li {
+    background: #fff;
+    border: 1.5px solid var(--color-secondary);
+    border-radius: 999px;
+    padding: 0.35rem 0.9rem;
+    font-size: 0.95rem;
   }
 
   /* Contact */
