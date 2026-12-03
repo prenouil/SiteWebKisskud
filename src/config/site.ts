@@ -7,11 +7,15 @@
 export const site = {
   name: 'Lumenescit',
   description:
-    'Lumenescit, accompagnement en performance humaine et organisationnelle : faire émerger la clarté de la complexité.',
+    'Lumenescit, conseil en organisation et Lean pour les dirigeants de PME : organisations optimisées, équipes engagées.',
   tagline: 'Faire émerger la clarté de la complexité',
-  mention: 'Accompagnement en performance humaine et organisationnelle',
+  /** Métier écrit en clair (charte V2, 03/12/2026) */
+  metier: 'Conseil en organisation · Lean',
+  mention: 'Organisations optimisées, équipes engagées',
+  /** Phrase d'accroche côté dirigeant (retours sur la carte de visite V1) */
+  promesse: 'Simplifier ce qui vous est complexe : votre entreprise',
   owner: 'Karine RENOUIL',
-  role: 'Consultante en transformation',
+  role: 'Consultante Lean · Black Belt',
   url: 'https://prenouil.github.io/SiteWebKisskud', // À remplacer par le domaine définitif (voir aussi astro.config.mjs)
   locale: 'fr_FR',
   lang: 'fr',
@@ -21,14 +25,14 @@ export const site = {
    */
   booking: 'https://calendar.app.google/Mzmr5a8mUSnGwmiYA' as string,
   contact: {
-    email: 'contact@example.com',
-    phone: '',
+    email: 'karine.renouil.pro@gmail.com',
+    phone: '06 11 32 68 91',
     address: '',
   },
   social: {
     // facebook: 'https://facebook.com/...',
     // instagram: 'https://instagram.com/...',
-    // linkedin: 'https://linkedin.com/...',
+    linkedin: 'https://www.linkedin.com/in/karinerenouil',
   } as Record<string, string>,
 } as const;
 
