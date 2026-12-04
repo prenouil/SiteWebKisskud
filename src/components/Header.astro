@@ -43,18 +43,14 @@ const current = stripBase(Astro.url.pathname);
             </a>
           </li>
         ))}
-        {site.booking && (
-          <li>
-            <a
-              href={site.booking}
-              target="_blank"
-              rel="noopener"
-              class="mt-2 block rounded-md bg-accent px-4 py-2 text-center font-semibold text-accent-ink transition-colors hover:bg-primary hover:text-surface md:mt-0"
-            >
-              Prendre un rendez-vous
-            </a>
-          </li>
-        )}
+        <li>
+          <a
+            href={url('/questionnaire')}
+            class="mt-2 block rounded-md bg-accent px-4 py-2 text-center font-semibold text-accent-ink transition-colors hover:bg-primary hover:text-surface md:mt-0"
+          >
+            Prendre un rendez-vous
+          </a>
+        </li>
       </ul>
     </nav>
   </div>

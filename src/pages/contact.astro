@@ -2,13 +2,15 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Section from '../components/Section.astro';
 import { site } from '../config/site';
+
+const mailR = site.contact.email.split('').reverse().join('');
 ---
 
 <BaseLayout title="Contact" description={`Contactez ${site.name}.`}>
   <Section title="Contact">
     <p class="text-ink/70">Écrivez-nous :</p>
-    <a class="text-primary-light underline" href={`mailto:${site.contact.email}`}>
-      {site.contact.email}
+    <a class="text-primary-light underline" href="#" data-m={mailR}>
+      <span data-mt>{site.contact.email.replace('@', ' (arobase) ')}</span>
     </a>
     <p class="mt-6 text-ink/70">
       Je vous accompagne sur l'organisation et les processus. Je ne suis ni psychologue ni médecin. Si je repère une
