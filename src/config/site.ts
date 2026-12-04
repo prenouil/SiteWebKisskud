@@ -7,11 +7,11 @@
 export const site = {
   name: 'Lumenescit',
   description:
-    'Lumenescit, conseil en organisation et Lean pour les dirigeants de PME : organisations optimisées, équipes engagées.',
+    'Lumenescit, conseil en organisation et Lean pour les dirigeants de PME : organisations efficientes, équipes actrices.',
   tagline: 'Faire émerger la clarté de la complexité',
   /** Métier écrit en clair (charte V2, 03/12/2026) */
   metier: 'Conseil en organisation · Lean',
-  mention: 'Organisations optimisées, équipes engagées',
+  mention: 'Organisations efficientes, équipes actrices',
   /** Phrase d'accroche côté dirigeant (retours sur la carte de visite V1) */
   promesse: 'Simplifier ce qui vous est complexe : votre entreprise',
   owner: 'Karine RENOUIL',
