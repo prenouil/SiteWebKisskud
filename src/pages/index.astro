@@ -157,14 +157,14 @@ const competences = [
       <p class="mention">{site.mention}</p>
       <p class="promesse">{site.promesse}</p>
       <div class="actions">
-        {
-          site.booking && (
-            <a class="btn btn-accent" href={site.booking} target="_blank" rel="noopener">
-              Prendre un rendez-vous
-            </a>
-          )
-        }
-        <a class="btn" href="#offres">Découvrir les offres</a>
+        {site.booking && (
+          <a class="btn btn-accent" href={site.booking} target="_blank" rel="noopener">
+            Prendre un rendez-vous
+          </a>
+        )}
+        <a class="btn" href="#offres">
+          Découvrir les offres
+        </a>
       </div>
     </div>
   </section>
@@ -216,68 +216,64 @@ const competences = [
       <h2>Les offres</h2>
       <hr class="accent" />
       <p class="intro">
-        Choisissez la phrase qui vous ressemble : je vous montre l'offre correspondante. Vous pouvez aussi parcourir toutes
-        les offres ci-dessous.
+        Choisissez la phrase qui vous ressemble : je vous montre l'offre correspondante. Vous pouvez aussi parcourir
+        toutes les offres ci-dessous.
       </p>
       <ul class="besoins" aria-label="Trouver l'offre adaptée à votre situation">
-        {
-          besoins.map((b) => (
-            <li>
-              <button type="button" data-cible={b.cible}>
-                « {b.texte} »
-              </button>
-            </li>
-          ))
-        }
+        {besoins.map((b) => (
+          <li>
+            <button type="button" data-cible={b.cible}>
+              « {b.texte} »
+            </button>
+          </li>
+        ))}
       </ul>
 
       <h3 class="groupe">Les points de départ</h3>
       <div class="cards">
-        {
-          pointsDeDepart.map((o) => (
-            <article class="offre" id={o.id}>
-              {o.etiquette && <span class="etiquette">{o.etiquette}</span>}
-              <h4>{o.titre}</h4>
-              <p class="besoin">« {o.besoin} »</p>
-              <p>{o.description}</p>
-              <p class="resultat">
-                <strong>Résultat :</strong> {o.resultat}
-              </p>
-              <a class="lien" href={mail(o.titre)}>
-                En parler →
-              </a>
-            </article>
-          ))
-        }
+        {pointsDeDepart.map((o) => (
+          <article class="offre" id={o.id}>
+            {o.etiquette && <span class="etiquette">{o.etiquette}</span>}
+            <h4>{o.titre}</h4>
+            <p class="besoin">« {o.besoin} »</p>
+            <p>{o.description}</p>
+            <p class="resultat">
+              <strong>Résultat :</strong> {o.resultat}
+            </p>
+            <a class="lien" href={mail(o.titre)}>
+              En parler →
+            </a>
+          </article>
+        ))}
       </div>
 
       <h3 class="groupe">Les accompagnements</h3>
       <div class="liste">
-        {
-          accompagnements.map((a) => (
-            <details class="offre" id={a.id}>
-              <summary>{a.titre}</summary>
-              <div class="corps">
-                <p>{a.description}</p>
-                {a.details && (
-                  <ul>
-                    {a.details.map(([k, v]) => (
-                      <li>
-                        <strong>{k} :</strong> {v}
-                      </li>
-                    ))}
-                  </ul>
-                )}
-                <a class="lien" href={mail(a.titre)}>
-                  En parler →
-                </a>
-              </div>
-            </details>
-          ))
-        }
+        {accompagnements.map((a) => (
+          <details class="offre" id={a.id}>
+            <summary>{a.titre}</summary>
+            <div class="corps">
+              <p>{a.description}</p>
+              {a.details && (
+                <ul>
+                  {a.details.map(([k, v]) => (
+                    <li>
+                      <strong>{k} :</strong> {v}
+                    </li>
+                  ))}
+                </ul>
+              )}
+              <a class="lien" href={mail(a.titre)}>
+                En parler →
+              </a>
+            </div>
+          </details>
+        ))}
       </div>
 
-      <p class="note">Vous ne savez pas quelle offre choisir ? <a href="#contact">Écrivez-moi</a> : on en parle ensemble.</p>
+      <p class="note">
+        Vous ne savez pas quelle offre choisir ? <a href="#contact">Écrivez-moi</a> : on en parle ensemble.
+      </p>
     </div>
   </section>
 
@@ -309,27 +305,27 @@ const competences = [
         <p class="intro">
           Depuis plus de vingt ans, un même fil rouge : rendre lisible un système complexe. Des écoulements de fluides à
           l'énergie éolienne, puis aux organisations, j'ai piloté des projets, structuré des équipes et décidé des
-          priorités. Titulaire d'un DEA de mécanique (Université Bordeaux I) et Black Belt Lean Management (certifiée XL Formation) depuis 2020, je remets
-          de la clarté dans les processus, avec les personnes qui les font vivre.
+          priorités. Titulaire d'un DEA de mécanique (Université Bordeaux I) et Black Belt Lean Management (certifiée XL
+          Formation) depuis 2020, je remets de la clarté dans les processus, avec les personnes qui les font vivre.
         </p>
       </div>
       <ol class="frise">
-        {
-          parcours.map((p) => (
-            <li>
-              <span class="periode">{p.periode}</span>
-              <div>
-                <h3>{p.poste}</h3>
-                <p class="structure">{p.structure}</p>
-                <p>{p.texte}</p>
-              </div>
-            </li>
-          ))
-        }
+        {parcours.map((p) => (
+          <li>
+            <span class="periode">{p.periode}</span>
+            <div>
+              <h3>{p.poste}</h3>
+              <p class="structure">{p.structure}</p>
+              <p>{p.texte}</p>
+            </div>
+          </li>
+        ))}
       </ol>
       <h3 class="groupe">Compétences</h3>
       <ul class="tags">
-        {competences.map((c) => <li>{c}</li>)}
+        {competences.map((c) => (
+          <li>{c}</li>
+        ))}
       </ul>
       <p class="note">Langues : français (langue maternelle), anglais (niveau professionnel).</p>
     </div>
@@ -358,9 +354,9 @@ const competences = [
                 stroke-width="2"
                 stroke-linecap="round"
                 stroke-linejoin="round"
-                ><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"
-                ></path></svg
               >
+                <path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"></path>
+              </svg>
               <a href={`tel:${site.contact.phone.replace(/\s/g, '')}`}>{site.contact.phone}</a>
             </li>
             <li>
@@ -373,8 +369,11 @@ const competences = [
                 stroke="#1F6F6F"
                 stroke-width="2"
                 stroke-linecap="round"
-                stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg
+                stroke-linejoin="round"
               >
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <path d="m3 7 9 6 9-6"></path>
+              </svg>
               <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
             </li>
             <li>
@@ -388,28 +387,29 @@ const competences = [
                 stroke-width="2"
                 stroke-linecap="round"
                 stroke-linejoin="round"
-                ><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"></path><path
-                  d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"></path></svg
               >
-              {
-                site.social.linkedin ? (
-                  <a href={site.social.linkedin} target="_blank" rel="noopener">linkedin.com/in/karinerenouil</a>
-                ) : (
-                  <span>[linkedin.com/in/…]</span>
-                )
-              }
+                <path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"></path>
+                <path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"></path>
+              </svg>
+              {site.social.linkedin ? (
+                <a href={site.social.linkedin} target="_blank" rel="noopener">
+                  linkedin.com/in/karinerenouil
+                </a>
+              ) : (
+                <span>[linkedin.com/in/…]</span>
+              )}
             </li>
           </ul>
         </div>
         <div class="actions">
-          {
-            site.booking && (
-              <a class="btn btn-accent" href={site.booking} target="_blank" rel="noopener">
-                Prendre un rendez-vous
-              </a>
-            )
-          }
-          <a class="btn" href={`mailto:${site.contact.email}`}>Écrire un message</a>
+          {site.booking && (
+            <a class="btn btn-accent" href={site.booking} target="_blank" rel="noopener">
+              Prendre un rendez-vous
+            </a>
+          )}
+          <a class="btn" href={`mailto:${site.contact.email}`}>
+            Écrire un message
+          </a>
         </div>
       </div>
     </div>
