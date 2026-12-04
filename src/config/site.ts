@@ -8,14 +8,14 @@ export const site = {
   name: 'Lumenescit',
   description:
     'Lumenescit, conseil en organisation et Lean pour les dirigeants de PME : organisations efficientes, équipes actrices.',
-  tagline: 'Faire émerger la clarté de la complexité',
+  tagline: 'Performance durable, travail soutenable',
   /** Métier écrit en clair (charte V2, 03/12/2026) */
   metier: 'Conseil en organisation · Lean',
   mention: 'Organisations efficientes, équipes actrices',
   /** Phrase d'accroche côté dirigeant (retours sur la carte de visite V1) */
   promesse: 'Simplifier ce qui vous est complexe : votre entreprise',
   owner: 'Karine RENOUIL',
-  role: 'Consultante Lean · Black Belt',
+  role: 'Consultante · Black Belt Lean Management',
   url: 'https://prenouil.github.io/SiteWebKisskud', // À remplacer par le domaine définitif (voir aussi astro.config.mjs)
   locale: 'fr_FR',
   lang: 'fr',
