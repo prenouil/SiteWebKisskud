@@ -1,0 +1,676 @@
+---
+/**
+ * Questionnaire BD de prise de contact (décision du 04/12/2026).
+ * Le bouton « Prendre un rendez-vous » mène ici : 3 scènes de la vie d'un dirigeant,
+ * 9 personnages par scène, 1er choix + 2e choix facultatif (Oui / Non).
+ * Le profil calculé n'est PAS montré au visiteur : il est transmis à Karine seulement.
+ * Détail des scènes, du calcul et du code de référence :
+ * doc Claude « Questionnaire BD – profil à la prise de contact ».
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { site } from '../config/site';
+import { url } from '../utils/url';
+
+const mailR = site.contact.email.split('').reverse().join('');
+const endpoint = site.questionnaire.endpoint;
+const booking = site.booking;
+const privacy = url('/confidentialite');
+---
+
+<BaseLayout
+  title="Prendre un rendez-vous"
+  description={`Prendre un premier rendez-vous avec ${site.name} : une minute pour adapter notre premier échange.`}
+>
+  <section class="qz">
+    <div class="qz-wrap">
+      <div id="qz-app" aria-live="polite">
+        <noscript>
+          <p>
+            Pour prendre rendez-vous, écrivez-moi à karine.renouil.pro (arobase) gmail.com
+            {booking && (
+              <>
+                {' '}
+                ou <a href={booking}>choisissez directement un créneau</a>
+              </>
+            )}
+            .
+          </p>
+        </noscript>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline define:vars={{ endpoint, booking, mailR, privacy }}>
+  (function () {
+    var app = document.getElementById('qz-app');
+    if (!app) return;
+    var email = mailR.split('').reverse().join('');
+
+    /* ---------- Contenu : 3 scènes, 27 bulles (types 1 à 9, jamais affichés) ---------- */
+    var scenes = [
+      {
+        titre: 'Lundi 8 h, avant le codir',
+        decor: 'codir',
+        bulles: [
+          [1, "J'ai relevé trois incohérences dans le reporting. On les règle avant d'avancer."],
+          [2, "Je passe d'abord voir la compta, ils ont eu une semaine difficile."],
+          [3, 'Trois décisions à sortir en une heure. Pas une minute de plus.'],
+          [4, 'Encore le même ordre du jour… Où est le vrai sujet ?'],
+          [5, "J'ai lu tous les chiffres hier soir. J'écoute d'abord, je parlerai si c'est utile."],
+          [6, "Qu'est-ce qui peut nous tomber dessus ce trimestre ? Il nous faut un plan B."],
+          [7, "J'ai eu une idée ce matin : on pourrait ouvrir un nouveau marché !"],
+          [8, "Si quelqu'un n'est pas d'accord avec ma décision de vendredi, qu'il me le dise en face."],
+          [9, 'Pourvu que ça se passe bien entre la production et le commercial.'],
+        ],
+      },
+      {
+        titre: 'Un gros client menace de partir',
+        decor: 'client',
+        bulles: [
+          [1, "Où la procédure n'a-t-elle pas été suivie ? On corrige à la source."],
+          [2, "J'appelle le client moi-même, il a besoin qu'on prenne soin de lui."],
+          [3, "Quel impact sur le chiffre d'affaires ? Je veux une solution chiffrée ce soir."],
+          [4, "Il attendait de nous quelque chose qu'on n'a jamais vraiment compris."],
+          [5, "Avant de réagir, je veux comprendre ce qui s'est réellement passé."],
+          [6, "Qui d'autre pourrait partir pour la même raison ?"],
+          [7, "C'est l'occasion de repenser notre offre !"],
+          [8, 'Je prends le dossier. On ne lâche pas ce client.'],
+          [9, 'On va trouver une solution qui convienne à tout le monde.'],
+        ],
+      },
+      {
+        titre: "Le soir, en refermant l'ordinateur",
+        decor: 'soir',
+        bulles: [
+          [1, "La journée aurait pu être mieux gérée. Je note ce qu'il faut améliorer."],
+          [2, "Ai-je été assez présent pour mes équipes aujourd'hui ?"],
+          [3, 'Objectifs tenus. Demain, je présente les résultats au banquier.'],
+          [4, 'Est-ce que ce que je construis me ressemble encore ?'],
+          [5, 'Enfin du calme pour réfléchir.'],
+          [6, "J'espère qu'on a pris la bonne décision. Je relirai le contrat demain."],
+          [7, 'Ce week-end : deux projets à lancer et un voyage à réserver !'],
+          [8, 'On a tenu bon. Personne ne nous marchera dessus.'],
+          [9, 'Quelle journée… Je me pose, sans penser à rien.'],
+        ],
+      },
+    ];
+
+    /* Code de référence (mail) : une lettre par type, table dans le doc Claude. */
+    var LETTRE = { 1: 'R', 2: 'A', 3: 'P', 4: 'U', 5: 'O', 6: 'L', 7: 'E', 8: 'T', 9: 'M' };
+
+    /* ---------- Personnages : 9 visages neutres, tirés au hasard (sans lien avec le type) ---------- */
+    var TRAIT = '#0b4a66';
+    var persos = [
+      { peau: '#f3d2b5', cheveux: 'court', couleur: '#3b2a20', haut: '#1f6f6f', cravate: true },
+      { peau: '#e9c19d', cheveux: 'long', couleur: '#5a3420', haut: '#f5862b', boucles: true },
+      { peau: '#d9a47e', cheveux: 'chauve', couleur: '#2a1d15', haut: '#0b4a66', barbe: true, lunettes: true },
+      { peau: '#f6dcc4', cheveux: 'chignon', couleur: '#b07a3c', haut: '#2a8c8c', lunettes: true },
+      { peau: '#8d5a3b', cheveux: 'frise', couleur: '#1b1311', haut: '#e9dcc5' },
+      { peau: '#f1cfae', cheveux: 'carre', couleur: '#2b2b2b', haut: '#c95f1a', foulard: true },
+      { peau: '#ecc6a4', cheveux: 'gris', couleur: '#b9b4ad', haut: '#46607a', lunettes: true, cravate: true },
+      { peau: '#a86b47', cheveux: 'queue', couleur: '#24170f', haut: '#1f6f6f' },
+      { peau: '#f0c9a6', cheveux: 'meche', couleur: '#7a4a24', haut: '#f5862b' },
+    ];
+
+    function cheveuxSvg(p) {
+      var c = p.couleur;
+      var s = 'stroke="' + TRAIT + '" stroke-width="2.5" stroke-linejoin="round"';
+      switch (p.cheveux) {
+        case 'court':
+          return '<path d="M38 52c0-18 11-27 22-27s22 9 22 27c-6-8-14-11-22-11s-16 3-22 11z" fill="' + c + '" ' + s + '/>';
+        case 'long':
+          return (
+            '<path d="M34 92c-4-22-2-40 4-50 5-10 13-16 22-16s17 6 22 16c6 10 8 28 4 50l-8-4V58c-6-8-12-12-18-12s-12 4-18 12v30z" fill="' +
+            c + '" ' + s + '/>'
+          );
+        case 'chauve':
+          return '<path d="M38 60c0-6 1-10 3-13M82 60c0-6-1-10-3-13" fill="none" ' + s + '/>';
+        case 'chignon':
+          return (
+            '<circle cx="60" cy="22" r="9" fill="' + c + '" ' + s + '/>' +
+            '<path d="M38 54c0-16 10-25 22-25s22 9 22 25c-7-9-14-13-22-13s-15 4-22 13z" fill="' + c + '" ' + s + '/>'
+          );
+        case 'frise':
+          return (
+            '<path d="M36 56c-6-4-4-14 2-16-2-8 6-14 12-11 3-7 13-7 17-1 7-3 14 3 12 10 7 2 8 12 2 17-6-7-15-11-23-11s-17 4-22 12z" fill="' +
+            c + '" ' + s + '/>'
+          );
+        case 'carre':
+          return (
+            '<path d="M36 78V54c0-17 11-27 24-27s24 10 24 27v24h-8V56c-4-6-10-10-16-10s-12 4-16 10v22z" fill="' +
+            c + '" ' + s + '/>'
+          );
+        case 'gris':
+          return '<path d="M37 58c-2-10 2-20 9-25M83 58c2-10-2-20-9-25M46 33c8-6 20-6 28 0" fill="none" stroke="' + c + '" stroke-width="7" stroke-linecap="round"/>';
+        case 'queue':
+          return (
+            '<path d="M80 44c10 4 14 16 10 30-3-8-7-12-12-14z" fill="' + c + '" ' + s + '/>' +
+            '<path d="M38 54c0-17 10-27 22-27s22 10 22 27c-8-8-15-12-22-12s-14 4-22 12z" fill="' + c + '" ' + s + '/>'
+          );
+        case 'meche':
+          return '<path d="M38 54c-2-18 10-30 26-28 10 1 18 9 18 24-10-2-18-8-22-14-4 8-12 14-22 18z" fill="' + c + '" ' + s + '/>';
+      }
+      return '';
+    }
+
+    function avatar(p) {
+      var s = 'stroke="' + TRAIT + '" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"';
+      var o = '<svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">';
+      o += '<circle cx="60" cy="60" r="57" fill="#fbf6ee"/>';
+      if (p.cheveux === 'long') o += cheveuxSvg(p);
+      o += '<path d="M20 116c2-22 18-34 40-34s38 12 40 34z" fill="' + p.haut + '" ' + s + '/>';
+      o += '<path d="M52 80v8c0 4 16 4 16 0v-8" fill="' + p.peau + '" ' + s + '/>';
+      if (p.cravate) o += '<path d="M60 90l-4 6 4 16 4-16z" fill="' + TRAIT + '"/>';
+      if (p.foulard) o += '<path d="M48 88c8 6 16 6 24 0l-4 10c-6 3-10 3-16 0z" fill="#f1e8d9" ' + s + '/>';
+      o += '<ellipse cx="60" cy="58" rx="21" ry="24" fill="' + p.peau + '" ' + s + '/>';
+      if (p.barbe) o += '<path d="M40 62c2 14 10 20 20 20s18-6 20-20c-6 6-12 8-20 8s-14-2-20-8z" fill="' + p.couleur + '" ' + s + '/>';
+      if (p.cheveux !== 'long') o += cheveuxSvg(p);
+      o += '<circle cx="52" cy="58" r="2.4" fill="' + TRAIT + '"/><circle cx="68" cy="58" r="2.4" fill="' + TRAIT + '"/>';
+      o += '<path d="M53 69c4 3 10 3 14 0" fill="none" ' + s + '/>';
+      if (p.lunettes)
+        o += '<circle cx="52" cy="58" r="6.5" fill="none" ' + s + '/><circle cx="68" cy="58" r="6.5" fill="none" ' + s + '/><path d="M58.5 58h3" ' + s + '/>';
+      if (p.boucles) o += '<circle cx="39" cy="68" r="2.5" fill="#f5862b"/><circle cx="81" cy="68" r="2.5" fill="#f5862b"/>';
+      return o + '</svg>';
+    }
+
+    /* ---------- Décors des scènes ---------- */
+    function decor(nom) {
+      var s = 'fill="none" stroke="' + TRAIT + '" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"';
+      var o = '<svg viewBox="0 0 240 90" aria-hidden="true" focusable="false">';
+      if (nom === 'codir') {
+        o += '<circle cx="40" cy="40" r="24" fill="#fbf6ee" ' + s + '/><path d="M40 40V24M40 40l-10 6" ' + s + '/>';
+        o += '<path d="M90 64h120M100 64v18M200 64v18" ' + s + '/><rect x="110" y="40" width="34" height="24" rx="3" fill="#fbf6ee" ' + s + '/>';
+        o += '<path d="M118 50h18M118 56h12" ' + s + '/><path d="M160 64c0-8 6-12 12-12s12 4 12 12" fill="#2a8c8c" ' + s + '/>';
+      } else if (nom === 'client') {
+        o += '<rect x="96" y="10" width="44" height="74" rx="8" fill="#fbf6ee" ' + s + '/><path d="M110 18h16" ' + s + '/>';
+        o += '<path d="M118 32v22" stroke="#f5862b" stroke-width="6" stroke-linecap="round"/><circle cx="118" cy="66" r="3.5" fill="#f5862b"/>';
+        o += '<path d="M70 30l-12-8M66 46H50M70 62l-12 8M166 30l12-8M170 46h16M166 62l12 8" ' + s + '/>';
+      } else {
+        o += '<path d="M200 18a16 16 0 1 0 14 24 13 13 0 0 1-14-24z" fill="#f5862b" ' + s + '/>';
+        o += '<path d="M60 72h120l8 10H52z" fill="#fbf6ee" ' + s + '/><path d="M74 72l6-34h80l6 34" fill="#e9dcc5" ' + s + '/>';
+        o += '<circle cx="30" cy="22" r="2" fill="' + TRAIT + '"/><circle cx="150" cy="14" r="2" fill="' + TRAIT + '"/><circle cx="226" cy="64" r="2" fill="' + TRAIT + '"/>';
+      }
+      return o + '</svg>';
+    }
+
+    /* ---------- État ---------- */
+    var etat = { etape: 'accueil', passe: false, choix: [], ordre: [] };
+
+    function melange(t) {
+      var a = t.slice();
+      for (var i = a.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var x = a[i];
+        a[i] = a[j];
+        a[j] = x;
+      }
+      return a;
+    }
+    function esc(t) {
+      return String(t).replace(/[&<>"]/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+      });
+    }
+    function el(html) {
+      app.innerHTML = html;
+      var h = app.querySelector('h2');
+      if (h) {
+        h.setAttribute('tabindex', '-1');
+        h.focus({ preventScroll: true });
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* ---------- Calcul (2 points / 1 point, confiance) ---------- */
+    function resultat() {
+      if (etat.passe) return { passe: true };
+      var pts = {};
+      var premiers = {};
+      etat.choix.forEach(function (c) {
+        pts[c.p] = (pts[c.p] || 0) + 2;
+        premiers[c.p] = (premiers[c.p] || 0) + 1;
+        if (c.s) pts[c.s] = (pts[c.s] || 0) + 1;
+      });
+      var types = Object.keys(pts).sort(function (a, b) {
+        return pts[b] - pts[a] || (premiers[b] || 0) - (premiers[a] || 0);
+      });
+      var top = types[0];
+      var exaequo = types.filter(function (t) {
+        return pts[t] === pts[top] && (premiers[t] || 0) === (premiers[top] || 0);
+      });
+      var maxPremiers = Math.max.apply(null, Object.keys(premiers).map(function (k) { return premiers[k]; }));
+      var confiance = exaequo.length > 1 ? 1 : maxPremiers >= 3 ? 3 : maxPremiers === 2 ? 2 : 1;
+      return {
+        passe: false,
+        profil: exaequo.join(' ou '),
+        confiance: ['', 'à creuser', 'moyenne', 'forte'][confiance],
+        scores: types.map(function (t) { return t + ' = ' + pts[t] + ' pt'; }).join(', '),
+        choix: etat.choix
+          .map(function (c, i) { return 'Scène ' + (i + 1) + ' : ' + c.p + (c.s ? ' puis ' + c.s : ' (seul : « Non » au 2e choix)'); })
+          .join(' | '),
+        code:
+          exaequo.map(function (t) { return LETTRE[t]; }).join('') +
+          confiance +
+          '-' +
+          types.map(function (t) { return LETTRE[t] + pts[t]; }).join('') +
+          '-' +
+          etat.choix.map(function (c) { return LETTRE[c.p] + (c.s ? LETTRE[c.s] : '0'); }).join('.'),
+      };
+    }
+
+    /* ---------- Écrans ---------- */
+    function accueil() {
+      etat = { etape: 'accueil', passe: false, choix: [], ordre: [] };
+      el(
+        '<h2>Prendre un rendez-vous</h2><hr class="qz-accent">' +
+          '<p class="qz-lead">Avant de choisir un créneau : <strong>1 minute pour adapter notre premier échange.</strong></p>' +
+          '<p>Trois petites scènes de la vie d’un dirigeant. À chaque fois, cliquez sur le personnage qui vous ressemble le plus. Il n’y a ni bonne ni mauvaise réponse.</p>' +
+          '<div class="qz-actions"><button class="btn btn-accent" data-go="commencer">Commencer</button>' +
+          '<button class="qz-lien" data-go="passer">Passer cette étape</button></div>',
+      );
+    }
+
+    function scene(i) {
+      var sc = scenes[i];
+      var ordre = melange(sc.bulles);
+      var visages = melange(persos);
+      etat.etape = 'scene';
+      etat.courante = { i: i, p: null, s: null, attente2: false };
+      var cartes = ordre
+        .map(function (b, k) {
+          return (
+            '<button class="qz-carte" data-type="' + b[0] + '">' +
+            '<span class="qz-bulle">« ' + esc(b[1]) + ' »</span>' +
+            '<span class="qz-visage">' + avatar(visages[k]) + '</span>' +
+            '<span class="qz-badge" aria-hidden="true"></span></button>'
+          );
+        })
+        .join('');
+      el(
+        '<p class="qz-etape">Scène ' + (i + 1) + ' sur 3</p>' +
+          '<h2>' + esc(sc.titre) + '</h2>' +
+          '<div class="qz-decor">' + decor(sc.decor) + '</div>' +
+          '<p class="qz-consigne" id="qz-consigne">Lequel vous ressemble le plus ?</p>' +
+          '<div class="qz-grille">' + cartes + '</div>' +
+          '<div class="qz-suite" id="qz-suite" hidden></div>',
+      );
+    }
+
+    function majScene() {
+      var c = etat.courante;
+      app.querySelectorAll('.qz-carte').forEach(function (b) {
+        var t = Number(b.getAttribute('data-type'));
+        var badge = b.querySelector('.qz-badge');
+        b.classList.toggle('qz-1', t === c.p);
+        b.classList.toggle('qz-2', t === c.s);
+        b.setAttribute('aria-pressed', String(t === c.p || t === c.s));
+        badge.textContent = t === c.p ? '1er choix' : t === c.s ? '2e choix' : '';
+      });
+      var consigne = document.getElementById('qz-consigne');
+      var suite = document.getElementById('qz-suite');
+      if (c.p && !c.attente2 && !c.s) {
+        consigne.textContent = 'Merci.';
+        suite.hidden = false;
+        suite.innerHTML =
+          '<p><strong>Un autre personnage vous ressemble aussi ?</strong></p>' +
+          '<div class="qz-actions"><button class="btn" data-go="oui">Oui</button><button class="btn" data-go="non">Non</button></div>';
+      } else if (c.attente2) {
+        consigne.textContent = 'Cliquez sur le personnage qui vous ressemble ensuite.';
+        suite.hidden = false;
+        suite.innerHTML = '<button class="qz-lien" data-go="non">Finalement, aucun autre</button>';
+      }
+    }
+
+    function finScene() {
+      var c = etat.courante;
+      etat.choix[c.i] = { p: c.p, s: c.s };
+      if (c.i < scenes.length - 1) scene(c.i + 1);
+      else coordonnees();
+    }
+
+    function coordonnees() {
+      etat.etape = 'coordonnees';
+      el(
+        '<h2>Vos coordonnées</h2><hr class="qz-accent">' +
+          '<p>Je vous recontacte pour fixer notre premier échange, ou vous choisissez directement un créneau juste après.</p>' +
+          '<form class="qz-form" id="qz-form" novalidate>' +
+          '<label>Nom et prénom<input name="nom" autocomplete="name" required></label>' +
+          '<label>Entreprise<input name="entreprise" autocomplete="organization"></label>' +
+          '<label>E-mail<input name="email" type="email" autocomplete="email" required></label>' +
+          '<label>Téléphone <span>(facultatif)</span><input name="telephone" type="tel" autocomplete="tel"></label>' +
+          '<label>En quelques mots, votre situation <span>(facultatif)</span><textarea name="message" rows="4"></textarea></label>' +
+          '<p class="qz-note">Vos réponses servent uniquement à préparer notre échange. Voir la <a href="' + privacy + '">politique de confidentialité</a>.</p>' +
+          '<p class="qz-erreur" id="qz-erreur" role="alert"></p>' +
+          '<div class="qz-actions"><button class="btn btn-accent" type="submit">Envoyer</button></div>' +
+          '</form>',
+      );
+      document.getElementById('qz-form').addEventListener('submit', envoyer);
+    }
+
+    function envoyer(e) {
+      e.preventDefault();
+      var f = e.target;
+      var erreur = document.getElementById('qz-erreur');
+      var d = {
+        nom: f.nom.value.trim(),
+        entreprise: f.entreprise.value.trim(),
+        email: f.email.value.trim(),
+        telephone: f.telephone.value.trim(),
+        message: f.message.value.trim(),
+      };
+      if (!d.nom || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) {
+        erreur.textContent = 'Merci d’indiquer votre nom et une adresse e-mail valide.';
+        return;
+      }
+      var r = resultat();
+      if (endpoint) {
+        var donnees = Object.assign({}, d, {
+          _subject: 'Prise de contact Lumenescit – ' + d.nom + (d.entreprise ? ' (' + d.entreprise + ')' : ''),
+          questionnaire: r.passe ? 'Passé (refus)' : 'Rempli',
+          profil: r.passe ? '' : r.profil,
+          confiance: r.passe ? '' : r.confiance,
+          scores: r.passe ? '' : r.scores,
+          choix: r.passe ? '' : r.choix,
+          reference: r.passe ? 'PASSE' : r.code,
+        });
+        fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(donnees),
+        })
+          .then(function (rep) {
+            if (!rep.ok) throw new Error();
+            merci(false);
+          })
+          .catch(function () {
+            erreur.textContent = 'L’envoi n’a pas fonctionné. Vous pouvez m’écrire directement à ' + email + '.';
+          });
+      } else {
+        var corps =
+          'Bonjour,\n\nJe souhaite un premier échange.\n\n' +
+          'Nom : ' + d.nom + '\nEntreprise : ' + d.entreprise + '\nE-mail : ' + d.email + '\nTéléphone : ' + d.telephone +
+          '\n\n' + d.message + '\n\nRéf. : ' + (r.passe ? 'PASSE' : r.code);
+        window.location.href =
+          'mailto:' + email + '?subject=' + encodeURIComponent('Prise de contact – ' + d.nom) + '&body=' + encodeURIComponent(corps);
+        merci(true);
+      }
+    }
+
+    function merci(viaMail) {
+      etat.etape = 'merci';
+      el(
+        '<h2>Merci !</h2><hr class="qz-accent">' +
+          (viaMail
+            ? '<p>Votre messagerie vient de s’ouvrir avec votre message prêt à partir : il ne reste qu’à cliquer sur « Envoyer ».</p>'
+            : '<p>Votre message est bien parti. Je vous réponds rapidement.</p>') +
+          (booking
+            ? '<p>Vous pouvez aussi choisir dès maintenant un créneau pour notre premier échange.</p>' +
+              '<div class="qz-actions"><a class="btn btn-accent" href="' + booking + '" target="_blank" rel="noopener">Choisir un créneau</a></div>'
+            : ''),
+      );
+    }
+
+    /* ---------- Clics ---------- */
+    app.addEventListener('click', function (e) {
+      var go = e.target.closest('[data-go]');
+      var carte = e.target.closest('.qz-carte');
+      if (go) {
+        var a = go.getAttribute('data-go');
+        if (a === 'commencer') scene(0);
+        else if (a === 'passer') {
+          etat.passe = true;
+          coordonnees();
+        } else if (a === 'oui') {
+          etat.courante.attente2 = true;
+          majScene();
+        } else if (a === 'non') finScene();
+        return;
+      }
+      if (carte && etat.etape === 'scene') {
+        var t = Number(carte.getAttribute('data-type'));
+        var c = etat.courante;
+        if (!c.p || (!c.attente2 && !c.s)) {
+          c.p = t;
+          majScene();
+        } else if (c.attente2 && t !== c.p) {
+          c.s = t;
+          c.attente2 = false;
+          majScene();
+          setTimeout(finScene, 500);
+        }
+      }
+    });
+
+    accueil();
+  })();
+</script>
+
+<style is:global>
+  .qz {
+    padding: 3rem 0 4rem;
+    font-size: 1.1rem;
+    line-height: 1.55;
+  }
+  .qz-wrap {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+  }
+  .qz h2 {
+    font-size: 1.8rem;
+    margin: 0 0 0.4rem;
+    color: var(--color-primary);
+    outline: none;
+  }
+  .qz p {
+    margin: 0 0 1rem;
+  }
+  .qz-accent {
+    width: 44px;
+    height: 2px;
+    background: var(--color-accent);
+    border: 0;
+    margin: 0.5rem 0 1.5rem;
+  }
+  .qz-lead {
+    font-size: 1.2rem;
+  }
+  .qz-etape {
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-primary-light);
+  }
+  .qz-decor svg {
+    width: 220px;
+    max-width: 60%;
+    height: auto;
+    display: block;
+    margin: 0.5rem 0 1rem;
+  }
+  .qz-consigne {
+    font-weight: 600;
+  }
+  .qz-grille {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  .qz-carte {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.9rem 0.8rem 0.8rem;
+    background: #fff;
+    border: 2px solid rgba(11, 74, 102, 0.12);
+    border-radius: 14px;
+    cursor: pointer;
+    font: inherit;
+    color: var(--color-ink);
+    text-align: center;
+    transition:
+      border-color 0.15s,
+      transform 0.15s;
+  }
+  .qz-carte:hover {
+    border-color: var(--color-secondary);
+    transform: translateY(-2px);
+  }
+  .qz-carte:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  .qz-bulle {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0.7rem 0.8rem;
+    background: #fbf6ee;
+    border: 2px solid var(--color-primary);
+    border-radius: 16px;
+    font-size: 0.98rem;
+    line-height: 1.35;
+  }
+  .qz-bulle::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -11px;
+    width: 18px;
+    height: 18px;
+    background: #fbf6ee;
+    border-right: 2px solid var(--color-primary);
+    border-bottom: 2px solid var(--color-primary);
+    transform: translateX(-50%) rotate(45deg);
+  }
+  .qz-visage svg {
+    width: 92px;
+    height: 92px;
+    display: block;
+  }
+  .qz-badge:empty {
+    display: none;
+  }
+  .qz-badge {
+    position: absolute;
+    top: -10px;
+    right: -6px;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+  .qz-carte.qz-1 {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgba(245, 134, 43, 0.25);
+  }
+  .qz-carte.qz-1 .qz-badge {
+    background: var(--color-accent);
+    color: var(--color-accent-ink);
+  }
+  .qz-carte.qz-2 {
+    border-color: var(--color-secondary);
+  }
+  .qz-carte.qz-2 .qz-badge {
+    background: var(--color-secondary);
+    color: #fff;
+  }
+  .qz-suite {
+    margin-top: 1.5rem;
+    padding: 1rem 1.2rem;
+    background: #fff;
+    border-left: 4px solid var(--color-accent);
+    border-radius: 8px;
+  }
+  .qz-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  .qz .btn {
+    display: inline-block;
+    background: var(--color-primary);
+    color: #fff;
+    text-decoration: none;
+    padding: 0.75rem 1.6rem;
+    border: 0;
+    border-radius: 999px;
+    font: 600 1rem var(--font-heading);
+    cursor: pointer;
+  }
+  .qz .btn:hover {
+    background: var(--color-primary-light);
+  }
+  .qz .btn-accent {
+    background: var(--color-accent);
+    color: var(--color-accent-ink);
+  }
+  .qz .btn-accent:hover {
+    background: var(--color-primary);
+    color: #fff;
+  }
+  .qz-lien {
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    color: var(--color-primary-light);
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .qz-form {
+    display: grid;
+    gap: 1rem;
+    max-width: 560px;
+  }
+  .qz-form label {
+    display: grid;
+    gap: 0.3rem;
+    font-weight: 600;
+  }
+  .qz-form label span {
+    font-weight: 400;
+    color: var(--color-primary-light);
+  }
+  .qz-form input,
+  .qz-form textarea {
+    font: inherit;
+    font-weight: 400;
+    padding: 0.6rem 0.8rem;
+    border: 1.5px solid rgba(11, 74, 102, 0.3);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--color-ink);
+  }
+  .qz-note {
+    font-size: 0.95rem;
+    color: var(--color-primary-light);
+  }
+  .qz-erreur {
+    color: #a3331a;
+    font-weight: 600;
+  }
+  .qz-erreur:empty {
+    display: none;
+  }
+  @media (max-width: 720px) {
+    .qz-grille {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.7rem;
+    }
+    .qz-bulle {
+      font-size: 0.9rem;
+    }
+    .qz-visage svg {
+      width: 72px;
+      height: 72px;
+    }
+  }
+</style>

@@ -41,5 +41,16 @@ const props = Astro.props;
       <slot />
     </main>
     <Footer />
+    <script is:inline>
+      // E-mail protégé des robots : l'adresse est écrite à l'envers dans le HTML (data-m)
+      document.querySelectorAll('a[data-m]').forEach(function (a) {
+        var m = a.getAttribute('data-m').split('').reverse().join('');
+        var s = a.getAttribute('data-s');
+        a.setAttribute('href', 'mailto:' + m + (s ? '?subject=' + encodeURIComponent(s) : ''));
+        a.querySelectorAll('[data-mt]').forEach(function (t) {
+          t.textContent = m;
+        });
+      });
+    </script>
   </body>
 </html>

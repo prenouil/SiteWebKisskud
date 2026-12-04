@@ -2,3 +2,6 @@
 dist/
 node_modules/
 package-lock.json
+
+# Questionnaire BD : script inline volontairement compact
+src/pages/questionnaire.astro

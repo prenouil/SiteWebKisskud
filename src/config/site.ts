@@ -24,6 +24,14 @@ export const site = {
    * Tant qu'il est vide, les boutons « Prendre un rendez-vous » ne s'affichent pas.
    */
   booking: 'https://calendar.app.google/Mzmr5a8mUSnGwmiYA' as string,
+  /**
+   * Questionnaire BD de prise de contact (page /questionnaire, décision du 04/12/2026).
+   * endpoint : adresse Formspree (ou équivalent) qui reçoit les réponses par e-mail.
+   * Tant qu'il est vide, le questionnaire ouvre un e-mail pré-rempli avec un code de référence.
+   */
+  questionnaire: {
+    endpoint: '' as string,
+  },
   contact: {
     email: 'karine.renouil.pro@gmail.com',
     phone: '06 11 32 68 91',
