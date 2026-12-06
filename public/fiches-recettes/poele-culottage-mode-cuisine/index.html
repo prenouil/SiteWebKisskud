@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Culotter une poêle neuve – mode cuisine</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Version téléphone de MOP-CUIS-001, sur le modèle « Tournedos – mode cuisine ». */
+:root{color-scheme:light dark;--bg:light-dark(#F1E8D9,#0d2431);--card:light-dark(#fff,#123447);--ink:light-dark(#0B4A66,#eaf2f5);--sub:light-dark(#045B62,#8cc9cc);--acc:#FD5203;--line:light-dark(#e3d9c6,#21495e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:640px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:30px;line-height:1.1;margin:6px 0 4px;text-wrap:balance}
+h2{font-size:20px;margin:28px 0 10px}
+h2 span{font-size:14px;font-weight:400;color:var(--sub)}
+h3{font-size:14px;text-transform:uppercase;letter-spacing:.5px;color:var(--sub);margin:14px 0 4px}
+.card{background:var(--card);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+.top{font-size:14px;color:var(--sub);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px;white-space:nowrap}
+.serve{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.serve label{font-weight:700}
+.serve input{font:600 20px 'Source Sans 3',sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--acc);border-radius:8px;padding:6px 10px;min-height:44px}
+.serve small{color:var(--sub);font-size:14px;flex-basis:100%}
+.ing{list-style:none;margin:0;padding:0}
+.ing li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.ing li:last-child{border:0}
+.ing span:last-child{font-weight:700;text-align:right}
+.sq{margin-top:12px;border-left:4px solid var(--acc);padding:10px 14px}
+.sq b{color:var(--acc)}
+.tl{list-style:none;margin:0;padding:0}
+.st{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.st:last-child{border:0}
+.hr{font-size:22px;font-weight:700;color:var(--acc);white-space:nowrap;line-height:1.1}
+.hr small{display:block;font-size:13px;color:var(--sub);font-weight:600}
+.st b{display:block;font-size:18px}
+.st p{margin:4px 0 0}
+.st p b{display:inline;font-size:inherit}
+.who{display:inline-block;font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;margin-top:6px;background:var(--bg);color:var(--sub)}
+.who.e{background:var(--acc);color:#fff}
+.st .lol{font-size:15px;font-style:italic;color:var(--ink);background:var(--bg);border-left:3px solid var(--acc);border-radius:6px;padding:6px 10px;margin-top:8px}
+.st .lol b{display:inline;font-size:13px;font-style:normal;color:var(--acc);margin-right:4px}
+.st.done{opacity:.45}.st.done>div>b{text-decoration:line-through}
+.ck{list-style:none;margin:0;padding:0}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:8px 0;min-height:44px;cursor:pointer}
+.ck input{width:24px;height:24px;accent-color:var(--acc);flex:none;margin-top:1px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+summary{padding:12px 16px;font-weight:700;cursor:pointer;min-height:44px;display:flex;justify-content:space-between;gap:10px}
+details p{margin:0;padding:0 16px 14px}
+.g{font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;white-space:nowrap;align-self:center}
+.g1{background:#d9ecec;color:#045B62}.g2{background:var(--bg);border:1px solid var(--ink)}.g3{background:var(--acc);color:#fff}
+.foot{margin-top:24px;font-size:14px;color:var(--sub);text-align:center}
+.foot button{font:600 15px 'Source Sans 3',sans-serif;background:none;border:1px solid var(--sub);color:var(--sub);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><div class="wrap">
+
+<div class="top">Lumenescit · MOP-CUIS-001 · v1.2</div>
+<h1>Culotter une poêle neuve</h1>
+<div class="facts"><span>1 poêle en acier carbone</span><span>≈ 45 min</span><span>Plaque à induction, sans booster</span></div>
+<div class="card serve"><label for="at">Commencer à</label><input type="time" id="at"><small>Les heures de chaque étape se recalculent. Hotte en marche ou fenêtre ouverte : le culottage fume.</small></div>
+
+<h2>Matières et matériel <span>— à réunir avant de commencer</span></h2>
+<div class="card">
+<h3 style="margin-top:0">Matières</h3>
+<ul class="ing">
+<li><span>Poêle en acier carbone neuve (stable sur la plaque, aimantée)</span><span>1</span></li>
+<li><span>Huile neutre (tournesol, colza, pépins de raisin) — amorçage</span><span>1 cm au fond<br>≈ 30 cl (20 cm) · ≈ 60 cl (28 cm)</span></li>
+<li><span>Huile neutre — chaque couche</span><span>quelques gouttes</span></li>
+<li><span>Épluchures de pommes de terre (ou 2 poignées de gros sel)</span><span>2 à 3 PDT</span></li>
+<li><span>Liquide vaisselle</span><span>quelques gouttes</span></li>
+</ul>
+<h3>Matériel</h3>
+<ul class="ing">
+<li><span>Foyer adapté : poêle 20 cm → foyer 14,5 cm (arrière droit) ; grande poêle à anse → foyer 28 cm (gauche)</span><span>1</span></li>
+<li><span>Éponge, face douce</span><span>1</span></li>
+<li><span>Papier absorbant</span><span>6 à 8 feuilles</span></li>
+<li><span>Spatule en bois</span><span>1</span></li>
+<li><span>Gant ou manique (la queue en acier chauffe)</span><span>1</span></li>
+</ul>
+</div>
+<div class="card sq"><b>Surqualité.</b> Aucune option de surqualité : le déroulé suffit. Pas d'huile d'olive ni de beurre, réservés à la cuisine.</div>
+
+<h2>Déroulement <span>— touchez une étape quand elle est faite</span></h2>
+<div class="card"><ol class="tl" id="tl"></ol></div>
+
+<h2>Points de contrôle</h2>
+<div class="card"><ul class="ck" id="ck"></ul></div>
+
+<h2>Si ça ne va pas</h2>
+<div id="nc"></div>
+<div class="foot"><button id="rs">Tout décocher</button><p>Version complète : fiche A4 MOP-CUIS-001 v1.2 · Entretien après usage : MOP-CUIS-002</p><p>Lumenescit · Faire émerger la clarté de la complexité</p></div>
+
+</div>
+<script>
+{
+const S=[
+ [0,"Décirer","Faire couler l'eau très chaude, verser quelques gouttes de liquide vaisselle sur la face douce de l'éponge, puis laver la poêle pour retirer la cire d'usine. <i>Repère : surface non grasse au toucher.</i>",0,"La poêle arrive cirée comme un parquet de château : on la décire avant de danser dessus."],
+ [3,"Sécher","<b>Sur la plaque à induction.</b> Poser la poêle sur le foyer adapté, puis la sécher 1 à 2 min à puissance moyenne. <i>Repère : plus aucune trace d'eau.</i>",0],
+ [5,"Amorcer aux épluchures","<b>Sur la plaque à induction, puissance moyenne.</b> Verser 1 cm d'huile neutre dans la poêle (≈ 30 cl pour 20 cm, ≈ 60 cl pour 28 cm), ajouter les épluchures de 2 à 3 pommes de terre (ou 2 poignées de gros sel), puis chauffer 10 min en remuant à la spatule en bois et en promenant l'huile jusqu'aux bords. <i>Repère : fond légèrement doré.</i>",1,"Les épluchures de pommes de terre : enfin une carrière après la poubelle."],
+ [15,"Vider et essuyer","Saisir la queue avec le gant, jeter l'huile et les épluchures, puis essuyer la poêle au papier absorbant, sans la laver. <i>Repère : poêle vide, film gras léger.</i>",1],
+ [18,"Couche 1","Verser quelques gouttes d'huile neutre dans la poêle, les étaler au papier absorbant sur toute la surface intérieure, puis essuyer l'excédent avec une feuille propre (aspect presque sec). <b>Sur la plaque à induction</b>, chauffer à puissance moyenne-forte, sans booster, jusqu'au filet de fumée ; maintenir 1 min en inclinant la poêle (gant) pour chauffer les bords, puis laisser tiédir hors du feu.",1],
+ [25,"Couche 2","Comme la couche 1 : quelques gouttes d'huile étalées puis essuyées, chauffe sur la plaque à induction jusqu'au filet de fumée, 1 min en inclinant la poêle, tiédir hors du feu. <i>Repère : teinte plus foncée.</i>",1,"Trois couches fines valent mieux qu'une épaisse : c'est vrai pour la poêle comme pour les excuses."],
+ [32,"Couche 3","Comme la couche 1. Si la teinte n'est pas homogène ensuite, faire une couche 4 de la même façon (7 min de plus : décaler la suite). <i>Repère : brun doré à brun foncé, homogène.</i>",1],
+ [39,"Refroidir et contrôler","Laisser refroidir la poêle, puis toucher la surface. <i>Repère : lisse, sèche, brun doré à brun foncé jusqu'aux bords.</i>",0],
+ [45,"Photo et rangement","Prendre la photo de référence de la poêle culottée (elle sert pour MOP-CUIS-002), noter la date, puis ranger la poêle au sec.",0,"Photo de la poêle culottée : la seule photo de famille où personne ne ferme les yeux."]];
+const C=["Après le séchage : surface non grasse et entièrement sèche","À chaque couche : huile d'aspect presque sec, sans surplus visible","À la fin : surface lisse, brun doré à brun foncé jusqu'aux bords, sèche au toucher"];
+const N=[["Bords plus clairs","g1","Mineure","Incliner la poêle, refaire une couche (huile fine + chauffe jusqu'au filet de fumée)."],
+ ["Surface collante","g1","Mineure","Chauffer sur la plaque à induction jusqu'au filet de fumée ; sinon frotter au gros sel."],
+ ["Fumée épaisse","g1","Mineure","Baisser la puissance d'un cran."],
+ ["Culottage qui s'écaille","g2","Récurrente","Frotter à la paille de fer, refaire les couches, chercher la cause."],
+ ["Poêle qui bascule sur la plaque","g3","Majeure","Arrêter, contacter le vendeur."]];
+const K="mop-cuis-001-mobile-v1.2";let st={};try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const at=document.getElementById('at'),tl=document.getElementById('tl'),ck=document.getElementById('ck');
+const p2=n=>String(n).padStart(2,'0');
+if(!st.at){const d=new Date(Date.now()+5*60000);let m=Math.ceil(d.getMinutes()/5)*5,h=d.getHours();if(m===60){m=0;h=(h+1)%24}st.at=p2(h)+':'+p2(m)}
+at.value=st.at;st.s=st.s||[];st.c=st.c||[];
+function draw(){const[h,m]=at.value.split(':').map(Number);
+ tl.innerHTML=S.map((s,i)=>{let t=((h*60+m+s[0])%1440+1440)%1440;return '<li class="st'+(st.s[i]?' done':'')+'" data-i="'+i+'"><div class="hr">'+p2(Math.floor(t/60))+'h'+p2(t%60)+'<small>T+'+s[0]+'</small></div><div><b>'+s[1]+'</b><p>'+s[2]+'</p><span class="who'+(s[3]?' e':'')+'">'+(s[3]?'Cuisinier avéré conseillé':'Délégable à un novice')+'</span>'+(s[4]?'<p class="lol"><b>Le mot du chef</b>'+s[4]+'</p>':'')+'</div></li>'}).join('');}
+ck.innerHTML=C.map((c,i)=>'<li><label><input type="checkbox" data-i="'+i+'"'+(st.c[i]?' checked':'')+'><span>'+c+'</span></label></li>').join('');
+document.getElementById('nc').innerHTML=N.map(n=>'<details><summary><span>'+n[0]+'</span><span class="g '+n[1]+'">'+n[2]+'</span></summary><p>'+n[3]+'</p></details>').join('');
+tl.addEventListener('click',e=>{const li=e.target.closest('.st');if(!li)return;const i=+li.dataset.i;st.s[i]=!st.s[i];save();draw();});
+ck.addEventListener('change',e=>{st.c[+e.target.dataset.i]=e.target.checked;save();});
+at.addEventListener('change',()=>{if(at.value){st.at=at.value;save();draw();}});
+document.getElementById('rs').addEventListener('click',()=>{st.s=[];st.c=[];save();draw();ck.querySelectorAll('input').forEach(x=>x.checked=false);});
+draw();
+}
+</script>
+</body></html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Infuser de la menthe fraîche du jardin</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page { size:A4; margin:0; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:'Source Sans 3',sans-serif; color:#0B4A66; font-size:9.5pt; line-height:1.3; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.sheet { width:210mm; min-height:296mm; padding:11mm 14mm 9mm; display:flex; flex-direction:column; }
+.head { display:grid; grid-template-columns:28mm 1fr auto; align-items:center; gap:5mm; background:#F1E8D9; border-radius:5px; padding:3mm 6mm; border-bottom:3px solid #0B4A66; }
+.head img { width:28mm; display:block; }
+.name { font-size:18pt; font-weight:700; letter-spacing:.8px; line-height:1.1; }
+.tag { font-size:8.5pt; color:#045B62; max-width:62mm; }
+.head h1 { font-size:14pt; line-height:1.15; margin:0; text-align:right; }
+.acc { color:#FD5203; }
+.cart { display:grid; grid-template-columns:1fr 1fr 1fr; gap:1.5mm 5mm; margin:3mm 0 1mm; font-size:9pt; border-bottom:1px solid #F1E8D9; padding-bottom:2.5mm; }
+b.l, .cart b { display:block; color:#045B62; font-size:7.6pt; text-transform:uppercase; letter-spacing:.6px; }
+.ptitle { display:flex; align-items:center; gap:4mm; border-bottom:3px solid #FD5203; padding-bottom:1.2mm; margin-top:3mm; }
+.ref { background:#0B4A66; color:#fff; font-weight:700; font-size:9pt; padding:1mm 3mm; border-radius:3px; white-space:nowrap; }
+h2 { font-size:14pt; margin:0; flex:1; }
+.pfacts { display:flex; gap:6mm; margin-top:1.5mm; font-size:8.8pt; flex-wrap:wrap; } .pfacts b.l { display:inline; margin-right:1.5mm; }
+.meta { display:grid; grid-template-columns:1fr 1fr 1fr 1.1fr; gap:2.5mm; margin-top:2mm; font-size:8.3pt; line-height:1.25; }
+.meta div, .kpi { background:#F1E8D9; padding:1.6mm 3mm; border-radius:3px; }
+h3 { font-size:8.6pt; text-transform:uppercase; letter-spacing:.8px; color:#045B62; margin:3mm 0 1.2mm; padding-bottom:.6mm; border-bottom:1px solid #F1E8D9; }
+table { width:100%; border-collapse:collapse; font-size:9pt; }
+th { background:#045B62; color:#fff; text-align:left; padding:1mm 2.5mm; font-weight:600; }
+td { padding:.8mm 2.5mm; border-bottom:1px solid #e3d9c6; height:5.6mm; }
+tbody tr:nth-child(even) td { background:#faf6ef; }
+.two { display:grid; grid-template-columns:62mm 1fr; gap:6mm; }
+.band { display:flex; align-items:stretch; gap:1.5mm; }
+.grp { background:#fbf8f2; border:1px solid #e3d9c6; border-radius:4px; padding:1.2mm 1.5mm 1.5mm; }
+.g1 { flex:4.3; } .g2 { flex:2.2; border-color:#045B6255; } .g3 { flex:1.25; border:1.5px solid #FD5203; background:#fff7f2; }
+.gt { font-size:7.2pt; font-weight:700; text-transform:uppercase; letter-spacing:.5px; color:#045B62; margin-bottom:.8mm; }
+.g3 .gt { color:#FD5203; } .gt span { text-transform:none; font-weight:400; letter-spacing:0; }
+.band .row { display:flex; gap:1.5mm; }
+.it { flex:1; text-align:center; font-size:7pt; line-height:1.15; min-width:0; }
+.pic { height:13mm; border:1.2px dashed #045B6288; border-radius:3px; display:flex; align-items:center; justify-content:center; font-size:6.5pt; color:#045B62; cursor:pointer; background:#fff; overflow:hidden; }
+.pic img { max-width:100%; max-height:100%; }
+.pic.has { border:none; background:none; }
+.nm { font-weight:700; font-size:7.4pt; margin-top:.5mm; } .qt { color:#045B62; font-weight:600; } .cr { color:#4d6470; font-style:italic; }
+.arrow { align-self:center; color:#FD5203; font-size:12pt; font-weight:700; }
+.lv { display:inline-block; width:3.8mm; height:3.8mm; vertical-align:-0.8mm; cursor:pointer; }
+.lv svg { width:100%; height:100%; display:block; }
+.lv.E .n, .lv.N .e { display:none; }
+.fbox { position:relative; }
+.lv.fl { position:absolute; top:-1.8mm; right:-1.8mm; }
+.leg { font-size:8.5pt; margin-top:3mm; background:#F1E8D9; border-radius:3px; padding:1.6mm 3mm; display:flex; gap:5mm; align-items:center; flex-wrap:wrap; }
+.leg b { color:#045B62; font-size:7.6pt; text-transform:uppercase; letter-spacing:.6px; }
+.leg .lv { cursor:default; }
+.flow { display:flex; flex-direction:column; align-items:center; position:relative; padding-right:14mm; }
+.pill { background:#0B4A66; color:#fff; border-radius:20px; padding:1.1mm 4mm; font-weight:600; text-align:center; width:44mm; }
+.pill.end { background:#FD5203; }
+.fbox { border:1.4px solid #045B62; border-radius:3px; padding:.7mm 2mm; width:42mm; text-align:center; font-size:8.2pt; }
+.arr { width:0; height:2.6mm; border-left:1.5px solid #0B4A66; position:relative; }
+.arr::after { content:""; position:absolute; left:-4px; bottom:-1px; border:3.5px solid transparent; border-top:5px solid #0B4A66; }
+.dia { width:12.5mm; height:12.5mm; transform:rotate(45deg); background:#F1E8D9; border:1.6px solid #FD5203; display:flex; align-items:center; justify-content:center; margin:2.8mm 0 3mm; }
+.dia > span { transform:rotate(-45deg); font-weight:700; font-size:7.2pt; line-height:1.05; text-align:center; width:16mm; display:block; }
+.lab { font-size:8pt; font-weight:700; color:#045B62; align-self:center; margin-left:8mm; line-height:1; }
+.ko { position:absolute; right:-4mm; bottom:10mm; width:22mm; border:1.4px dashed #FD5203; color:#FD5203; border-radius:3px; padding:1.2mm; font-size:7.8pt; font-weight:600; text-align:center; background:#fff; }
+.ko::before { content:"Non →"; display:block; font-size:7.5pt; }
+ol.steps { margin:0; padding:0; list-style:none; counter-reset:s; }
+ol.steps li { counter-increment:s; position:relative; padding:0 0 1.4mm 8mm; min-height:6mm; }
+ol.steps li::before { content:counter(s); position:absolute; left:0; top:0; width:5.5mm; height:5.5mm; border-radius:50%; background:#045B62; color:#fff; font-weight:700; font-size:8.5pt; text-align:center; line-height:5.5mm; }
+ul.checks { list-style:none; margin:0; padding:0; }
+ul.checks li { padding:.6mm 0; display:flex; gap:3mm; align-items:center; }
+.box { width:3.6mm; height:3.6mm; border:1.5px solid #FD5203; flex:none; }
+.badge { font-size:8pt; font-weight:700; padding:.3mm 2mm; border-radius:8px; white-space:nowrap; }
+.g-min { background:#d9ecec; color:#045B62; } .g-rec { background:#F1E8D9; border:1px solid #0B4A66; } .g-maj { background:#FD5203; color:#fff; }
+.foot { margin-top:auto; padding-top:2mm; display:grid; grid-template-columns:1fr 1fr; gap:5mm; }
+.foot > div { background:#F1E8D9; border-left:3px solid #045B62; border-radius:3px; padding:1.8mm 4mm; }
+.qr { display:flex; gap:3mm; align-items:center; border-left-color:#0B4A66!important; }
+.qrph { width:15mm; height:15mm; flex:none; border:1.5px dashed #045B62; display:flex; align-items:center; justify-content:center; text-align:center; font-size:7pt; color:#045B62; background:#fff; }
+.sig { display:flex; justify-content:space-between; font-size:8pt; color:#0B4A66; margin-top:2mm; }
+.tb { position:sticky; top:0; z-index:10; background:#0B4A66; color:#fff; font-size:13px; padding:8px 14px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+.tb button { background:#FD5203; color:#fff; border:0; border-radius:4px; padding:5px 10px; font:600 12px 'Source Sans 3',sans-serif; cursor:pointer; }
+.tb .s { opacity:.85; }
+.ph { outline:none; border-radius:2px; }
+.ph:hover { background:rgba(253,82,3,.08); }
+.ph:focus { background:rgba(253,82,3,.12); }
+.ph:empty::before { content:"…"; color:#9bb; }
+@media screen { body { background:#e9e4da; } .sheet { background:#fff; margin:18px auto; box-shadow:0 2px 12px rgba(0,0,0,.15); } }
+@media screen and (max-width:800px) { .sheet { width:100%; margin:0; padding:5mm; } .two,.meta,.cart { grid-template-columns:1fr; } .band { flex-direction:column; } .arrow { transform:rotate(90deg); } }
+@media print { .tb { display:none; } .ph:hover,.ph:focus { background:none; } }
+</style></head><body>
+<div class="tb"><b>Mode opératoire – Infuser de la menthe fraîche du jardin</b><span class="s">Cliquez sur un texte pour le modifier. Vos saisies restent enregistrées dans ce navigateur.</span><button id="rst">Revenir à la version d'origine</button></div>
+<div class="sheet">
+<div class="head"><img src="logo_aquarelle.png" alt="Logo Lumenescit"><div><div class="name">Lumenescit</div><div class="tag">Accompagnement en performance humaine et organisationnelle · Mise en action</div></div>
+<h1><span class="ph" contenteditable="true">Modes opératoires</span><br><span class="acc"><span class="ph" contenteditable="true">Cuisine du quotidien</span></span></h1></div>
+<div class="cart">
+ <div><b>Procédure de rattachement</b><span class="ph" contenteditable="true">Aucune : activité autonome du foyer</span></div>
+ <div><b>Pilote</b><span class="ph" contenteditable="true">Karine</span></div>
+ <div><b>Rédaction et validation</b><span class="ph" contenteditable="true">Claude · Karine</span></div>
+ <div><b>Version</b><span class="ph" contenteditable="true">1.1 – 06/12/2026 (versions web A4 et mode cuisine créées ; quantités rappelées dans les gestes ; outil de chauffe précisé)</span></div>
+ <div><b>Prochaine revue</b><span class="ph" contenteditable="true">Après la première préparation</span></div>
+ <div><b>Hors périmètre</b><span class="ph" contenteditable="true">Service en tasse ; menthe séchée ou achetée ; infusion à froid ; autres plantes</span></div>
+</div>
+<div class="ptitle"><span class="ref"><span class="ph" contenteditable="true">MOP-CUIS-009</span></span><h2><span class="ph" contenteditable="true">Infuser de la menthe fraîche du jardin</span></h2></div>
+<div class="pfacts"><span><b class="l">Volume</b><span class="ph" contenteditable="true">1 L, soit 4 tasses de 25 cl</span></span><span><b class="l">Durée</b><span class="ph" contenteditable="true">15 min, dont 5 à 7 min d'infusion</span></span><span><b class="l">Chauffe</b><span class="ph" contenteditable="true">Eau à 90-95 °C, à la bouilloire (ou à la casserole, sur le feu)</span></span></div>
+<div class="meta">
+ <div><b class="l">Objet</b><span class="ph" contenteditable="true">Avoir 1 L d'infusion parfumée et sucrée, prête dans la théière, en 15 min</span></div>
+ <div><b class="l">Fait générateur</b><span class="ph" contenteditable="true">Envie d'une infusion : on part au jardin cueillir la menthe</span></div>
+ <div><b class="l">Ressources matérielles</b><span class="ph" contenteditable="true">Ciseaux ou sécateur, bouilloire (idéalement à thermostat, réglée à 90-95 °C), théière ou pichet de 1 L avec couvercle, cuillère à café</span></div>
+ <div><b class="l">Indicateur</b><span class="ph" contenteditable="true">Goût de menthe net, sans amertume · cible 100 % des préparations</span><b class="l" style="margin-top:1mm">Enregistrement</b><span class="ph" contenteditable="true">Dose de stévia retenue et ajustements, dans le journal « Retours & décisions — Modes opératoires »</span></div>
+</div>
+<h3>Ressources matières et repères visuels</h3>
+<div class="band">
+ <div class="grp g1"><div class="gt">1 · Matières premières <span>(au jardin et au placard)</span></div><div class="row">
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Menthe fraîche du jardin</span></div><div class="qt"><span class="ph" contenteditable="true">1 très grosse poignée, bien tassée</span></div><div class="cr"><span class="ph" contenteditable="true">Pas de feuilles pourries, moisies ou malades (poudre blanche, pustules orange) ; petits trous acceptés ; tiges acceptées</span></div></div>
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Eau</span></div><div class="qt"><span class="ph" contenteditable="true">1 L</span></div><div class="cr"><span class="ph" contenteditable="true">Du robinet ou filtrée, sans odeur</span></div></div>
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Stévia</span></div><div class="qt"><span class="ph" contenteditable="true">1 c. à café</span></div><div class="cr"><span class="ph" contenteditable="true">Stévia de table en granulés (un extrait pur en poudre serait beaucoup trop sucré)</span></div></div>
+ </div></div><div class="arrow">➜</div>
+ <div class="grp g2"><div class="gt">2 · Produits intermédiaires</div><div class="row">
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Menthe rincée</span></div><div class="qt"><span class="ph" contenteditable="true">1 grosse poignée</span></div><div class="cr"><span class="ph" contenteditable="true">Ni terre ni insecte visibles</span></div></div>
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Eau chaude</span></div><div class="qt"><span class="ph" contenteditable="true">1 L à 90-95 °C</span></div><div class="cr"><span class="ph" contenteditable="true">Petites bulles au fond, pas de gros bouillons</span></div></div>
+ </div></div><div class="arrow">➜</div>
+ <div class="grp g3"><div class="gt">3 · Produit fini</div><div class="row"><div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Infusion de menthe</span></div><div class="qt"><span class="ph" contenteditable="true">1 L, 4 tasses de 25 cl</span></div><div class="cr"><span class="ph" contenteditable="true">Vert-doré clair, parfum frais, sans amertume, déjà sucrée</span></div></div></div></div>
+</div>
+<div class="leg"><b>Surqualité évitée</b><span class="ph" contenteditable="true">Sucrer après infusion (goûter, ajuster) reste une option : par défaut, la stévia se met avant l'eau, pour ne pas avoir à revenir à la théière.</span></div>
+<input type="file" id="fpick" accept="image/*" style="display:none">
+<div class="two">
+ <div><h3>Logigramme</h3><div class="flow">
+  <div class="pill"><span class="ph" contenteditable="true">Envie d'une infusion</span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Couper la menthe au jardin (feuilles saines)</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Rincer à l'eau froide, secouer</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Chauffer 1 L d'eau à 90-95 °C (bouilloire)</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Mettre menthe froissée puis stévia dans la théière</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Verser l'eau, couvrir, infuser 5 à 7 min</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="dia"><span class="ph" contenteditable="true">Goût net ?</span></div>
+  <div class="lab">Oui</div><div class="arr"></div>
+  <div class="pill end"><span class="ph" contenteditable="true">Infusion prête</span></div>
+  <div class="ko"><span class="ph" contenteditable="true">Action corrective (voir tableau NC)</span></div>
+ </div></div>
+ <div><h3>Déroulement</h3><ol class="steps">
+  <li><span class="ph" contenteditable="true"><b>T-15 min</b> — Prendre les ciseaux ou le sécateur et aller au jardin. Couper une très grosse poignée de brins de menthe, bien tassée, en laissant de côté les feuilles pourries, moisies ou malades. <i style="color:#4d6470">La menthe du jardin : la seule collègue qui repousse plus vite qu'on ne la coupe.</i></span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-11 min</b> — Rincer la poignée de menthe à l'eau froide, puis secouer les brins. Vérifier : ni terre ni insecte visibles.</span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-9 min</b> — Verser 1 L d'eau dans la bouilloire, la régler sur 90-95 °C si elle a un thermostat, et la mettre en marche. Sans bouilloire : à la casserole, sur le feu. Repère : petites bulles au fond, pas de gros bouillons (ou bouilloire coupée depuis 1 min).</span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-8 min</b> — Pendant que l'eau chauffe, mettre la menthe dans la théière de 1 L, tiges comprises, en froissant légèrement les feuilles, puis ajouter 1 c. à café de stévia sur les feuilles.</span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-6 min</b> — Verser le litre d'eau à 90-95 °C dans la théière, poser aussitôt le couvercle et laisser infuser 5 à 7 min, couvercle en place. Option de surqualité : sucrer après infusion plutôt qu'avant. <i style="color:#4d6470">Couvercle fermé, arôme gardé : comme un secret de famille.</i></span> <span class="lv N"></span></li>
+ </ol>
+  <h3>Points de contrôle</h3><ul class="checks">
+  <li><span class='box'></span><span class="ph" contenteditable="true">Pas de feuilles pourries, moisies ou malades (T-15)</span></li>
+  <li><span class='box'></span><span class="ph" contenteditable="true">Menthe propre après rinçage (T-11)</span></li>
+  <li><span class='box'></span><span class="ph" contenteditable="true">Couvercle en place pendant toute l'infusion (T-6)</span></li>
+  <li><span class='box'></span><span class="ph" contenteditable="true">Infusion prête dans la théière après 5 à 7 min (T0)</span></li>
+  </ul>
+  <div class="leg"><b>Qui peut le faire ?</b><span><span class="lv E"></span> Cuisinier avéré conseillé</span><span><span class="lv N"></span> Délégable à un novice</span></div>
+ </div>
+</div>
+<h3>Traitement des non-conformités</h3>
+<table><thead><tr><th>Non-conformité</th><th style="width:26mm">Gravité</th><th>Action corrective</th></tr></thead><tbody>
+<tr><td><span class="ph" contenteditable="true">Feuilles pourries, moisies ou malades à la cueillette</span></td><td><span class="badge g-min">Mineure</span></td><td><span class="ph" contenteditable="true">Les écarter et couper d'autres brins</span></td></tr>
+<tr><td><span class="ph" contenteditable="true">Infusion fade</span></td><td><span class="badge g-min">Mineure</span></td><td><span class="ph" contenteditable="true">Ajouter de la menthe et prolonger de 2 min à couvert</span></td></tr>
+<tr><td><span class="ph" contenteditable="true">Infusion amère</span></td><td><span class="badge g-min">Mineure</span></td><td><span class="ph" contenteditable="true">Retirer la menthe ; au prochain cycle, réduire la durée ou ôter les grosses tiges</span></td></tr>
+<tr><td><span class="ph" contenteditable="true">Trop ou pas assez sucrée</span></td><td><span class="badge g-rec">Récurrente</span></td><td><span class="ph" contenteditable="true">Ajuster la dose de stévia au prochain cycle et la noter dans le journal</span></td></tr>
+<tr><td><span class="ph" contenteditable="true">Terre ou insecte dans la théière</span></td><td><span class="badge g-maj">Majeure</span></td><td><span class="ph" contenteditable="true">Vider la théière, relaver la menthe, reprendre au rinçage (T-11)</span></td></tr></tbody></table>
+<div class="foot">
+ <div><b class="l">Domaine d'application</b><span class="ph" contenteditable="true">Cuisine familiale, 1 L ; tous les gestes sont délégables à un novice</span></div>
+ <div class="qr"><div class="qrph">QR code<br>à insérer</div><div><b class="l">Version numérique</b><span class="ph" contenteditable="true">Recueil des modes opératoires cuisine Lumenescit</span></div></div>
+</div>
+<div class="sig"><span>Lumenescit · Faire émerger la clarté de la complexité · <i>Thé à la menthe sans thé : on appelle ça de l'agilité.</i></span><span><span class="ph" contenteditable="true">Page 1 / 1</span></span></div>
+</div>
+<script>
+{
+const SVG='<svg viewBox="0 0 20 20"><g class="e"><circle cx="10" cy="10" r="9" fill="#FD5203"/><polygon points="10.00,3.60 11.69,7.67 16.09,8.02 12.74,10.89 13.76,15.18 10.00,12.88 6.24,15.18 7.26,10.89 3.91,8.02 8.31,7.67" fill="#fff"/></g><g class="n"><circle cx="10" cy="10" r="8.2" fill="#fff" stroke="#045B62" stroke-width="1.8"/><circle cx="10" cy="10" r="3.2" fill="#045B62"/></g></svg>';
+document.querySelectorAll('.lv').forEach(function(b){b.innerHTML=SVG;if(!b.closest('.leg'))b.title="Cliquer : cuisinier avéré / novice";});
+var K="lumenescit-mop-cuis-009-menthe-v11";var els=[].slice.call(document.querySelectorAll('[contenteditable]'));
+try{var d=JSON.parse(localStorage.getItem(K)||"null");if(d&&d.length===els.length)els.forEach(function(e,i){e.innerHTML=d[i];});}catch(e){}
+function save(){try{localStorage.setItem(K,JSON.stringify(els.map(function(e){return e.innerHTML;})));}catch(e){}}
+els.forEach(function(e){e.addEventListener('input',save);});
+document.getElementById('rst').addEventListener('click',function(){try{localStorage.removeItem(K);localStorage.removeItem(K+"-lv");localStorage.removeItem(K+"-img");}catch(e){}location.reload();});
+var lvs=[].slice.call(document.querySelectorAll('.lv')).filter(function(b){return !b.closest('.leg');});
+try{var L=JSON.parse(localStorage.getItem(K+"-lv")||"null");if(L&&L.length===lvs.length)lvs.forEach(function(b,i){b.classList.remove("E","N");b.classList.add(L[i]);});}catch(e){}
+lvs.forEach(function(b){b.addEventListener('click',function(){var e=b.classList.contains("E");b.classList.toggle("E",!e);b.classList.toggle("N",e);try{localStorage.setItem(K+"-lv",JSON.stringify(lvs.map(function(x){return x.classList.contains("E")?"E":"N";})));}catch(err){}});});
+var pics=[].slice.call(document.querySelectorAll('.pic')),fp=document.getElementById('fpick'),cur=null;
+function setImg(p,src){p.innerHTML='<img alt="">';p.firstChild.src=src;p.classList.add('has');}
+try{var I=JSON.parse(localStorage.getItem(K+"-img")||"null");if(I)pics.forEach(function(p,i){if(I[i])setImg(p,I[i]);});}catch(e){}
+pics.forEach(function(p){p.addEventListener('click',function(){cur=p;fp.value="";fp.click();});});
+fp.addEventListener('change',function(){var f=fp.files&&fp.files[0];if(!f||!cur)return;var r=new FileReader();r.onload=function(){setImg(cur,r.result);try{localStorage.setItem(K+"-img",JSON.stringify(pics.map(function(p){var im=p.querySelector('img');return im?im.src:null;})));}catch(e){}};r.readAsDataURL(f);});
+}
+</script>
+</body></html>

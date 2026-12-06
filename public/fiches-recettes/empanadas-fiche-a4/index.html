@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOP-CUIS-007 — Empanadas à la poêle</title>
+<style>@page { size: A4; margin: 14mm 14mm 16mm;
+  @bottom-left { content: "MOP-CUIS-007 · Empanadas à la poêle · v2.1"; font: 7.5pt 'Source Sans 3'; color: #6b8794; }
+  @bottom-right { content: "Page " counter(page) " / " counter(pages); font: 7.5pt 'Source Sans 3'; color: #6b8794; } }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Source Sans 3', sans-serif; font-size: 9.2pt; line-height: 1.3; color: #0B4A66; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+p { margin: 0 0 1.6mm; text-align: justify; hyphens: auto; }
+h1 { font-size: 15pt; margin: 0; line-height: 1.15; }
+h2 { font-size: 11.5pt; margin: 3mm 0 1.5mm; padding-bottom: .8mm; border-bottom: 1.6px solid #FD5203; break-after: avoid; }
+h3 { font-size: 8.5pt; text-transform: uppercase; letter-spacing: .5px; color: #045B62; margin: 2.5mm 0 1mm; break-after: avoid; }
+.head { background: #F1E8D9; border-radius: 3px; padding: 3mm 4mm; border-bottom: 2.5px solid #0B4A66; margin-bottom: 3mm; }
+.brand { font-size: 8pt; font-weight: 700; letter-spacing: .8px; color: #045B62; text-transform: uppercase; }
+.sub { font-size: 9pt; margin-top: .8mm; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 2mm; font-size: 8.5pt; line-height: 1.22; }
+th, td { border: .6px solid #d9ccb5; padding: .8mm 1.5mm; vertical-align: top; text-align: left; }
+th { background: #0B4A66; color: #fff; font-weight: 600; }
+tr { break-inside: avoid; }
+td.k { font-weight: 600; width: 30%; background: #faf6ef; }
+td.c, th.c { text-align: center; }
+td.vis { padding: .2mm; text-align: center; vertical-align: middle; }
+td.vis svg { width: 14mm; height: 8mm; display: block; margin: 0 auto; }
+td { vertical-align: middle; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.two table { margin: 0; }
+ul { margin: 0 0 1.6mm; padding-left: 5mm; } li { margin: .3mm 0; }
+ul.chk { list-style: none; padding-left: 0; columns: 2; column-gap: 5mm; }
+ul.chk li { padding-left: 5mm; position: relative; break-inside: avoid; }
+ul.chk li::before { content: ""; position: absolute; left: 0; top: .9mm; width: 2.6mm; height: 2.6mm; border: 1.2px solid #FD5203; }
+.memento { break-before: page; }
+.memento .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2mm; margin: 2mm 0; }
+.memento .facts div { background: #F1E8D9; border-radius: 3px; padding: 1.5mm 2.5mm; font-size: 8.8pt; }
+.memento .facts b { display: block; font-size: 7.2pt; text-transform: uppercase; letter-spacing: .5px; color: #045B62; }
+figure { margin: 1mm 0 1.5mm; text-align: center; }
+figure img { max-width: 100%; max-height: 135mm; }
+figcaption { font-size: 7.8pt; color: #6b8794; }
+.retenir { background: #fff4ec; border-left: 3px solid #FD5203; padding: 1.8mm 3mm; margin: 2mm 0; }
+.annexes { break-before: page; }
+.annexe-b { break-inside: avoid; }
+.foot { margin-top: 4mm; font-style: italic; color: #6b8794; font-size: 8pt; text-align: right; }
+.note { font-size: 8.2pt; color: #3f6a7d; }
+.lol { font-style: italic; font-size: 8.3pt; color: #045B62; border-left: 2px solid #FD5203; padding: .4mm 0 .4mm 2.5mm; margin: 1.5mm 0; }
+.lv { text-align: center; font-size: 11pt; line-height: 1; } td.lv { vertical-align: middle; } .lv.n { color: #045B62; font-size: 14pt; } .lv.k2 { color: #FD5203; }
+
+@page cl { margin: 0; }
+.annexe-c { page: cl; break-before: page; }
+.cl { width: 210mm; height: 148.4mm; padding: 7mm 9mm; display: flex; flex-direction: column; overflow: hidden; }
+.cl + .cl { border-top: 1px dashed #9aa9b0; }
+.cl .ch { display: flex; justify-content: space-between; align-items: baseline; background: #F1E8D9; border-bottom: 2px solid #0B4A66; border-radius: 3px; padding: 1.8mm 3mm; }
+.cl .ch b { font-size: 13pt; } .cl .ch span { font-size: 7.5pt; color: #045B62; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; }
+.cl .ch .ref { background: #0B4A66; color: #fff; text-transform: none; font-weight: 700; font-size: 7.5pt; padding: .4mm 2mm; border-radius: 2px; margin-right: 2mm; }
+.cl .facts { display: grid; grid-template-columns: repeat(3,1fr); gap: 2mm; margin: 3mm 0; font-size: 9.5pt; }
+.cl .facts div { background: #F1E8D9; border-radius: 3px; padding: 1mm 2mm; }
+.cl .facts i { display: block; font-style: normal; font-size: 6.8pt; font-weight: 700; color: #045B62; text-transform: uppercase; letter-spacing: .5px; }
+.cl .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; font-size: 10.5pt; }
+.cl h4 { font-size: 8.3pt; text-transform: uppercase; letter-spacing: .5px; color: #045B62; margin: 0 0 1mm; border-bottom: 1.4px solid #FD5203; padding-bottom: .5mm; }
+.cl ul { list-style: none; padding: 0; margin: 0 0 2mm; } .cl li { display: flex; gap: 1.8mm; padding: 1mm 0; }
+.cl li::before { content: ""; flex: none; width: 3mm; height: 3mm; border: 1.3px solid #FD5203; margin-top: .6mm; }
+.cl .bref { margin-top: 1mm; font-size: 10pt; text-align: justify; hyphens: auto; }
+.cl .foot { font-style: normal; color: #0B4A66; text-align: left; margin-top: auto; display: flex; gap: 3mm; align-items: center; background: #F1E8D9; border-left: 3px solid #FD5203; border-radius: 3px; padding: 1.5mm 3mm; font-size: 8.5pt; }
+.cl .qr { width: 18mm; height: 18mm; flex: none; border: 1.2px dashed #045B62; background: #fff; font-size: 6pt; display: flex; align-items: center; justify-content: center; text-align: center; color: #045B62; }
+.cl .qrimg { width: 18mm; height: 18mm; flex: none; background: #fff; }
+.cl .hint { font-size: 9pt; margin: 3mm 0 2mm; color: #3f6a7d; }
+.cl table.carnet { font-size: 9pt; } .cl table.carnet td { height: 11mm; }
+.cl .cb { display: inline-block; width: 3.4mm; height: 3.4mm; border: 1.3px solid #FD5203; }
+.cl .alert { margin-top: auto; background: #fbebeb; border-left: 3px solid #c0392b; border-radius: 3px; padding: 1.5mm 3mm; font-size: 8.8pt; }
+@media screen { html { background: #e9e4da; } body { max-width: 210mm; margin: 16px auto; background: #fff; padding: 14mm; box-shadow: 0 2px 12px rgba(0,0,0,.15); } .annexe-c { margin: 8mm -14mm -14mm; } .cl { width: auto; } }
+@media screen and (max-width: 760px) {
+ html { background: #fff; }
+ body { max-width: none; margin: 0; padding: 14px; box-shadow: none; font-size: 15px; line-height: 1.45; }
+ h1 { font-size: 20px; } h2 { font-size: 17px; } h3 { font-size: 12px; }
+ .two, .memento .facts, .cl .cols, .cl .facts { grid-template-columns: 1fr; }
+ table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 13px; }
+ th, td { min-width: 90px; } td.c, th.c, td.lv { min-width: 40px; width: 40px; } td.k { min-width: 110px; }
+ ul.chk { columns: 1; }
+ figure img { width: 100%; max-height: none; }
+ .annexe-c { margin: 24px 0 0; }
+ .cl { width: auto; height: auto; padding: 14px 0; }
+ .cl .ch { flex-direction: column; gap: 4px; }
+}
+</style></head><body>
+
+<div class="head">
+  <div class="brand">Lumenescit · Mode opératoire qualité cuisine · Pâtisserie nomade en Argentine</div>
+  <h1>Cuire des empanadas jamón y queso à la poêle</h1>
+  <div class="sub">MOP-CUIS-007 · version 2.1 du 06/12/2026 · à valider par le comité des enveloppes</div>
+</div>
+
+<p>Le mode opératoire décrit comment produire 12 empanadas à la poêle dans n'importe quelle cuisine de voyage, sans four. Il reprend la version 1.0 diffusée avant l'embarquement, au format du modèle « Mode opératoire qualité cuisine ».</p>
+
+<div class="two">
+<div>
+<h3>Références documentaires</h3>
+<table>
+<tr><td class="k">Référence</td><td>MOP-CUIS-007 (anciennement MOP-PAT-002)</td></tr>
+<tr><td class="k">Procédure de rattachement</td><td>Gestion des envies gourmandes en voyage</td></tr>
+<tr><td class="k">Rédaction · validation</td><td>Le comité des enveloppes, à l'unanimité et la bouche pleine</td></tr>
+<tr><td class="k">Pilote</td><td>La voyageuse</td></tr>
+<tr><td class="k">Prochaine revue</td><td>Au retour, autour d'une dégustation</td></tr>
+<tr><td class="k">Version numérique</td><td>QR code en annexe C, à scanner si le papier finit taché d'huile</td></tr>
+</table>
+</div>
+<div>
+<h3>Historique des versions</h3>
+<table>
+<tr><th>Version</th><th>Date</th><th>Modification</th><th>Validé par</th></tr>
+<tr><td>2.1</td><td>06/12/2026</td><td>Gestes réécrits dans l'ordre d'exécution, quantités rappelées, cuisson à la poêle sur le feu par fournées de 4, temps relatifs ; version mobile « mode cuisine »</td><td>Le comité</td></tr>
+<tr><td>2.0</td><td>26/11/2026</td><td>Passage au modèle cuisine ; MOP-PAT-002 devient MOP-CUIS-007</td><td>Le comité</td></tr>
+<tr><td>1.0</td><td>21/11/2026</td><td>Création, diffusion avant embarquement</td><td>Le comité</td></tr>
+</table>
+<h3>Sommaire</h3>
+<ul>
+<li>Mémento (page 2, à imprimer)</li>
+<li>1 · Avant de commencer (cadre de l'activité ci-dessous)</li>
+<li>2 · Pendant l'exécution</li>
+<li>3 · À la fin</li>
+<li>Annexes A · Lexique, C · Check-list et carnet de dégustation (A5) ; pas d'annexe B</li>
+</ul>
+</div>
+</div>
+
+<h3>Cadre de l'activité</h3>
+<table>
+<tr><td class="k">Objet</td><td>Produire 12 empanadas jamón y queso conformes : 15 min de préparation, 15 min de cuisson à la poêle, sur le feu</td></tr><tr><td class="k">Fait générateur</td><td>Faim salée, apéro improvisé ou auberge à régaler</td></tr><tr><td class="k">Domaine d'application</td><td>Toute cuisine d'auberge, de location ou d'hôte sur le territoire argentin, équipée au minimum d'une poêle et d'une fourchette</td></tr><tr><td class="k">Hors périmètre</td><td>Le four, les régimes, la culpabilité</td></tr><tr><td class="k">Niveau de compétence global</td><td>Cuisinier avéré conseillé pour la fermeture et la cuisson ; garniture et égouttage délégables à un novice</td></tr>
+</table>
+
+<section class="memento">
+<h2>Mémento (page à imprimer)</h2>
+<p><b>MOP-CUIS-007 · version 2.1 · validé par le comité des enveloppes</b> — Douze empanadas jamón y queso, dorées à la poêle, sans four. Le mémento s'imprime seul et se glisse dans le sac à dos ; le détail suit l'ordre de l'exécution (avant, pendant, à la fin), à consulter au besoin.</p>
+<div class="facts">
+  <div><b>Pour</b>4 personnes (12 empanadas)</div>
+  <div><b>Préparation</b>15 min</div>
+  <div><b>Cuisson</b>15 min à la poêle</div>
+</div>
+<figure><img src="logigramme.svg" alt="Logigramme"><figcaption>Logigramme · fait générateur, 5 gestes, contrôle, action corrective</figcaption></figure>
+<div class="retenir"><p style="margin:0"><b>À retenir</b> : garnir au centre ; souder les bords sur toute la longueur ; prévoir large, la faim est souvent sous-estimée.</p></div>
+<table>
+<tr><th style="width:38%">Je vois…</th><th>Je fais…</th><th class="c" style="width:13%">Gravité</th></tr>
+<tr><td>Fromage qui fuit pendant la cuisson</td><td>Je considère le fromage grillé comme un bonus</td><td class="c">Mineure</td></tr><tr><td>Empanada brûlée d'un côté</td><td>Je la sers face dorée visible</td><td class="c">Mineure</td></tr><tr><td>Garniture trop généreuse, fermeture impossible</td><td>Je mange l'excédent et je recommence</td><td class="c">Récurrente</td></tr><tr><td>Toutes les empanadas mangées pendant la cuisson</td><td>J'analyse la cause (faim sous-estimée) et je double les quantités</td><td class="c"><b>Majeure</b></td></tr>
+</table>
+</section>
+
+<h2 style="break-before:page">1 · Avant de commencer</h2>
+<p>Ce qu'il faut réunir avant le premier geste : les ingrédients et les ustensiles ; le cadre de l'activité figure en page 1. Les termes argentins sont définis en annexe A.</p>
+
+<h3>Ingrédients à l'entrée (à l'achat)</h3>
+<table>
+<tr><th style="width:20%">Ingrédient</th><th style="width:20%">Quantité</th><th>Critère d'acceptation</th><th style="width:16%">Visuel</th></tr>
+<tr><td>Tapas</td><td>12 disques</td><td>Mention « para freír » sur le paquet</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g stroke="#c9a76b" stroke-width="1"><ellipse cx="50" cy="52" rx="30" ry="9" fill="#f3dcae"/><ellipse cx="50" cy="46" rx="30" ry="9" fill="#f3dcae"/><ellipse cx="50" cy="40" rx="30" ry="9" fill="#f3dcae"/><ellipse cx="50" cy="34" rx="30" ry="9" fill="#f3dcae"/></g><rect x="12" y="16" width="76" height="8" rx="2" fill="#045B62" opacity=".85"/><rect x="38" y="18.5" width="24" height="3" rx="1" fill="#fff"/></svg></td></tr><tr><td>Jamón cocido</td><td>150 g</td><td>Tranches fines</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g stroke="#c77c78" stroke-width="1.2"><ellipse cx="44" cy="44" rx="28" ry="15" fill="#e9a3a0"/><ellipse cx="56" cy="34" rx="28" ry="15" fill="#efb6b3"/></g><path d="M36 34 q20 -8 40 0" fill="none" stroke="#fff8" stroke-width="2"/></svg></td></tr><tr><td>Queso</td><td>150 g</td><td>En dés</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g stroke="#d6a91e" stroke-width="1"><path d="M26 44 l12 -8 h14 l-12 8z" fill="#fbe38a"/><rect x="26" y="44" width="14" height="14" fill="#f6d25a"/><path d="M40 44 l12 -8 v14 l-12 8z" fill="#e6bf3a"/><path d="M54 46 l12 -8 h14 l-12 8z" fill="#fbe38a"/><rect x="54" y="46" width="14" height="14" fill="#f6d25a"/><path d="M68 46 l12 -8 v14 l-12 8z" fill="#e6bf3a"/><path d="M40 30 l12 -8 h14 l-12 8z" fill="#fbe38a"/><rect x="40" y="30" width="14" height="14" fill="#f6d25a"/><path d="M54 30 l12 -8 v14 l-12 8z" fill="#e6bf3a"/></g></svg></td></tr><tr><td>Huile</td><td>3 à 4 c. à soupe</td><td>Neutre</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><rect x="45" y="6" width="10" height="8" rx="1.5" fill="#045B62"/><path d="M44 14 h12 v6 l6 8 v30 a4 4 0 0 1 -4 4 h-16 a4 4 0 0 1 -4 -4 v-30 l6 -8z" fill="#f3d97a" stroke="#c9a640" stroke-width="1.2"/><rect x="40" y="36" width="20" height="12" rx="2" fill="#F1E8D9"/><rect x="43" y="40.5" width="14" height="2.5" rx="1" fill="#FD5203"/></svg></td></tr>
+</table>
+
+<h3>Ustensiles et équipements</h3>
+<table>
+<tr><th style="width:40%">Ustensile ou équipement</th><th>Réglage ou caractéristique</th></tr>
+<tr><td>Poêle</td><td>Sur le feu, feu moyen ; cuisson par fournées de 4 empanadas</td></tr><tr><td>Fourchette</td><td>Sert à souder les bords</td></tr><tr><td>Assiette et papier absorbant</td><td>Pour égoutter</td></tr>
+</table>
+
+<h2>2 · Pendant l'exécution</h2>
+<p>Chaque geste se nomme par un verbe d'action concret et porte un repère qui permet de savoir qu'il est réussi. La colonne Niveau indique qui peut le réaliser : <span class="lv n">●</span> délégable à un novice ; <span class="lv k2">★</span> cuisinier avéré conseillé.</p>
+<table>
+<tr><th class="c" style="width:4%">#</th><th class="c" style="width:7%">Temps</th><th style="width:50%">Geste</th><th>Repère de réussite</th><th class="c" style="width:7%">Niveau</th></tr>
+<tr><td class="c">1</td><td class="c">T-30</td><td>Poser les 12 tapas à plat sur le plan de travail, puis déposer au centre de chaque disque environ 12 g de jamón cocido et 12 g de queso en dés (150 g de chaque au total)</td><td>Garniture au centre, bords libres</td><td class="lv n">●</td></tr><tr><td class="c">2</td><td class="c">T-22</td><td>Plier chaque disque en demi-lune, puis souder les bords en les pressant avec les dents de la fourchette</td><td>Bords striés, soudés sur toute la longueur</td><td class="lv k2">★</td></tr><tr><td class="c">3</td><td class="c">T-16</td><td>Poser une feuille de papier absorbant sur l'assiette. Poser la poêle sur le feu moyen, verser 1 c. à soupe d'huile neutre et la laisser chauffer</td><td>Huile qui frémit sans fumer</td><td class="lv k2">★</td></tr><tr><td class="c">4</td><td class="c">T-15</td><td>Poser 4 empanadas dans la poêle, sur le feu moyen, et les cuire 2 à 3 min par face. Recommencer pour les 2 fournées suivantes en ajoutant chaque fois 1 c. à soupe d'huile (3 à 4 c. à soupe en tout)</td><td>Coloration dorée sur les deux faces ; 3 fournées en 15 min environ</td><td class="lv k2">★</td></tr><tr><td class="c">5</td><td class="c">dès T-10</td><td>Déposer chaque fournée sur l'assiette garnie de papier absorbant, à la sortie de la poêle</td><td>Papier absorbant sous les empanadas</td><td class="lv n">●</td></tr>
+</table>
+<p class="note">T0 = heure de service. Les temps relatifs se recalculent en heures réelles dans la version mobile « mode cuisine ».</p>
+<p class="lol">Une empanada mal soudée, c'est un comité sans procès-verbal : tout finit par fuir.</p>
+<p class="lol">Fournée par fournée : même le comité des enveloppes ne valide pas tout d'un coup.</p>
+
+<h3>Produits intermédiaires (repères en cours de route)</h3>
+<table>
+<tr><th style="width:22%">Préparation</th><th style="width:22%">Repère</th><th>Aspect attendu</th><th style="width:16%">Visuel</th></tr>
+<tr><td>Disque garni</td><td>Garniture au centre</td><td>Bords libres sur tout le tour</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><ellipse cx="50" cy="40" rx="36" ry="22" fill="#f3dcae" stroke="#c9a76b"/><path d="M14 40 h72" stroke="#FD5203" stroke-width="1" stroke-dasharray="3 2"/><ellipse cx="50" cy="30" rx="16" ry="6" fill="#e9a3a0" stroke="#c77c78"/><rect x="42" y="25" width="7" height="6" fill="#f6d25a" stroke="#d6a91e" stroke-width=".8"/><rect x="51" y="27" width="7" height="6" fill="#f6d25a" stroke="#d6a91e" stroke-width=".8"/></svg></td></tr><tr><td>Demi-lune</td><td>Soudée</td><td>Bords striés à la fourchette</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><path d="M16 52 a34 30 0 0 1 68 0 z" fill="#f3dcae" stroke="#c9a76b" stroke-width="1.5"/><line x1="17.2" y1="44.2" x2="22" y2="45.5" stroke="#c9a76b" stroke-width="1.3"/><line x1="20.6" y1="37" x2="24.9" y2="39.5" stroke="#c9a76b" stroke-width="1.3"/><line x1="26" y1="30.8" x2="29.5" y2="34.3" stroke="#c9a76b" stroke-width="1.3"/><line x1="33" y1="26" x2="35.5" y2="30.3" stroke="#c9a76b" stroke-width="1.3"/><line x1="41.2" y1="23" x2="42.5" y2="27.9" stroke="#c9a76b" stroke-width="1.3"/><line x1="50" y1="22" x2="50" y2="27" stroke="#c9a76b" stroke-width="1.3"/><line x1="58.8" y1="23" x2="57.5" y2="27.9" stroke="#c9a76b" stroke-width="1.3"/><line x1="67" y1="26" x2="64.5" y2="30.3" stroke="#c9a76b" stroke-width="1.3"/><line x1="74" y1="30.8" x2="70.5" y2="34.3" stroke="#c9a76b" stroke-width="1.3"/><line x1="79.4" y1="37" x2="75.1" y2="39.5" stroke="#c9a76b" stroke-width="1.3"/><line x1="82.8" y1="44.2" x2="78" y2="45.5" stroke="#c9a76b" stroke-width="1.3"/></svg></td></tr>
+</table>
+
+<h2>3 · À la fin</h2>
+<h3>Produit fini = résultat attendu</h3>
+<table>
+<tr><th style="width:20%">Plat</th><th style="width:20%">Portion</th><th>Aspect attendu = sortie vérifiable de l'étape</th><th style="width:16%">Visuel</th></tr>
+<tr><td>Empanadas</td><td>12 pièces</td><td>Dorées sur les deux faces</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><ellipse cx="50" cy="56" rx="46" ry="11" fill="#fff" stroke="#0B4A66" stroke-width="1.6"/><g transform="translate(8,30)"><path d="M0 20 a22 19 0 0 1 44 0 z" fill="#d9952f" stroke="#a8691b" stroke-width="1.4"/><line x1="1.1" y1="14.1" x2="4.9" y2="15.4" stroke="#a8691b" stroke-width="1.1"/><line x1="4.2" y1="8.8" x2="7.4" y2="11.2" stroke="#a8691b" stroke-width="1.1"/><line x1="9.1" y1="4.6" x2="11.4" y2="7.9" stroke="#a8691b" stroke-width="1.1"/><line x1="15.2" y1="1.9" x2="16.4" y2="5.7" stroke="#a8691b" stroke-width="1.1"/><line x1="22" y1="1" x2="22" y2="5" stroke="#a8691b" stroke-width="1.1"/><line x1="28.8" y1="1.9" x2="27.6" y2="5.7" stroke="#a8691b" stroke-width="1.1"/><line x1="34.9" y1="4.6" x2="32.6" y2="7.9" stroke="#a8691b" stroke-width="1.1"/><line x1="39.8" y1="8.8" x2="36.6" y2="11.2" stroke="#a8691b" stroke-width="1.1"/><line x1="42.9" y1="14.1" x2="39.1" y2="15.4" stroke="#a8691b" stroke-width="1.1"/><path d="M10 13 q10 -7 20 -3" fill="none" stroke="#f6c46a" stroke-width="2"/></g><g transform="translate(48,30)"><path d="M0 20 a22 19 0 0 1 44 0 z" fill="#d9952f" stroke="#a8691b" stroke-width="1.4"/><line x1="1.1" y1="14.1" x2="4.9" y2="15.4" stroke="#a8691b" stroke-width="1.1"/><line x1="4.2" y1="8.8" x2="7.4" y2="11.2" stroke="#a8691b" stroke-width="1.1"/><line x1="9.1" y1="4.6" x2="11.4" y2="7.9" stroke="#a8691b" stroke-width="1.1"/><line x1="15.2" y1="1.9" x2="16.4" y2="5.7" stroke="#a8691b" stroke-width="1.1"/><line x1="22" y1="1" x2="22" y2="5" stroke="#a8691b" stroke-width="1.1"/><line x1="28.8" y1="1.9" x2="27.6" y2="5.7" stroke="#a8691b" stroke-width="1.1"/><line x1="34.9" y1="4.6" x2="32.6" y2="7.9" stroke="#a8691b" stroke-width="1.1"/><line x1="39.8" y1="8.8" x2="36.6" y2="11.2" stroke="#a8691b" stroke-width="1.1"/><line x1="42.9" y1="14.1" x2="39.1" y2="15.4" stroke="#a8691b" stroke-width="1.1"/><path d="M10 13 q10 -7 20 -3" fill="none" stroke="#f6c46a" stroke-width="2"/></g><g transform="translate(28,18)"><path d="M0 20 a22 19 0 0 1 44 0 z" fill="#d9952f" stroke="#a8691b" stroke-width="1.4"/><line x1="1.1" y1="14.1" x2="4.9" y2="15.4" stroke="#a8691b" stroke-width="1.1"/><line x1="4.2" y1="8.8" x2="7.4" y2="11.2" stroke="#a8691b" stroke-width="1.1"/><line x1="9.1" y1="4.6" x2="11.4" y2="7.9" stroke="#a8691b" stroke-width="1.1"/><line x1="15.2" y1="1.9" x2="16.4" y2="5.7" stroke="#a8691b" stroke-width="1.1"/><line x1="22" y1="1" x2="22" y2="5" stroke="#a8691b" stroke-width="1.1"/><line x1="28.8" y1="1.9" x2="27.6" y2="5.7" stroke="#a8691b" stroke-width="1.1"/><line x1="34.9" y1="4.6" x2="32.6" y2="7.9" stroke="#a8691b" stroke-width="1.1"/><line x1="39.8" y1="8.8" x2="36.6" y2="11.2" stroke="#a8691b" stroke-width="1.1"/><line x1="42.9" y1="14.1" x2="39.1" y2="15.4" stroke="#a8691b" stroke-width="1.1"/><path d="M10 13 q10 -7 20 -3" fill="none" stroke="#f6c46a" stroke-width="2"/></g></svg></td></tr>
+</table>
+
+<h3>Points de contrôle</h3>
+<ul class="chk"><li>Garniture placée au centre, sans déborder</li><li>Bords soudés sur toute la longueur</li><li>Coloration dorée sur les deux faces</li></ul>
+<p>Les écarts et leur traitement figurent dans le tableau du mémento. Gravité : mineure = écart ponctuel sans effet sur le plat ; récurrente = écart qui revient et appelle une analyse de cause ; majeure = plat non conforme.</p>
+
+<h3>Indicateur et enregistrement</h3>
+<ul>
+<li><b>Indicateur</b> : nombre d'empanadas arrivées jusqu'à la table · cible : au moins une</li>
+<li><b>Enregistrement</b> : photo de l'assiette pour le comité des enveloppes ; carnet de dégustation (annexe C)</li>
+</ul>
+
+<section class="annexes">
+<h2>Annexe A · Lexique (comprendre)</h2>
+<p>Les termes argentins sont gardés dans les gestes, tels qu'ils figurent sur les étiquettes en rayon, et définis ici.</p>
+<table>
+<tr><th style="width:18%">Terme</th><th style="width:52%">Définition</th><th>Comment faire</th></tr>
+<tr><td>Tapas</td><td>Disques de pâte prêts à garnir, vendus au rayon frais ; « para freír » = pour la friture ou la poêle</td><td>—</td></tr><tr><td>Jamón cocido</td><td>Jambon cuit</td><td>—</td></tr><tr><td>Queso</td><td>Fromage ; la version d'origine ne précise pas lequel</td><td>—</td></tr>
+</table>
+<p class="note">Aucune option de surqualité pour ce mode opératoire : l'annexe B est sans objet.</p>
+<div class="foot">Lumenescit · Faire émerger la clarté de la complexité</div>
+</section>
+
+<section class="annexe-c">
+<div class="cl">
+ <div class="ch"><b><span class="ref">MOP-CUIS-007</span>Empanadas à la poêle</b><span>Lumenescit · Check-list de préparation</span></div>
+ <div class="facts"><div><i>Pour</i>4 personnes (12 empanadas)</div><div><i>Préparation</i>15 min</div><div><i>Cuisson</i>15 min à la poêle</div></div>
+ <div class="cols">
+  <div><h4>Ingrédients à réunir</h4><ul><li>Tapas « para freír » – 12 disques</li><li>Jamón cocido – 150 g, en tranches fines</li><li>Queso – 150 g, en dés</li><li>Huile neutre – 3 à 4 c. à soupe</li></ul></div>
+  <div><h4>Ustensiles et équipements</h4><ul><li>Poêle</li><li>Fourchette</li><li>Assiette et papier absorbant</li></ul></div>
+ </div>
+ <div class="bref"><b>En bref</b> : garnir chaque disque au centre (environ 12 g de jambon et 12 g de fromage), plier en demi-lune et souder à la fourchette, cuire à la poêle sur le feu moyen, par fournées de 4, 2 à 3 min par face, égoutter.</div>
+ <div class="foot"><img class="qrimg" src="qr.svg" alt="QR code vers le mode opératoire"><div><b>Mode opératoire complet</b> : gestes, Mémento et tableau des écarts. Cette check-list reprend la partie « 1 · Avant de commencer ».</div></div>
+</div>
+<div class="cl">
+ <div class="ch"><b><span class="ref">MOP-CUIS-007</span>Empanadas à la poêle</b><span>Lumenescit · Carnet de dégustation</span></div>
+ <p class="hint">Une ligne par séance : elle alimente l'enregistrement et prépare la revue, au retour, autour d'une dégustation.</p>
+ <table class="carnet">
+ <tr><th style="width:13%">Date</th><th style="width:22%">Lieu · cuisine utilisée</th><th style="width:18%">Empanadas arrivées à table / 12</th><th>Verdict du comité</th><th class="c" style="width:9%">Photo</th></tr>
+ <tr><td></td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr><tr><td></td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr><tr><td></td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr><tr><td></td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr><tr><td></td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr><tr><td></td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr>
+ </table>
+ <div class="alert"><b>Écart majeur</b> : toutes les empanadas mangées pendant la cuisson : analyser la cause (faim sous-estimée) et doubler les quantités.</div>
+</div>
+</section>
+</body></html>

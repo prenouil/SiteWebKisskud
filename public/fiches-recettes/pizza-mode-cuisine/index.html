@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pizzas maison – mode cuisine</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calme, pratique, lisible mains occupées. IDEA: la fiche plastifiée accrochée à la hotte.
+   PICTURE: la ligne de temps avec les heures réelles. COLOUR: bleu pétrole Lumenescit, sable, orange accent.
+   TYPE: Source Sans 3. LAYOUT: une colonne, grosses cibles tactiles. */
+:root{color-scheme:light dark;--bg:light-dark(#F1E8D9,#0d2431);--card:light-dark(#fff,#123447);--ink:light-dark(#0B4A66,#eaf2f5);--sub:light-dark(#045B62,#8cc9cc);--acc:#FD5203;--line:light-dark(#e3d9c6,#21495e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:640px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:30px;line-height:1.1;margin:6px 0 4px;text-wrap:balance}
+h2{font-size:20px;margin:28px 0 10px}
+h3{font-size:15px;text-transform:uppercase;letter-spacing:.5px;color:var(--sub);margin:14px 0 4px}
+h3:first-child{margin-top:0}
+.card{background:var(--card);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><div class="wrap">
+
+<style>
+.top{font-size:14px;color:var(--sub);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px;white-space:nowrap}
+.serve{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.serve label{font-weight:700}
+.serve input{font:600 20px 'Source Sans 3',sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--acc);border-radius:8px;padding:6px 10px;min-height:44px}
+.serve small{color:var(--sub);font-size:14px;flex-basis:100%}
+.alert{margin-top:10px;border-left:4px solid var(--acc);padding:10px 14px}
+.alert b{color:var(--acc)}
+</style>
+<div class="top">Lumenescit · MOP-CUIS-010 · v1.0</div>
+<h1>Pizzas maison, dont une sans tomate</h1>
+<div class="facts"><span>3 pizzas · famille de 5</span><span>≈ 3 h dont 1 h 30 de pousse</span><span>Four 250 °C chaleur traditionnelle</span></div>
+<div class="card serve"><label for="at">1re pizza servie à</label><input type="time" id="at"><small>Les heures de chaque étape se recalculent. Les 2 autres pizzas suivent toutes les 15 min.</small></div>
+<div class="card alert"><b>Allergie à la tomate.</b> La pizza sans tomate passe en premier à chaque étape : préparée, garnie, enfournée et servie avant tout contact avec la tomate.</div>
+
+<style>
+.ing{list-style:none;margin:0;padding:0}
+.ing li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.ing li:last-child{border:0}
+.ing span:last-child{font-weight:700;text-align:right}
+.sq{margin-top:12px;border-left:4px solid var(--acc);padding:10px 14px}
+.sq b{color:var(--acc)}
+</style>
+<h2>Ingrédients et matériel <span style="font-size:14px;font-weight:400;color:var(--sub)">— à réunir avant de commencer</span></h2>
+<div class="card">
+<h3>Pâte (3 pizzas)</h3>
+<ul class="ing">
+<li><span>Farine T45 ou T55</span><span>750 g</span></li>
+<li><span>Eau tiède (environ 35 °C, pas chaude)</span><span>450 ml</span></li>
+<li><span>Levure de boulanger sèche, dans sa date</span><span>2 sachets (11 g)</span></li>
+<li><span>Sel fin</span><span>15 g (1 c. à s. rase)</span></li>
+<li><span>Huile d'olive</span><span>3 c. à s.</span></li>
+</ul>
+<h3>Pizza sans tomate (base crème)</h3>
+<ul class="ing">
+<li><span>Crème fraîche épaisse</span><span>150 g</span></li>
+<li><span>Lardons</span><span>150 g</span></li>
+<li><span>Oignon</span><span>1</span></li>
+<li><span>Mozzarella (mise de côté en premier)</span><span>1 boule de 125 g</span></li>
+<li><span>Poivre</span><span>à goût</span></li>
+</ul>
+<h3>2 pizzas tomate</h3>
+<ul class="ing">
+<li><span>Coulis de tomate (passata)</span><span>400 g</span></li>
+<li><span>Huile d'olive</span><span>1 c. à s.</span></li>
+<li><span>Origan séché</span><span>1 c. à c.</span></li>
+<li><span>Jambon blanc</span><span>4 tranches</span></li>
+<li><span>Champignons de Paris</span><span>200 g</span></li>
+<li><span>Mozzarella</span><span>2 boules de 125 g</span></li>
+<li><span>Olives noires</span><span>1 poignée</span></li>
+</ul>
+<h3>Matériel</h3>
+<ul class="ing">
+<li><span>Four, plaque du four, papier cuisson</span><span>3 feuilles</span></li>
+<li><span>Grand saladier + torchon propre, rouleau à pâtisserie</span><span>1 de chaque</span></li>
+<li><span>Bol, cuillère et roulette réservés à la pizza sans tomate</span><span>1 jeu</span></li>
+<li><span>Bol pour la sauce tomate, planche, couteau</span><span>1 de chaque</span></li>
+<li><span>Planche de découpe et roulette à pizza</span><span>1 de chaque</span></li>
+</ul>
+</div>
+<div class="card sq"><b>Surqualité évitée.</b> Ni pierre à pizza ni pâte maturée 48 h : à 250 °C, la plaque du four suffit pour un repas de famille.</div>
+
+<style>
+.tl{list-style:none;margin:0;padding:0}
+.st{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.st:last-child{border:0}
+.hr{font-size:22px;font-weight:700;color:var(--acc);white-space:nowrap;line-height:1.1}
+.hr small{display:block;font-size:13px;color:var(--sub);font-weight:600}
+.st b{display:block;font-size:18px}
+.st p{margin:4px 0 0}
+.who{display:inline-block;font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;margin-top:6px;background:var(--bg);color:var(--sub)}
+.who.e{background:var(--acc);color:#fff}
+.st .lol{font-size:15px;font-style:italic;color:var(--ink);background:var(--bg);border-left:3px solid var(--acc);border-radius:6px;padding:6px 10px;margin-top:8px}
+.st .lol b{display:inline;font-size:13px;font-style:normal;color:var(--acc);margin-right:4px}
+.st.done{opacity:.45}.st.done b{text-decoration:line-through}
+</style>
+<h2>Déroulement <span style="font-size:14px;font-weight:400;color:var(--sub)">— touchez une étape quand elle est faite</span></h2>
+<div class="card"><ol class="tl" id="tl"></ol></div>
+
+<style>
+.ck{list-style:none;margin:0;padding:0}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:8px 0;min-height:44px;cursor:pointer}
+.ck input{width:24px;height:24px;accent-color:var(--acc);flex:none;margin-top:1px}
+.cuis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.cuis div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.cuis b{display:block;font-size:24px;color:var(--acc)}
+</style>
+<h2>Points de contrôle</h2>
+<div class="cuis"><div>Four<b>250 °C</b>voyant éteint avant d'enfourner</div><div>Cuisson<b>12–15 min</b>par pizza, une à la fois</div></div>
+<div class="card" style="margin-top:10px"><ul class="ck" id="ck"></ul></div>
+
+<style>
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+summary{padding:12px 16px;font-weight:700;cursor:pointer;min-height:44px;display:flex;justify-content:space-between;gap:10px}
+details p{margin:0;padding:0 16px 14px}
+.g{font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;white-space:nowrap;align-self:center}
+.g1{background:#d9ecec;color:#045B62}.g2{background:var(--bg);border:1px solid var(--ink)}.g3{background:var(--acc);color:#fff}
+.foot{margin-top:24px;font-size:14px;color:var(--sub);text-align:center}
+.foot button{font:600 15px 'Source Sans 3',sans-serif;background:none;border:1px solid var(--sub);color:var(--sub);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer}
+</style>
+<h2>Si ça ne va pas</h2>
+<div id="nc"></div>
+<div class="foot"><button id="rs">Tout décocher</button><p>Lumenescit · Faire émerger la clarté de la complexité</p></div>
+
+</div>
+<script>
+{
+const S=[
+ [-150,"Faire la pâte","Verser 450 ml d'eau tiède (environ 35 °C, pas chaude) dans le grand saladier, puis y délayer 2 sachets de levure sèche (11 g). Ajouter 750 g de farine et 15 g de sel, puis 3 c. à s. d'huile d'olive. Pétrir 10 min jusqu'à obtenir une boule lisse qui ne colle plus aux doigts. Couvrir le saladier d'un torchon et laisser pousser 1 h 30 à l'abri des courants d'air.",1,"La pâte double de volume sans rien faire. Elle a tout compris au Lean."],
+ [-60,"Préparer la base crème (en premier)","<b>Avant d'ouvrir la tomate.</b> Mettre de côté 1 boule de mozzarella (125 g) pour la pizza sans tomate. Avec le bol et la cuillère réservés, mélanger 150 g de crème fraîche et le poivre. Émincer 1 oignon. Garder 150 g de lardons à côté. Ranger le tout à part, loin de la tomate.",1],
+ [-50,"Préparer la sauce et les garnitures tomate","Dans un autre bol, mélanger 400 g de coulis de tomate, 1 c. à s. d'huile d'olive, 1 c. à c. d'origan et une pincée de sel. Couper en lanières 4 tranches de jambon, émincer 200 g de champignons, égoutter et trancher 2 boules de mozzarella (2 × 125 g). Préparer 1 poignée d'olives noires.",0],
+ [-40,"Préchauffer et diviser la pâte","Préchauffer le four à 250 °C en chaleur traditionnelle, sans la plaque. Vérifier que la pâte a doublé de volume. Écraser la pâte du poing pour la dégazer, puis la diviser en 3 pâtons égaux (environ 400 g chacun). Couvrir les pâtons du torchon.",0],
+ [-30,"Garnir la pizza sans tomate","<b>Sur un plan de travail propre, avant les autres.</b> Fariner le plan, puis étaler 1 pâton au rouleau en disque d'environ 30 cm. Poser une feuille de papier cuisson sur la plaque du four (froide), puis poser le disque dessus. Étaler les 150 g de crème en laissant 2 cm de bord libre, puis répartir l'oignon, les 150 g de lardons et la mozzarella mise de côté.",1,"Une pizza sans tomate, c'est comme une réunion sans diaporama : tout le monde est surpris, et ça se passe très bien."],
+ [-15,"Cuire la pizza sans tomate au four","<b>Au four, sur la plaque du four.</b> Attendre que le voyant du four s'éteigne (250 °C atteints). Enfourner la plaque au niveau du milieu pour 12 à 15 min. Régler la minuterie.",1],
+ [-12,"Garnir les 2 pizzas tomate","Se laver les mains. Étaler les 2 autres pâtons au rouleau en disques d'environ 30 cm. Poser chaque disque sur une feuille de papier cuisson posée sur le plan de travail. Étaler la sauce tomate (environ 200 g par pizza) en laissant 2 cm de bord libre, puis répartir le jambon, les champignons, les olives et la mozzarella.",0],
+ [0,"Servir la pizza sans tomate, enfourner la 2e","<b>Au four.</b> Vérifier la cuisson : bord doré, dessous ferme, fromage fondu. Sortir la plaque du four et faire glisser la pizza sans tomate sur la planche. Faire glisser la 2e pizza, avec son papier, sur la plaque chaude et enfourner pour 12 à 15 min. Découper la pizza sans tomate avec la roulette réservée et la servir en premier au convive allergique.",1,"Roulette réservée à la pizza sans tomate : ici, on ne joue pas à la roulette."],
+ [15,"Servir la 2e, enfourner la 3e","<b>Au four.</b> Vérifier la cuisson de la 2e pizza (bord doré, dessous ferme, fromage fondu), puis la sortir du four sur la planche. Faire glisser la 3e pizza, avec son papier, sur la plaque chaude et enfourner pour 12 à 15 min. Découper la 2e pizza et la servir.",1],
+ [30,"Servir la 3e","Vérifier la cuisson de la 3e pizza, puis la sortir du four sur la planche. Éteindre le four. Découper la pizza et la servir.",1,"Si quelqu'un demande pourquoi sa pizza arrive en dernier, répondre : « flux tiré »."]];
+const C=["Levure dans sa date, eau tiède et non chaude","Pâte doublée de volume avant de la diviser","Mozzarella de la pizza sans tomate mise de côté avant d'ouvrir la tomate","Base crème préparée avec le bol, la cuillère et la roulette réservés","Pizza sans tomate garnie, enfournée et servie en premier","Voyant du four éteint avant chaque enfournement","Chaque pizza : bord doré, dessous ferme, fromage fondu"];
+const N=[["Pâte qui ne lève pas","g1","Mineure","Utiliser une pâte achetée de secours. Vérifier la date de la levure et la température de l'eau (une eau trop chaude tue la levure)."],
+ ["Pâte qui se rétracte à l'étalage","g1","Mineure","La couvrir et la laisser reposer 10 min, puis reprendre l'étalage."],
+ ["Pizza brûlée sur le dessous","g1","Mineure","Monter la plaque d'un niveau pour les pizzas suivantes (plus loin de la sole)."],
+ ["Contact de la base crème avec la tomate","g3","Majeure","Ne pas servir cette pizza au convive allergique. Refaire une pizza sans tomate avec des ustensiles propres."]];
+const K="mop-pizza-mobile-v10";let st={};try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const at=document.getElementById('at'),tl=document.getElementById('tl'),ck=document.getElementById('ck');
+const p2=n=>String(n).padStart(2,'0');
+if(!st.at){const d=new Date(Date.now()+150*60000);let m=Math.ceil(d.getMinutes()/5)*5,h=d.getHours();if(m===60){m=0;h=(h+1)%24}st.at=p2(h)+':'+p2(m)}
+at.value=st.at;st.s=st.s||[];st.c=st.c||[];
+const lab=o=>o===0?'T0':(o>0?'T+'+o:'T'+o);
+function draw(){const[h,m]=at.value.split(':').map(Number);
+ tl.innerHTML=S.map((s,i)=>{let t=((h*60+m+s[0])%1440+1440)%1440;return '<li class="st'+(st.s[i]?' done':'')+'" data-i="'+i+'"><div class="hr">'+p2(Math.floor(t/60))+'h'+p2(t%60)+'<small>'+lab(s[0])+'</small></div><div><b>'+s[1]+'</b><p>'+s[2]+'</p><span class="who'+(s[3]?' e':'')+'">'+(s[3]?'Cuisinier avéré conseillé':'Délégable à un novice')+'</span>'+(s[4]?'<p class="lol"><b>Le mot du chef</b>'+s[4]+'</p>':'')+'</div></li>'}).join('');}
+ck.innerHTML=C.map((c,i)=>'<li><label><input type="checkbox" data-i="'+i+'"'+(st.c[i]?' checked':'')+'><span>'+c+'</span></label></li>').join('');
+document.getElementById('nc').innerHTML=N.map(n=>'<details><summary><span>'+n[0]+'</span><span class="g '+n[1]+'">'+n[2]+'</span></summary><p>'+n[3]+'</p></details>').join('');
+tl.addEventListener('click',e=>{const li=e.target.closest('.st');if(!li)return;const i=+li.dataset.i;st.s[i]=!st.s[i];save();draw();});
+ck.addEventListener('change',e=>{st.c[+e.target.dataset.i]=e.target.checked;save();});
+at.addEventListener('change',()=>{if(at.value){st.at=at.value;save();draw();}});
+document.getElementById('rs').addEventListener('click',()=>{st.s=[];st.c=[];save();draw();ck.querySelectorAll('input').forEach(x=>x.checked=false);});
+draw();
+}
+</script>
+</body></html>

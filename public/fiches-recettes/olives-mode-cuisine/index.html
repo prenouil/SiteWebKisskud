@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Olives noires en saumure – mode cuisine</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calme, pratique, lisible mains occupées. IDEA: le calendrier aimanté sur le frigo.
+   PICTURE: la ligne de temps avec les dates réelles. COLOUR: bleu pétrole Lumenescit, sable, orange accent.
+   TYPE: Source Sans 3. LAYOUT: une colonne, grosses cibles tactiles. */
+:root{color-scheme:light dark;--bg:light-dark(#F1E8D9,#0d2431);--card:light-dark(#fff,#123447);--ink:light-dark(#0B4A66,#eaf2f5);--sub:light-dark(#045B62,#8cc9cc);--acc:#FD5203;--line:light-dark(#e3d9c6,#21495e)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:640px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:30px;line-height:1.1;margin:6px 0 4px;text-wrap:balance}
+h2{font-size:20px;margin:28px 0 10px}
+h2 span{font-size:14px;font-weight:400;color:var(--sub)}
+h3{font-size:14px;text-transform:uppercase;letter-spacing:.5px;color:var(--sub);margin:4px 0 6px}
+.card{background:var(--card);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+.top{font-size:14px;color:var(--sub);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px;white-space:nowrap}
+.serve{display:grid;gap:10px}
+.serve div{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.serve label{font-weight:700;flex:1 1 180px}
+.serve input{font:600 18px 'Source Sans 3',sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--acc);border-radius:8px;padding:6px 10px;min-height:44px}
+.serve small{color:var(--sub);font-size:14px}
+.ing{list-style:none;margin:0;padding:0}
+.ing li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.ing li:last-child{border:0}
+.ing span:last-child{font-weight:700;text-align:right}
+.sq{margin-top:12px;border-left:4px solid var(--acc);padding:10px 14px}
+.sq b{color:var(--acc)}
+.sq p{margin:6px 0 0}
+.tl{list-style:none;margin:0;padding:0}
+.st{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.st:last-child{border:0}
+.hr{font-size:17px;font-weight:700;color:var(--acc);line-height:1.15}
+.hr small{display:block;font-size:13px;color:var(--sub);font-weight:600}
+.st b{display:block;font-size:18px}
+.st p{margin:4px 0 0}
+.who{display:inline-block;font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;margin-top:6px;background:var(--bg);color:var(--sub)}
+.who.e{background:var(--acc);color:#fff}
+.lol{font-size:15px;font-style:italic;background:var(--bg);border-left:3px solid var(--acc);border-radius:6px;padding:6px 10px;margin-top:8px}
+.lol b{font-size:13px;font-style:normal;color:var(--acc);margin-right:4px}
+.st.done{opacity:.45}.st.done>div>b{text-decoration:line-through}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:10px}
+.days label{display:flex;flex-direction:column;align-items:center;gap:2px;border:1px solid var(--line);border-radius:8px;padding:6px 2px;font-size:13px;min-height:44px;cursor:pointer;text-align:center}
+.days label.g{background:var(--bg)}
+.days em{font-style:normal;color:var(--acc);font-size:11px;font-weight:700}
+.days input,.wk input{width:22px;height:22px;accent-color:var(--acc)}
+.wk{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.wk label{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:14px;min-height:44px;cursor:pointer}
+.ck{list-style:none;margin:0;padding:0}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:8px 0;min-height:44px;cursor:pointer}
+.ck input{width:24px;height:24px;accent-color:var(--acc);flex:none;margin-top:1px}
+.egg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:10px}
+.egg div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px;font-size:14px}
+.egg b{display:block;font-size:16px;color:var(--acc)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+summary{padding:12px 16px;font-weight:700;cursor:pointer;min-height:44px;display:flex;justify-content:space-between;gap:10px}
+details p{margin:0;padding:0 16px 14px}
+.g{font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;white-space:nowrap;align-self:center}
+.g1{background:#d9ecec;color:#045B62}.g2{background:var(--bg);border:1px solid var(--ink)}.g3{background:var(--acc);color:#fff}
+.foot{margin-top:24px;font-size:14px;color:var(--sub);text-align:center}
+.foot button{font:600 15px 'Source Sans 3',sans-serif;background:none;border:1px solid var(--sub);color:var(--sub);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><div class="wrap">
+
+<div class="top">Lumenescit · MOP-CUIS-005 · v1.1</div>
+<h1>Olives noires en saumure</h1>
+<div class="facts"><span>≈ 2 kg · 3 bocaux de 1 L</span><span>≈ 6 semaines</span><span>1 h 30 de gestes actifs</span><span>Sans cuisson</span></div>
+<div class="card serve">
+ <div><label for="c0">Cueillette (J0)</label><input type="date" id="c0"></div>
+ <div><label for="s0">Mise en saumure</label><input type="date" id="s0"></div>
+ <small>Les dates de chaque étape se recalculent. Mise en saumure : le jour où l'amertume est devenue légère (entre J10 et J15).</small>
+</div>
+
+<h2>Ingrédients <span>— à réunir avant de commencer</span></h2>
+<div class="card"><ul class="ing">
+<li><span>Olives noires mûres, cueillies sur l'arbre (pas au sol)</span><span>≈ 2 kg</span></li>
+<li><span>Eau froide pour la désamérisation</span><span>≈ 3 L / jour</span></li>
+<li><span>Eau pour la saumure</span><span>1,5 L</span></li>
+<li><span>Gros sel non iodé (100 g par litre de saumure)</span><span>150 g</span></li>
+<li><span>Œuf frais cru (test de la saumure, non consommé)</span><span>1</span></li>
+<li><span>Par bocal : laurier, thym, zeste d'orange non traitée, ail écrasé (au choix)</span><span>1 de chaque</span></li>
+</ul></div>
+
+<h2>Matériel</h2>
+<div class="card"><ul class="ing">
+<li><span>Panier ou seau pour la cueillette</span><span>1</span></li>
+<li><span>Bassine alimentaire (verre, inox ou plastique ; pas d'alu ni de fer)</span><span>≥ 5 L</span></li>
+<li><span>Assiette plus petite que la bassine</span><span>1</span></li>
+<li><span>Passoire · casserole · cuillère en bois</span><span>1 de chaque</span></li>
+<li><span>Bocaux en verre, ébouillantés 10 min puis séchés à l'air</span><span>3 × 1 L</span></li>
+<li><span>Poids à bocal ou sac congélation rempli de saumure</span><span>3</span></li>
+<li><span>Étiquettes et stylo · tablier</span><span>—</span></li>
+</ul></div>
+<div class="card sq"><b>Options de surqualité (facultatives).</b>
+<p><b>Inciser les olives</b> avant le trempage : 1 entaille de 2 à 3 mm jusqu'au noyau, ou 3 coups de fourchette. Désamérisation plus rapide ; ≈ 30 min pour 2 kg, chair un peu moins ferme.</p>
+<p><b>Assaisonner au service</b> : olives rincées, égouttées, filet d'huile d'olive et herbes de Provence. 2 min ; à manger dans la journée.</p></div>
+
+<h2>Déroulement <span>— touchez une étape quand elle est faite</span></h2>
+<div class="card"><ol class="tl" id="tl"></ol></div>
+
+<h2>Points de contrôle</h2>
+<div class="egg"><div>L'œuf coule<b>+ sel</b></div><div>Surface d'une pièce de 2 €<b>Prête</b></div><div>Flotte très haut<b>+ eau</b></div></div>
+<div class="card"><ul class="ck" id="ck"></ul></div>
+
+<h2>Si ça ne va pas</h2>
+<div id="nc"></div>
+<div class="card sq"><b>Conservation.</b> Bocal ouvert : au réfrigérateur, olives couvertes de saumure, à consommer dans les 3 semaines. Bocaux fermés : plusieurs mois au frais et à l'abri de la lumière.</div>
+<div class="foot"><button id="rs">Tout décocher</button><p>Lumenescit · Faire émerger la clarté de la complexité</p></div>
+
+</div>
+<script>
+{
+// [repère: 'c' cueillette | 's' saumure, décalage en jours, titre, texte, cuisinier avéré, blague, bloc spécial]
+const S=[
+ ['c',0,"Cueillir","Cueillir à la main, sur l'arbre et dans le panier, environ 2 kg d'olives noires, sans les faire tomber au sol. À traiter dans les 24 h.",0,"Olive tombée par terre, olive pour les merles."],
+ ['c',0,"Trier et rincer","Trier une par une les 2 kg d'olives et retirer feuilles et queues (écarter toute olive piquée, fendue, molle ou meurtrie), puis les rincer à l'eau froide dans la passoire.",0],
+ ['c',0,"Mettre à tremper","Verser environ 3 L d'eau froide dans la bassine, y plonger les olives, puis poser l'assiette dessus pour les maintenir immergées.",0],
+ ['c',1,"Changer l'eau chaque jour","Chaque jour, pendant 10 à 15 jours : vider la bassine dans la passoire, remettre les olives dans la bassine, verser environ 3 L d'eau froide propre et reposer l'assiette. À partir de J10, goûter une olive chaque jour ; passer en saumure dès que l'amertume est légère. Encore très amère à J15 : 5 jours d'eau de plus.",0,"Les olives se font changer l'eau tous les jours : mieux soignées que les plantes vertes.",'days'],
+ ['s',0,"Préparer la saumure","<b>Dans la casserole, sur le feu.</b> Verser 1,5 L d'eau dans la casserole et la faire frémir ; y verser 150 g de gros sel et remuer à la cuillère en bois jusqu'à dissolution ; retirer du feu et laisser refroidir complètement. Poser ensuite délicatement l'œuf cru dans la saumure froide : il doit flotter et montrer une surface de la taille d'une pièce de 2 €.",1,"Si l'œuf coule, ne lui en voulez pas : c'est la saumure qui manque de sel."],
+ ['s',0,"Mettre en bocaux","Égoutter les olives dans la passoire. Mettre dans chacun des 3 bocaux ébouillantés et secs 1 feuille de laurier, 1 brin de thym, 1 zeste d'orange et 1 gousse d'ail écrasée (au choix), puis y répartir les olives. Verser la saumure (1,5 L en tout) jusqu'à couvrir les olives d'au moins 1 cm, poser le poids, fermer et étiqueter avec la date.",0],
+ ['s',7,"Contrôler chaque semaine","Ranger les 3 bocaux au frais et à l'abri de la lumière pour 4 semaines au moins. Une fois par semaine, vérifier : olives immergées, saumure limpide, pas de moisissure colorée.",1,"La patience est une vertu. La saumure, elle, en a pour deux.",'weeks'],
+ ['s',28,"Goûter et servir","Goûter une olive. Si elle est prête, sortir les olives avec une cuillère propre, les rincer à l'eau froide et les servir.",0,"Si un convive trouve l'olive amère, répondre « elle a du caractère ». Fin du débat."]];
+const C=["Aucune olive piquée, molle ou ramassée au sol","Eau changée chaque jour, olives toujours immergées","Amertume légère au goût avant la mise en saumure","Test de l'œuf réussi, saumure refroidie","Olives couvertes d'au moins 1 cm de saumure, bocaux datés","Saumure limpide, sans moisissure colorée ni odeur de pourri, avant de servir"];
+const N=[["Olives piquées ou abîmées au tri","g1","Mineure","Les écarter ; les olives tombées au sol ne servent pas."],
+ ["Fine pellicule blanche sur la saumure","g1","Mineure","L'écumer, essuyer le bord du bocal, compléter la saumure ; vérifier que les olives restent immergées."],
+ ["Encore très amères après 15 jours d'eau","g2","Récurrente","Prolonger les changements d'eau de 5 jours et goûter de nouveau ; au prochain cycle, inciser les olives."],
+ ["Olives molles, saumure trouble et odeur de pourri, ou moisissure colorée","g3","Majeure","Jeter tout le bocal sans goûter ; prévenir Karine et noter la cause probable dans le journal."]];
+const K="mop-cuis-005-mobile-v1.1";let st={};try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const c0=document.getElementById('c0'),s0=document.getElementById('s0'),tl=document.getElementById('tl'),ck=document.getElementById('ck');
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const add=(v,n)=>{const d=new Date(v+'T12:00:00');d.setDate(d.getDate()+n);return d};
+const fmt=d=>d.toLocaleDateString('fr-FR',{weekday:'short',day:'2-digit',month:'2-digit'});
+if(!st.c0)st.c0=iso(new Date());if(!st.s0)st.s0=iso(add(st.c0,12));
+c0.value=st.c0;s0.value=st.s0;st.s=st.s||[];st.c=st.c||[];st.d=st.d||[];st.w=st.w||[];
+function draw(){
+ tl.innerHTML=S.map((s,i)=>{const base=s[0]=='c'?c0.value:s0.value,d=add(base,s[1]);
+  const lab=s[0]=='c'?'J'+s[1]+(s[6]=='days'?' à J15':''):(s[1]?'Saumure + '+(s[1]==7?'1 sem.':'4 sem.'):'Saumure');
+  let extra='';
+  if(s[6]=='days')extra='<div class="days">'+Array.from({length:15},(_,k)=>'<label'+(k>=9?' class="g"':'')+'><span>J'+(k+1)+'</span><input type="checkbox" data-d="'+k+'"'+(st.d[k]?' checked':'')+'><span>'+add(c0.value,k+1).toLocaleDateString('fr-FR',{day:'2-digit',month:'2-digit'})+'</span>'+(k>=9?'<em>goûter</em>':'')+'</label>').join('')+'</div>';
+  if(s[6]=='weeks')extra='<div class="wk">'+[1,2,3,4].map(w=>'<label><input type="checkbox" data-w="'+(w-1)+'"'+(st.w[w-1]?' checked':'')+'><span>Sem. '+w+' · '+fmt(add(s0.value,7*w))+'</span></label>').join('')+'</div>';
+  return '<li class="st'+(st.s[i]?' done':'')+'" data-i="'+i+'"><div class="hr">'+fmt(d)+'<small>'+lab+'</small></div><div><b>'+s[2]+'</b><p>'+s[3]+'</p>'+extra+'<span class="who'+(s[4]?' e':'')+'">'+(s[4]?'Cuisinier avéré conseillé':'Délégable à un novice')+'</span>'+(s[5]?'<p class="lol"><b>Le mot du chef</b>'+s[5]+'</p>':'')+'</div></li>'}).join('');}
+ck.innerHTML=C.map((c,i)=>'<li><label><input type="checkbox" data-i="'+i+'"'+(st.c[i]?' checked':'')+'><span>'+c+'</span></label></li>').join('');
+document.getElementById('nc').innerHTML=N.map(n=>'<details><summary><span>'+n[0]+'</span><span class="g '+n[1]+'">'+n[2]+'</span></summary><p>'+n[3]+'</p></details>').join('');
+tl.addEventListener('click',e=>{const t=e.target;
+ if(t.dataset.d!==undefined){st.d[+t.dataset.d]=t.checked;save();return}
+ if(t.dataset.w!==undefined){st.w[+t.dataset.w]=t.checked;save();return}
+ if(t.closest('label'))return;
+ const li=t.closest('.st');if(!li)return;const i=+li.dataset.i;st.s[i]=!st.s[i];save();draw();});
+ck.addEventListener('change',e=>{st.c[+e.target.dataset.i]=e.target.checked;save();});
+c0.addEventListener('change',()=>{if(c0.value){st.c0=c0.value;save();draw();}});
+s0.addEventListener('change',()=>{if(s0.value){st.s0=s0.value;save();draw();}});
+document.getElementById('rs').addEventListener('click',()=>{st.s=[];st.c=[];st.d=[];st.w=[];save();draw();ck.querySelectorAll('input').forEach(x=>x.checked=false);});
+draw();
+}
+</script>
+</body></html>

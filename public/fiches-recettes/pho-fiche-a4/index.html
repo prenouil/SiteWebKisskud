@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<title>MOP-CUIS-008 — Soupe phở au bœuf</title>
+<style>
+@page { size: A4; margin: 14mm 14mm 16mm;
+  @bottom-left { content: "MOP-CUIS-008 · Soupe phở au bœuf · v1.1"; font: 7.5pt 'Source Sans 3'; color: #6b8794; }
+  @bottom-right { content: "Page " counter(page) " / " counter(pages); font: 7.5pt 'Source Sans 3'; color: #6b8794; } }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Source Sans 3', sans-serif; font-size: 9.2pt; line-height: 1.3; color: #0B4A66; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+p { margin: 0 0 1.6mm; text-align: justify; hyphens: auto; }
+h1 { font-size: 15pt; margin: 0; line-height: 1.15; }
+h2 { font-size: 11.5pt; margin: 4mm 0 1.5mm; padding-bottom: .8mm; border-bottom: 1.6px solid #FD5203; break-after: avoid; }
+h3 { font-size: 8.5pt; text-transform: uppercase; letter-spacing: .5px; color: #045B62; margin: 3mm 0 1mm; break-after: avoid; }
+.head { background: #F1E8D9; border-radius: 3px; padding: 3mm 4mm; border-bottom: 2.5px solid #0B4A66; margin-bottom: 3mm; }
+.brand { font-size: 8pt; font-weight: 700; letter-spacing: .8px; color: #045B62; text-transform: uppercase; }
+.sub { font-size: 9pt; margin-top: .8mm; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 2mm; font-size: 8.5pt; line-height: 1.22; }
+th, td { border: .6px solid #d9ccb5; padding: .8mm 1.5mm; vertical-align: top; text-align: left; }
+th { background: #0B4A66; color: #fff; font-weight: 600; }
+tr { break-inside: avoid; }
+td.k { font-weight: 600; width: 30%; background: #faf6ef; }
+td.c, th.c { text-align: center; }
+td.v { color: #9aa9b0; font-style: italic; font-size: 7.8pt; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.two table { margin: 0; }
+ul { margin: 0 0 1.6mm; padding-left: 5mm; } li { margin: .3mm 0; }
+ul.chk { list-style: none; padding-left: 0; columns: 2; column-gap: 5mm; }
+ul.chk li { padding-left: 5mm; position: relative; break-inside: avoid; }
+ul.chk li::before { content: ""; position: absolute; left: 0; top: .9mm; width: 2.6mm; height: 2.6mm; border: 1.2px solid #FD5203; }
+.memento { break-before: page; }
+.memento .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2mm; margin: 2mm 0; }
+.memento .facts div { background: #F1E8D9; border-radius: 3px; padding: 1.5mm 2.5mm; font-size: 8.8pt; }
+.memento .facts b { display: block; font-size: 7.2pt; text-transform: uppercase; letter-spacing: .5px; color: #045B62; }
+figure { margin: 1mm 0 1.5mm; text-align: center; }
+figcaption { font-size: 7.8pt; color: #6b8794; }
+.retenir { background: #fff4ec; border-left: 3px solid #FD5203; padding: 1.8mm 3mm; margin: 2mm 0; }
+.annexes { break-before: page; }
+.annexe-b { break-inside: avoid; }
+.foot { margin-top: 4mm; font-style: italic; color: #6b8794; font-size: 8pt; text-align: right; }
+.note { font-size: 8.2pt; color: #3f6a7d; }
+
+@page cl { margin: 0; }
+.annexe-c { page: cl; break-before: page; }
+.cl { width: 210mm; height: 148.4mm; padding: 7mm 9mm; display: flex; flex-direction: column; overflow: hidden; }
+.cl + .cl { border-top: 1px dashed #9aa9b0; }
+.cl .ch { display: flex; justify-content: space-between; align-items: baseline; background: #F1E8D9; border-bottom: 2px solid #0B4A66; border-radius: 3px; padding: 1.8mm 3mm; }
+.cl .ch b { font-size: 13pt; } .cl .ch span { font-size: 7.5pt; color: #045B62; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; }
+.cl .ch .ref { background: #0B4A66; color: #fff; text-transform: none; font-weight: 700; font-size: 7.5pt; padding: .4mm 2mm; border-radius: 2px; margin-right: 2mm; }
+.cl .facts { display: grid; grid-template-columns: repeat(3,1fr); gap: 2mm; margin: 3mm 0; font-size: 9.5pt; }
+.cl .facts div { background: #F1E8D9; border-radius: 3px; padding: 1mm 2mm; }
+.cl .facts i { display: block; font-style: normal; font-size: 6.8pt; font-weight: 700; color: #045B62; text-transform: uppercase; letter-spacing: .5px; }
+.cl .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; font-size: 9.3pt; }
+.cl h4 { font-size: 8.3pt; text-transform: uppercase; letter-spacing: .5px; color: #045B62; margin: 0 0 1mm; border-bottom: 1.4px solid #FD5203; padding-bottom: .5mm; }
+.cl ul { list-style: none; padding: 0; margin: 0 0 2mm; } .cl li { display: flex; gap: 1.8mm; padding: .5mm 0; margin: 0; }
+.cl li::before { content: ""; flex: none; width: 3mm; height: 3mm; border: 1.3px solid #FD5203; margin-top: .6mm; }
+.cl .bref { margin-top: 1mm; font-size: 9.5pt; text-align: justify; hyphens: auto; }
+.cl .foot { font-style: normal; color: #0B4A66; text-align: left; margin-top: auto; display: flex; gap: 3mm; align-items: center; background: #F1E8D9; border-left: 3px solid #FD5203; border-radius: 3px; padding: 1.5mm 3mm; font-size: 8.5pt; }
+.cl .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; margin: 2.5mm 0; font-size: 9.5pt; }
+.cl .field { background: #F1E8D9; border-radius: 3px; padding: 1.2mm 2.5mm; }
+.cl .field i { display: block; font-style: normal; font-size: 7pt; font-weight: 700; color: #045B62; text-transform: uppercase; letter-spacing: .5px; }
+.cl .cb { display: inline-block; width: 3mm; height: 3mm; border: 1.3px solid #FD5203; vertical-align: -0.4mm; margin-left: 1.5mm; }
+.cl .hint { font-size: 9pt; margin: 0 0 2mm; color: #3f6a7d; }
+.cl .alert { margin-top: auto; background: #fbebeb; border-left: 3px solid #c0392b; border-radius: 3px; padding: 1.5mm 3mm; font-size: 8.8pt; }
+.cl .notes { margin-top: 2mm; font-size: 7pt; } .cl .notes i { font-style: normal; font-weight: 700; color: #045B62; text-transform: uppercase; letter-spacing: .5px; } .cl .notes div { border-bottom: .6px solid #c9bda6; height: 6.5mm; }
+.cl .qrimg { width: 18mm; height: 18mm; flex: none; background: #fff; }
+@media screen { html { background: #e9e4da; } body { max-width: 210mm; margin: 16px auto; background: #fff; padding: 14mm; box-shadow: 0 2px 12px rgba(0,0,0,.15); } .annexe-c { margin: 8mm -14mm -14mm; } .cl { width: auto; } }
+@media screen and (max-width: 760px) {
+ html { background: #fff; }
+ body { max-width: none; margin: 0; padding: 14px; box-shadow: none; font-size: 15px; line-height: 1.45; }
+ h1 { font-size: 20px; } h2 { font-size: 17px; } h3 { font-size: 12px; }
+ .two, .memento .facts, .cl .cols, .cl .facts, .cl .row2 { grid-template-columns: 1fr; }
+ table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 13px; }
+ th, td { min-width: 90px; } td.c, th.c, td.x, td.lv { min-width: 40px; width: 40px; } td.k { min-width: 110px; }
+ ul.chk { columns: 1; }
+ .annexe-c { margin: 24px 0 0; }
+ .cl { width: auto; height: auto; padding: 14px 0; }
+ .cl .ch { flex-direction: column; gap: 4px; }
+}
+.lv { text-align: center; font-size: 11pt; line-height: 1; } td.lv { vertical-align: middle; } .lv.n { color: #045B62; font-size: 14pt; } .lv.k2 { color: #FD5203; }
+
+td.vi { padding: .3mm .6mm; vertical-align: middle; }
+.ill { width: 100%; height: 9.5mm; display: block; }
+.memo-ing { display:grid; grid-template-columns: 1.4fr 1fr; gap:4mm; font-size:8.4pt; margin:1.5mm 0; }
+.memo-ing ul { margin:0; padding-left:4mm; columns:2; column-gap:4mm; } .memo-ing ul.one { columns:1; } .memo-ing li { margin:0; break-inside:avoid; }
+figure svg.logi { height: 96mm; width: auto; max-width: 100%; display: block; margin: 0 auto; }
+.cl .scale { display:flex; gap:2.5mm; align-items:center; } .cl .scale span { width:5mm; height:5mm; border:1.3px solid #FD5203; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; font-size:7pt; color:#045B62; }
+@media screen and (max-width: 760px) { .memo-ing { grid-template-columns:1fr; } .memo-ing ul { columns:1; } .ill { height: 40px; } td.vi { min-width: 60px; } figure svg.logi { height: auto; width: 100%; } }
+</style></head><body>
+
+<div class="head">
+  <div class="brand">Lumenescit · Mode opératoire qualité cuisine</div>
+  <h1>Préparer une soupe phở au bœuf</h1>
+  <div class="sub">MOP-CUIS-008 · version 1.1 du 06/12/2026 · à valider par Karine</div>
+</div>
+
+<p>Le mode opératoire décrit comment préparer un phở bò pour 6 personnes : un bouillon d'os de bœuf mijoté 3 h avec oignon et gingembre grillés et épices torréfiées, versé bouillant sur des nouilles de riz et du bœuf cru tranché fin. Compter 4 h, dont 45 min de gestes actifs.</p>
+
+<div class="two">
+<div>
+<h3>Références documentaires</h3>
+<table>
+<tr><td class="k">Référence</td><td>MOP-CUIS-008</td></tr>
+<tr><td class="k">Procédure de rattachement</td><td>Aucune : activité autonome du foyer</td></tr>
+<tr><td class="k">Rédaction · validation</td><td>Claude · Karine</td></tr>
+<tr><td class="k">Pilote</td><td>Karine</td></tr>
+<tr><td class="k">Prochaine revue</td><td>Après la première préparation</td></tr>
+<tr><td class="k">Version numérique</td><td>Doc Claude MOP-CUIS-008 (privé) (contenu) ; cette page web, source du PDF et cible du QR code ; <a href="../pho-mode-cuisine/">version mobile « mode cuisine »</a> (heure de service réglable)</td></tr>
+</table>
+</div>
+<div>
+<h3>Historique des versions</h3>
+<table>
+<tr><th>Version</th><th>Date</th><th>Modification</th><th>Validé par</th></tr>
+<tr><td>1.0</td><td>27/11/2026</td><td>Création</td><td>Karine</td></tr>
+<tr><td>1.1</td><td>06/12/2026</td><td>Quantités rappelées dans les gestes, gestes dans l'ordre d'exécution, temps T-xx, mijotage de 3 h écumage compris, bouillon bouillant au dressage, ingrédients dans le mémento, version mobile</td><td>À valider</td></tr>
+</table>
+<h3>Sommaire</h3>
+<ul>
+<li>Mémento (page 2, à imprimer)</li>
+<li>1 · Avant de commencer (cadre de l'activité ci-dessous)</li>
+<li>2 · Pendant l'exécution</li>
+<li>3 · À la fin</li>
+<li>Annexes A · Lexique, B · Options de surqualité, C · Check-list et carnet de dégustation (A5)</li>
+</ul>
+</div>
+</div>
+
+<h3>Cadre de l'activité</h3>
+<table>
+<tr><td class="k">Objet</td><td>Servir 6 bols de phở bò au bouillon limpide et parfumé, environ 4 h après le premier geste</td></tr>
+<tr><td class="k">Fait générateur</td><td>Repas de phở prévu (en général le week-end), lancement au moins 4 h avant le service</td></tr>
+<tr><td class="k">Domaine d'application</td><td>Cuisine familiale, plaque de cuisson et four ou brûleur à gaz</td></tr>
+<tr><td class="k">Hors périmètre</td><td>Phở gà (poulet) ; version végétarienne ; bouillon express au cube ; cuisson en autocuiseur</td></tr>
+<tr><td class="k">Niveau de compétence global</td><td>Novice : tous les gestes sont délégables, sauf l'assaisonnement du bouillon et le tranchage du bœuf cru</td></tr>
+</table>
+
+<section class="memento">
+<h2>Mémento (page à imprimer)</h2>
+<p><b>MOP-CUIS-008 · version 1.1 · à valider par Karine</b> — Servir 6 bols de phở bò : bouillon limpide, ambré et parfumé, nouilles souples, bœuf rosé cuit par le bouillon bouillant. Le mémento s'imprime seul et s'affiche en cuisine ; le détail suit l'ordre de l'exécution (avant, pendant, à la fin), à consulter au besoin.</p>
+<div class="facts">
+  <div><b>Pour</b>6 personnes (6 grands bols)</div>
+  <div><b>Préparation</b>45 min de gestes actifs</div>
+  <div><b>Cuisson</b>3 h 30, dont 3 h de mijotage sans intervention</div>
+</div>
+<div class="memo-ing"><div><h3 style="margin-top:0">Ingrédients (6 personnes)</h3><ul>
+<li>Os à moelle et de genou, sciés : 2 kg</li><li>Jarret ou plat de côte : 500 g</li><li>Faux-filet ou rumsteck qualité tartare : 400 g</li><li>Oignons jaunes : 2 gros</li><li>Gingembre : 80 g (8 cm)</li><li>Badiane 5 étoiles · cannelle 1 bâton · girofle 6 clous · coriandre en graines 1 c. à s. · fenouil en graines 1 c. à c.</li><li>Eau froide : 5 L</li><li>Nuoc-mâm 4 c. à s. · sucre roux 30 g · sel 1 c. à s.</li><li>Nouilles de riz plates : 500 g</li><li>Soja 200 g · basilic thaï et coriandre 1 bouquet chacun</li><li>Oignons nouveaux 3 · citrons verts 2 · piment 1</li><li>Hoisin et sriracha</li></ul></div>
+<div><h3 style="margin-top:0">Ustensiles</h3><ul class="one"><li>Faitout de 8 L au moins</li><li>Gril du four (ou brûleur, ou poêle en fonte)</li><li>Poêle à sec · mousseline à épices</li><li>Écumoire · louche</li><li>Chinois, étamine, bassine</li><li>Casserole de 3 L</li><li>Couteau de chef · planche</li><li>6 grands bols de 750 ml</li></ul></div></div>
+<figure><svg class="logi" viewBox="10 48 740 900" xmlns="http://www.w3.org/2000/svg" font-family="Source Sans 3, sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6b75"/></marker></defs><g fill="none" stroke="#5b6b75" stroke-width="1.25"><path d="M380 112V148" marker-end="url(#ar)"/><path d="M380 200V236" marker-end="url(#ar)"/><path d="M380 288V324" marker-end="url(#ar)"/><path d="M380 376V412" marker-end="url(#ar)"/><path d="M380 464V498" marker-end="url(#ar)"/><path d="M380 570V604" marker-end="url(#ar)"/><path d="M380 656V690" marker-end="url(#ar)"/><path d="M380 762V796" marker-end="url(#ar)"/><path d="M380 848V884" marker-end="url(#ar)"/><path d="M480 534H545.0" marker-end="url(#ar)"/><path d="M640 508V438H510.0" marker-end="url(#ar)"/><path d="M480 726H545.0" marker-end="url(#ar)"/><path d="M640 752V910H510.0" marker-end="url(#ar)"/><line x1="216.0" y1="262" x2="250.0" y2="262" stroke-dasharray="4 3"/><line x1="216.0" y1="438" x2="250.0" y2="438" stroke-dasharray="4 3"/><line x1="216.0" y1="630" x2="250.0" y2="630" stroke-dasharray="4 3"/></g><rect x="250.0" y="60.0" width="260" height="52" rx="8" fill="#045B62" fill-opacity="0.12" stroke="#045B62" stroke-width="2"/><text x="380" y="82" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2a33">Repas de phở prévu</text><text x="380" y="100" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">lancer 4 h avant le service</text><rect x="250.0" y="148.0" width="260" height="52" rx="8" fill="none" fill-opacity="1" stroke="#5b6b75" stroke-width="1.25"/><text x="380" y="170" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2a33">1-2 · Blanchir os et jarret</text><text x="380" y="188" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">et griller oignons, gingembre</text><rect x="250.0" y="236.0" width="260" height="52" rx="8" fill="none" fill-opacity="1" stroke="#5b6b75" stroke-width="1.25"/><text x="380" y="258" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2a33">3 · Mijoter au frémissement</text><text x="380" y="276" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">3 h, écumer les 20 premières min</text><rect x="250.0" y="324.0" width="260" height="52" rx="8" fill="none" fill-opacity="1" stroke="#5b6b75" stroke-width="1.25"/><text x="380" y="346" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2a33">4 · Ajouter les épices</text><text x="380" y="364" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">torréfiées, 1 h avant la fin</text><rect x="250.0" y="412.0" width="260" height="52" rx="8" fill="none" fill-opacity="1" stroke="#5b6b75" stroke-width="1.25"/><text x="380" y="434" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2a33">5 · Filtrer et assaisonner</text><text x="380" y="452" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">chinois, étamine, nuoc-mâm</text><polygon points="280,534 380,498 480,534 380,570" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="380" y="538" text-anchor="middle" font-size="13" font-weight="400" fill="#1d2a33">Bouillon limpide ?</text><rect x="250.0" y="604.0" width="260" height="52" rx="8" fill="none" fill-opacity="1" stroke="#5b6b75" stroke-width="1.25"/><text x="380" y="626" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2a33">6 · Trancher le bœuf cru</text><text x="380" y="644" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">2 mm, contre le fil</text><polygon points="280,726 380,690 480,726 380,762" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="380" y="730" text-anchor="middle" font-size="13" font-weight="400" fill="#1d2a33">Bœuf cru sain ?</text><rect x="250.0" y="796.0" width="260" height="52" rx="8" fill="none" fill-opacity="1" stroke="#5b6b75" stroke-width="1.25"/><text x="380" y="818" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2a33">7-8 · Garnitures et nouilles</text><text x="380" y="836" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">herbes, soja ; nouilles rincées</text><rect x="250.0" y="884.0" width="260" height="52" rx="8" fill="#045B62" fill-opacity="0.12" stroke="#045B62" stroke-width="2"/><text x="380" y="906" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2a33">9 · Dresser les 6 bols</text><text x="380" y="924" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">bouillon bouillant sur le bœuf</text><rect x="20.0" y="236.0" width="196" height="52" rx="8" fill="none" fill-opacity="1" stroke="#5b6b75" stroke-width="1.25" stroke-dasharray="4 3"/><text x="118" y="258" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">+ option annexe B</text><text x="118" y="276" text-anchor="middle" font-size="13" font-weight="400" fill="#1d2a33">Mijoter 6 h</text><rect x="20.0" y="412.0" width="196" height="52" rx="8" fill="none" fill-opacity="1" stroke="#5b6b75" stroke-width="1.25" stroke-dasharray="4 3"/><text x="118" y="434" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">+ option annexe B</text><text x="118" y="452" text-anchor="middle" font-size="13" font-weight="400" fill="#1d2a33">Dégraisser la veille</text><rect x="20.0" y="604.0" width="196" height="52" rx="8" fill="none" fill-opacity="1" stroke="#5b6b75" stroke-width="1.25" stroke-dasharray="4 3"/><text x="118" y="626" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">+ option annexe B</text><text x="118" y="644" text-anchor="middle" font-size="13" font-weight="400" fill="#1d2a33">Congeler 20 min</text><rect x="545.0" y="508.0" width="190" height="52" rx="8" fill="none" fill-opacity="1" stroke="#5b6b75" stroke-width="1.25"/><text x="640" y="530" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2a33">Repasser à l’étamine</text><text x="640" y="548" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">écart mineur</text><rect x="545.0" y="700.0" width="190" height="52" rx="8" fill="#c0392b" fill-opacity="0.12" stroke="#c0392b" stroke-width="2"/><text x="640" y="722" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2a33">Jeter le bœuf cru</text><text x="640" y="740" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">écart majeur, prévenir</text><text x="388" y="590" text-anchor="start" font-size="11.5" font-weight="400" fill="#5b6b75">oui</text><text x="388" y="782" text-anchor="start" font-size="11.5" font-weight="400" fill="#5b6b75">oui</text><text x="512" y="524" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">non</text><text x="512" y="716" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5b6b75">non</text><text x="632" y="830" text-anchor="end" font-size="11.5" font-weight="400" fill="#5b6b75">sans bœuf cru</text></svg><figcaption>Logigramme · fait générateur, 9 gestes, 2 contrôles, 3 options de surqualité</figcaption></figure>
+<div class="retenir"><p style="margin:0"><b>À retenir</b> : garder le bouillon au frémissement, jamais à gros bouillons, pour qu'il reste limpide ; mettre les épices dans la dernière heure seulement ; verser le bouillon bouillant directement sur le bœuf cru.</p></div>
+<table>
+<tr><th style="width:34%">Je vois…</th><th>Je fais…</th><th class="c" style="width:13%">Gravité</th></tr>
+<tr><td>Nouilles collées en bloc</td><td>Les passer sous l'eau chaude et les séparer à la main avant de dresser</td><td class="c">Mineure</td></tr>
+<tr><td>Bouillon trouble à la filtration</td><td>Le repasser à l'étamine ; au prochain cycle, baisser le feu dès l'ébullition (frémissement)</td><td class="c">Mineure</td></tr>
+<tr><td>Bouillon amer ou trop anisé</td><td>Allonger d'eau bouillante et réajuster l'assaisonnement ; vérifier la durée des épices et la torréfaction, noter la cause dans le journal</td><td class="c">Récurrente</td></tr>
+<tr><td>Bœuf cru à l'odeur aigre, gris ou verdâtre, ou resté plus de 2 h hors du réfrigérateur</td><td>Ne pas le servir cru : le jeter ; servir le phở avec la viande du bouillon ou sans viande ; prévenir le pilote</td><td class="c"><b>Majeure</b></td></tr>
+</table>
+</section>
+
+<h2 style="break-before:page">1 · Avant de commencer</h2>
+<p>Ce qu'il faut réunir avant le premier geste : les ingrédients et les ustensiles ; le cadre de l'activité figure en page 1. Les termes culinaires sont définis en annexe A ; les gestes facultatifs de surqualité sont en annexe B. Chaque ressource porte un critère d'acceptation observable, illustré par un visuel si possible.</p>
+
+<h3>Ingrédients à l'entrée (à l'achat)</h3>
+<table>
+<tr><th style="width:24%">Ingrédient</th><th style="width:34%">Quantité</th><th>Critère d'acceptation</th><th style="width:11%">Visuel</th></tr>
+<tr><td>Os de bœuf à moelle et os de genou</td><td>2 kg, sciés en tronçons</td><td>Rouge rosé, sans odeur ; demandés sciés au boucher</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><g fill="#efe4cf" stroke="#c9b48f" stroke-width="1.2"><circle cx="20" cy="22" r="6"/><circle cx="20" cy="32" r="6"/><circle cx="70" cy="22" r="6"/><circle cx="70" cy="32" r="6"/><rect x="20" y="22" width="50" height="10" rx="4"/></g><rect x="21" y="23" width="48" height="8" fill="#efe4cf"/><circle cx="42" cy="52" r="13" fill="#efe4cf" stroke="#c9b48f" stroke-width="1.2"/><circle cx="42" cy="52" r="7" fill="#c98a3e"/><path d="M62 60 q6 -18 24 -12 q6 10 -6 16 q-10 4 -18 -4z" fill="#b5443a"/></g></svg></td></tr>
+<tr><td>Jarret ou plat de côte de bœuf</td><td>500 g</td><td>Viande ferme, rouge vif</td><td></td></tr>
+<tr><td>Faux-filet ou rumsteck, à servir cru</td><td>400 g</td><td>Qualité « à consommer cru » (type tartare), acheté le jour même</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><rect x="12" y="44" width="76" height="14" rx="4" fill="#d9b27c"/><path d="M20 44 q4 -22 32 -24 q28 -2 28 16 q1 8 -8 8 z" fill="#b5443a"/><path d="M30 36 q12 -8 26 -4 M42 27 q10 2 18 9" fill="none" stroke="#f3d6d0" stroke-width="1.5"/></g></svg></td></tr>
+<tr><td>Oignons jaunes</td><td>2 gros</td><td>Fermes, peau sèche</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><circle cx="34" cy="44" r="18" fill="#d9a441"/><path d="M34 26 q-7 18 0 36 M34 26 q7 18 0 36 M34 26 q-15 18 0 36 M34 26 q15 18 0 36" fill="none" stroke="#b07d26" stroke-width="1"/><path d="M32 27 l1 -10 l3 0 l0 10z" fill="#8a5a1a"/><g fill="#d8b27a" stroke="#a9824a" stroke-width="1"><ellipse cx="70" cy="50" rx="15" ry="8"/><ellipse cx="78" cy="39" rx="6" ry="9"/><ellipse cx="62" cy="40" rx="5" ry="7"/></g></g></svg></td></tr>
+<tr><td>Gingembre frais</td><td>1 morceau de 8 cm (80 g)</td><td>Peau lisse, chair juteuse et non fibreuse</td><td></td></tr>
+<tr><td>Épices entières</td><td>5 étoiles de badiane, 1 bâton de cannelle, 6 clous de girofle, 1 c. à s. de graines de coriandre, 1 c. à c. de graines de fenouil</td><td>Entières, odorantes quand on les froisse</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><polygon points="52,38 40.6,39.9 47.3,49.3 37.9,42.6 36,54 34.1,42.6 24.7,49.3 31.4,39.9 20,38 31.4,36.1 24.7,26.7 34.1,33.4 36,22 37.9,33.4 47.3,26.7 40.6,36.1" fill="#7a4127"/><circle cx="36" cy="38" r="3" fill="#4a2c1d"/><rect x="60" y="18" width="10" height="42" rx="3" fill="#9a5a32" transform="rotate(18 65 39)"/><path d="M62 22 l8 36" stroke="#7a4127" stroke-width="1" transform="rotate(18 65 39)"/><g fill="#4a2c1d"><circle cx="80" cy="58" r="2.6"/><circle cx="87" cy="52" r="2.6"/><circle cx="86" cy="62" r="2.6"/></g></g></svg></td></tr>
+<tr><td>Eau</td><td>5 L</td><td>Eau froide du robinet, sans odeur</td><td></td></tr>
+<tr><td>Nuoc-mâm</td><td>4 c. à s.</td><td>Liquide ambré et clair</td><td></td></tr>
+<tr><td>Sucre roux ou sucre candi</td><td>30 g</td><td>Sec, sans grumeaux</td><td></td></tr>
+<tr><td>Sel fin</td><td>1 c. à s.</td><td>—</td><td></td></tr>
+<tr><td>Nouilles de riz plates (bánh phở)</td><td>500 g sèches</td><td>Largeur 3 à 5 mm</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><rect x="16" y="24" width="68" height="30" rx="4" fill="#f6f1e4" stroke="#c9b48f"/><path d="M20 31 h60 M20 37 h60 M20 43 h60 M20 49 h60" stroke="#e2d6bd" stroke-width="1.2"/><rect x="44" y="22" width="12" height="34" rx="2" fill="#FD5203"/></g></svg></td></tr>
+<tr><td>Pousses de soja</td><td>200 g</td><td>Blanches et croquantes, sans bout brun</td><td></td></tr>
+<tr><td>Herbes fraîches</td><td>1 bouquet de basilic thaï, 1 bouquet de coriandre</td><td>Feuilles fermes, sans jaunissement</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><ellipse cx="50" cy="46" rx="38" ry="16" fill="#ffffff" stroke="#0B4A66" stroke-width="1.5"/><g fill="#3f8a4a"><ellipse cx="30" cy="42" rx="10" ry="4" transform="rotate(-25 30 42)"/><ellipse cx="36" cy="48" rx="10" ry="4" transform="rotate(20 36 48)"/><ellipse cx="26" cy="50" rx="8" ry="3.5" transform="rotate(5 26 50)"/></g><path d="M44 40 q6 2 12 -2 M46 45 q6 2 12 -2 M45 50 q6 2 12 -1" fill="none" stroke="#d8cfb4" stroke-width="2" stroke-linecap="round"/><path d="M64 48 a11 11 0 0 1 20 -6 z" fill="#8cc43c" stroke="#5e8f22"/><path d="M62 56 q10 4 20 -2" stroke="#d6332b" stroke-width="4" stroke-linecap="round" fill="none"/></g></svg></td></tr>
+<tr><td>Oignons nouveaux</td><td>3</td><td>Tiges vertes fermes</td><td></td></tr>
+<tr><td>Citrons verts</td><td>2</td><td>Peau fine et brillante</td><td></td></tr>
+<tr><td>Piment rouge frais</td><td>1</td><td>Ferme et brillant</td><td></td></tr>
+<tr><td>Sauces de table</td><td>Sauce hoisin et sriracha, 1 flacon de chaque</td><td>Dans leur date</td><td></td></tr>
+</table>
+
+<h3>Ustensiles et équipements</h3>
+<table>
+<tr><th style="width:40%">Ustensile ou équipement</th><th>Réglage ou caractéristique</th></tr>
+<tr><td>Grand faitout</td><td>8 L au moins, avec couvercle</td></tr>
+<tr><td>Gril du four, brûleur à gaz ou poêle en fonte</td><td>Gril à pleine puissance, ou feu vif à sec</td></tr>
+<tr><td>Poêle à sec</td><td>Feu moyen, pour torréfier les épices</td></tr>
+<tr><td>Mousseline ou boule à épices</td><td>Assez grande pour toutes les épices</td></tr>
+<tr><td>Écumoire et louche</td><td>—</td></tr>
+<tr><td>Chinois ou passoire fine, étamine</td><td>Pour filtrer le bouillon</td></tr>
+<tr><td>Grande casserole</td><td>3 L au moins, pour les nouilles</td></tr>
+<tr><td>Couteau de chef et planche</td><td>Lame bien affûtée, pour trancher le bœuf à 2 mm</td></tr>
+<tr><td>6 grands bols</td><td>750 ml environ, chauffés à l'eau chaude avant de dresser</td></tr>
+</table>
+
+<h3>Précautions d'usage</h3>
+<p>Le bouillon qui déborde brûle la plaque et éteint le gaz, et le gril du four peut enflammer la peau des oignons s'il est laissé sans surveillance.</p>
+<table>
+<tr><th style="width:28%">Situation</th><th>Je fais…</th><th>J'évite…</th></tr>
+<tr><td>Mijotage de 3 h</td><td>Laisser 5 cm entre le bouillon et le bord, couvercle entrouvert</td><td>Le faitout plein à ras bord, couvercle fermé</td></tr>
+<tr><td>Grillage des oignons et du gingembre</td><td>Rester devant le four, porte entrouverte, sortir dès que la peau noircit</td><td>Quitter la cuisine pendant le grillage</td></tr>
+<tr><td>Filtration du bouillon chaud</td><td>Poser le chinois sur une bassine stable, verser à la louche</td><td>Verser le faitout de 8 L d'un seul geste</td></tr>
+</table>
+
+<h2>2 · Pendant l'exécution</h2>
+<p>Chaque geste se nomme par un verbe d'action concret et porte un repère qui permet de savoir qu'il est réussi. La colonne Niveau indique qui peut le réaliser : <span class="lv n">●</span> délégable à un novice ; <span class="lv k2">★</span> cuisinier avéré conseillé (sait assaisonner un bouillon et manier un couteau de chef). Un geste qui admet une option de surqualité la signale dans sa ligne. Les temps T-xx se comptent avant le service (T0) : la version mobile les convertit en heures réelles. Les gestes 1 et 2 se font en même temps ; les gestes 6 et 7 pendant la dernière heure de mijotage. L'ajout des épices en fin de cuisson (geste 4) reste dans le déroulé malgré le retour au faitout : 3 h d'épices donnent un bouillon amer, le gain de résultat est substantiel.</p>
+<table>
+<thead>
+<tr><th class="c" style="width:4%">#</th><th style="width:47%">Geste</th><th>Repère de réussite</th><th class="c" style="width:7%">Niveau</th><th style="width:11%">Visuel</th></tr>
+</thead>
+<tr><td class="c">1</td><td><b>T-4 h</b> — Blanchir : mettre les 2 kg d'os et les 500 g de jarret dans le faitout, les couvrir d'eau froide, poser le faitout sur le feu, porter à ébullition et laisser bouillir 10 min ; égoutter, puis rincer les os, le jarret et le faitout</td><td>Os sans écume grise, faitout propre</td><td class="lv n">●</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><path d="M18 34 h64 l-6 22 a26 6 0 0 1 -52 0z" fill="#9fb3bd"/><g fill="#ffffff"><circle cx="34" cy="46" r="1.6"/><circle cx="44" cy="48" r="1.6"/><circle cx="54" cy="48" r="1.6"/><circle cx="64" cy="46" r="1.6"/></g><g fill="#f4efe4" stroke="#c9b48f" stroke-width="1.2"><circle cx="30" cy="22" r="5"/><circle cx="30" cy="30" r="5"/><circle cx="70" cy="22" r="5"/><circle cx="70" cy="30" r="5"/><rect x="30" y="21" width="40" height="9" rx="4"/></g><rect x="31" y="22" width="38" height="7" fill="#f4efe4"/></g></svg></td></tr>
+<tr><td class="c">2</td><td><b>T-4 h</b> — Allumer le gril du four à pleine puissance ; couper les 2 gros oignons en deux, poser les demi-oignons et le gingembre entier (80 g) sur la plaque du four, puis les griller 10 à 15 min sous le gril, en les retournant (sans gril : à la flamme du brûleur à gaz, ou dans la poêle en fonte à sec, sur feu vif)</td><td>Peau noircie par endroits, chair tendre et parfumée</td><td class="lv n">●</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><path d="M12 52 a22 22 0 0 1 44 0 z" fill="#e7c37a"/><path d="M19 52 a15 15 0 0 1 30 0 M26 52 a8 8 0 0 1 16 0" stroke="#c99a45" fill="none" stroke-width="1.2"/><path d="M12 52 a22 22 0 0 1 9 -17 l5 7 l-4 10z" fill="#2e2420"/><path d="M44 33 a22 22 0 0 1 12 19 h-6 l-3 -8z" fill="#2e2420"/><g fill="#d8b27a" stroke="#a9824a" stroke-width="1"><ellipse cx="74" cy="50" rx="14" ry="8"/><ellipse cx="80" cy="39" rx="6" ry="9"/></g><g fill="#2e2420"><ellipse cx="68" cy="48" rx="5" ry="3"/><ellipse cx="80" cy="36" rx="3" ry="4"/><ellipse cx="80" cy="53" rx="4" ry="2.5"/></g></g></svg></td></tr>
+<tr><td class="c">3</td><td><b>T-3 h 35</b> — Remettre les os et le jarret dans le faitout propre, ajouter les oignons et le gingembre grillés, puis verser 5 L d'eau froide ; poser le faitout sur le feu et porter à ébullition (environ 15 min) ; écumer pendant les 20 premières minutes, puis baisser le feu pour garder un frémissement ; compter 3 h de mijotage depuis l'ébullition, couvercle entrouvert. <i>Option de surqualité : mijoter 6 h (annexe B)</i><br><i style="color:#3f6a7d">Le bouillon frémit, il ne bout pas : c'est un bouillon zen, pas un bouillon en colère.</i></td><td>Frémissement régulier (quelques bulles en surface), surface sans écume grise</td><td class="lv n">●</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><path d="M40 18 q-4 -5 0 -10 M52 18 q-4 -5 0 -10 M64 18 q-4 -5 0 -10" fill="none" stroke="#9fb3bd" stroke-width="1.6"/><rect x="10" y="32" width="12" height="5" rx="2" fill="#0B4A66"/><rect x="78" y="32" width="12" height="5" rx="2" fill="#0B4A66"/><rect x="20" y="28" width="60" height="34" rx="4" fill="#0B4A66"/><ellipse cx="50" cy="28" rx="30" ry="6" fill="#d99a3a"/><g fill="#f0c878"><ellipse cx="40" cy="27" rx="3" ry="1.2"/><ellipse cx="58" cy="29" rx="2.5" ry="1"/></g></g></svg></td></tr>
+<tr><td class="c">4</td><td><b>T-1 h 20</b> — Poser la poêle à sec sur feu moyen et y torréfier 2 min, en remuant, les 5 étoiles de badiane, le bâton de cannelle, les 6 clous de girofle, 1 c. à s. de graines de coriandre et 1 c. à c. de graines de fenouil ; les enfermer dans la mousseline, puis les plonger dans le bouillon, 1 h avant la fin du mijotage ; retirer le jarret dès qu'il est tendre</td><td>Épices parfumées, aucune noircie ; jarret qui se défait à la fourchette</td><td class="lv n">●</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><polygon points="52,38 40.6,39.9 47.3,49.3 37.9,42.6 36,54 34.1,42.6 24.7,49.3 31.4,39.9 20,38 31.4,36.1 24.7,26.7 34.1,33.4 36,22 37.9,33.4 47.3,26.7 40.6,36.1" fill="#7a4127"/><circle cx="36" cy="38" r="3" fill="#4a2c1d"/><rect x="60" y="18" width="10" height="42" rx="3" fill="#9a5a32" transform="rotate(18 65 39)"/><path d="M62 22 l8 36" stroke="#7a4127" stroke-width="1" transform="rotate(18 65 39)"/><g fill="#4a2c1d"><circle cx="80" cy="58" r="2.6"/><circle cx="87" cy="52" r="2.6"/><circle cx="86" cy="62" r="2.6"/></g></g></svg></td></tr>
+<tr><td class="c">5</td><td><b>T-20 min</b> — Poser le chinois doublé d'étamine sur une bassine stable, puis y verser le bouillon à la louche ; remettre le bouillon filtré dans le faitout propre, sur le feu, l'assaisonner avec 4 c. à s. de nuoc-mâm, 30 g de sucre roux et 1 c. à s. de sel, et le garder au frémissement. <i>Option de surqualité : dégraisser à froid la veille (annexe B)</i></td><td>Bouillon limpide et ambré, environ 3 L ; salé, légèrement sucré, parfum d'anis</td><td class="lv k2">★</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><path d="M40 18 q-4 -5 0 -10 M52 18 q-4 -5 0 -10 M64 18 q-4 -5 0 -10" fill="none" stroke="#9fb3bd" stroke-width="1.6"/><rect x="10" y="32" width="12" height="5" rx="2" fill="#0B4A66"/><rect x="78" y="32" width="12" height="5" rx="2" fill="#0B4A66"/><rect x="20" y="28" width="60" height="34" rx="4" fill="#0B4A66"/><ellipse cx="50" cy="28" rx="30" ry="6" fill="#d99a3a"/><g fill="#f0c878"><ellipse cx="40" cy="27" rx="3" ry="1.2"/><ellipse cx="58" cy="29" rx="2.5" ry="1"/></g></g></svg></td></tr>
+<tr><td class="c">6</td><td><b>T-1 h</b> — Trancher les 400 g de bœuf cru le plus finement possible, contre le fil, et le réserver au réfrigérateur ; émincer le jarret. <i>Option de surqualité : passer le bœuf 20 min au congélateur avant (annexe B)</i></td><td>Tranches de 2 mm environ, presque translucides</td><td class="lv k2">★</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><rect x="12" y="44" width="76" height="14" rx="4" fill="#d9b27c"/><path d="M20 44 q4 -22 32 -24 q28 -2 28 16 q1 8 -8 8 z" fill="#b5443a"/><path d="M30 36 q12 -8 26 -4 M42 27 q10 2 18 9" fill="none" stroke="#f3d6d0" stroke-width="1.5"/></g></svg></td></tr>
+<tr><td class="c">7</td><td><b>T-45 min</b> — Préparer les garnitures : laver et égoutter 1 bouquet de basilic thaï, 1 bouquet de coriandre et 200 g de pousses de soja, ciseler les 3 oignons nouveaux, couper les 2 citrons verts en quartiers et le piment en rondelles, puis les disposer sur un plat</td><td>Plat de garnitures prêt, herbes sèches</td><td class="lv n">●</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><ellipse cx="50" cy="46" rx="38" ry="16" fill="#ffffff" stroke="#0B4A66" stroke-width="1.5"/><g fill="#3f8a4a"><ellipse cx="30" cy="42" rx="10" ry="4" transform="rotate(-25 30 42)"/><ellipse cx="36" cy="48" rx="10" ry="4" transform="rotate(20 36 48)"/><ellipse cx="26" cy="50" rx="8" ry="3.5" transform="rotate(5 26 50)"/></g><path d="M44 40 q6 2 12 -2 M46 45 q6 2 12 -2 M45 50 q6 2 12 -1" fill="none" stroke="#d8cfb4" stroke-width="2" stroke-linecap="round"/><path d="M64 48 a11 11 0 0 1 20 -6 z" fill="#8cc43c" stroke="#5e8f22"/><path d="M62 56 q10 4 20 -2" stroke="#d6332b" stroke-width="4" stroke-linecap="round" fill="none"/></g></svg></td></tr>
+<tr><td class="c">8</td><td><b>T-15 min</b> — Poser la grande casserole d'eau sur le feu et porter à ébullition ; y cuire les 500 g de nouilles selon le paquet, les égoutter, puis les rincer à l'eau tiède</td><td>Nouilles souples, encore fermes, qui se séparent</td><td class="lv n">●</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><rect x="16" y="24" width="68" height="30" rx="4" fill="#f6f1e4" stroke="#c9b48f"/><path d="M20 31 h60 M20 37 h60 M20 43 h60 M20 49 h60" stroke="#e2d6bd" stroke-width="1.2"/><rect x="44" y="22" width="12" height="34" rx="2" fill="#FD5203"/></g></svg></td></tr>
+<tr><td class="c">9</td><td><b>T-5 min</b> — Dresser : chauffer les 6 bols à l'eau chaude et les vider ; répartir les nouilles dans les bols, poser le jarret émincé et le bœuf cru, parsemer d'oignon nouveau ; porter le bouillon à ébullition, puis verser 2 louches (environ 500 ml) de bouillon bouillant sur la viande de chaque bol ; servir avec le plat de garnitures et les sauces<br><i style="color:#3f6a7d">Le bœuf finit de cuire dans le bol : le seul plat qui termine sa cuisson à table sans aide.</i></td><td>Le bœuf cru devient rosé au contact du bouillon ; bol fumant</td><td class="lv n">●</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><path d="M62 4 L94 26 M68 2 L96 22" stroke="#8a5a2a" stroke-width="2" stroke-linecap="round"/><path d="M12 30 h76 a38 30 0 0 1 -76 0z" fill="#ffffff" stroke="#0B4A66" stroke-width="2"/><path d="M17 42 q33 14 66 0" fill="none" stroke="#FD5203" stroke-width="3"/><ellipse cx="50" cy="30" rx="37" ry="7" fill="#d99a3a"/><path d="M22 31 q7 -3 14 0 q7 3 14 0 q7 -3 14 0 q7 3 14 0" fill="none" stroke="#f6f1e4" stroke-width="1.6"/><g fill="#e08a8a"><ellipse cx="42" cy="28" rx="7" ry="3"/><ellipse cx="56" cy="29" rx="7" ry="3"/></g><g fill="#3f8a4a"><ellipse cx="30" cy="28" rx="4" ry="1.8"/><ellipse cx="68" cy="30" rx="4" ry="1.8"/><circle cx="48" cy="32" r="1.4"/><circle cx="62" cy="26" r="1.4"/></g><path d="M70 26 a6 6 0 0 1 10 2 z" fill="#8cc43c"/><path d="M38 14 q-4 -5 0 -10 M50 14 q-4 -5 0 -10" fill="none" stroke="#9fb3bd" stroke-width="1.6"/></g></svg></td></tr>
+</table>
+
+<h3>Produits intermédiaires (repères en cours de route)</h3>
+<table>
+<tr><th style="width:26%">Préparation</th><th style="width:26%">Repère</th><th>Aspect attendu</th><th style="width:11%">Visuel</th></tr>
+<tr><td>Os blanchis (geste 1)</td><td>Après 10 min d'ébullition et rinçage</td><td>Os gris clair, sans dépôt</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><path d="M18 34 h64 l-6 22 a26 6 0 0 1 -52 0z" fill="#9fb3bd"/><g fill="#ffffff"><circle cx="34" cy="46" r="1.6"/><circle cx="44" cy="48" r="1.6"/><circle cx="54" cy="48" r="1.6"/><circle cx="64" cy="46" r="1.6"/></g><g fill="#f4efe4" stroke="#c9b48f" stroke-width="1.2"><circle cx="30" cy="22" r="5"/><circle cx="30" cy="30" r="5"/><circle cx="70" cy="22" r="5"/><circle cx="70" cy="30" r="5"/><rect x="30" y="21" width="40" height="9" rx="4"/></g><rect x="31" y="22" width="38" height="7" fill="#f4efe4"/></g></svg></td></tr>
+<tr><td>Oignons et gingembre grillés (geste 2)</td><td>Après 10 à 15 min</td><td>Peau noire par plaques, chair dorée</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><path d="M12 52 a22 22 0 0 1 44 0 z" fill="#e7c37a"/><path d="M19 52 a15 15 0 0 1 30 0 M26 52 a8 8 0 0 1 16 0" stroke="#c99a45" fill="none" stroke-width="1.2"/><path d="M12 52 a22 22 0 0 1 9 -17 l5 7 l-4 10z" fill="#2e2420"/><path d="M44 33 a22 22 0 0 1 12 19 h-6 l-3 -8z" fill="#2e2420"/><g fill="#d8b27a" stroke="#a9824a" stroke-width="1"><ellipse cx="74" cy="50" rx="14" ry="8"/><ellipse cx="80" cy="39" rx="6" ry="9"/></g><g fill="#2e2420"><ellipse cx="68" cy="48" rx="5" ry="3"/><ellipse cx="80" cy="36" rx="3" ry="4"/><ellipse cx="80" cy="53" rx="4" ry="2.5"/></g></g></svg></td></tr>
+<tr><td>Bouillon filtré (geste 5)</td><td>Après 3 h de frémissement</td><td>Limpide, ambré, quelques yeux de gras en surface</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><path d="M40 18 q-4 -5 0 -10 M52 18 q-4 -5 0 -10 M64 18 q-4 -5 0 -10" fill="none" stroke="#9fb3bd" stroke-width="1.6"/><rect x="10" y="32" width="12" height="5" rx="2" fill="#0B4A66"/><rect x="78" y="32" width="12" height="5" rx="2" fill="#0B4A66"/><rect x="20" y="28" width="60" height="34" rx="4" fill="#0B4A66"/><ellipse cx="50" cy="28" rx="30" ry="6" fill="#d99a3a"/><g fill="#f0c878"><ellipse cx="40" cy="27" rx="3" ry="1.2"/><ellipse cx="58" cy="29" rx="2.5" ry="1"/></g></g></svg></td></tr>
+</table>
+
+<h2 style="break-before:page">3 · À la fin</h2>
+<h3>Produit fini = résultat attendu</h3>
+<table>
+<tr><th style="width:12%">Plat</th><th style="width:34%">Portion</th><th>Aspect attendu = sortie vérifiable de l'étape</th><th style="width:11%">Visuel</th></tr>
+<tr><td>Phở bò</td><td>6 grands bols : environ 80 g de nouilles sèches, 70 g de bœuf et 500 ml de bouillon par bol</td><td>Bouillon limpide et ambré, fumant ; nouilles souples ; bœuf rosé ; garnitures fraîches servies à part</td><td class="vi"><svg class="ill" viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><g><path d="M62 4 L94 26 M68 2 L96 22" stroke="#8a5a2a" stroke-width="2" stroke-linecap="round"/><path d="M12 30 h76 a38 30 0 0 1 -76 0z" fill="#ffffff" stroke="#0B4A66" stroke-width="2"/><path d="M17 42 q33 14 66 0" fill="none" stroke="#FD5203" stroke-width="3"/><ellipse cx="50" cy="30" rx="37" ry="7" fill="#d99a3a"/><path d="M22 31 q7 -3 14 0 q7 3 14 0 q7 -3 14 0 q7 3 14 0" fill="none" stroke="#f6f1e4" stroke-width="1.6"/><g fill="#e08a8a"><ellipse cx="42" cy="28" rx="7" ry="3"/><ellipse cx="56" cy="29" rx="7" ry="3"/></g><g fill="#3f8a4a"><ellipse cx="30" cy="28" rx="4" ry="1.8"/><ellipse cx="68" cy="30" rx="4" ry="1.8"/><circle cx="48" cy="32" r="1.4"/><circle cx="62" cy="26" r="1.4"/></g><path d="M70 26 a6 6 0 0 1 10 2 z" fill="#8cc43c"/><path d="M38 14 q-4 -5 0 -10 M50 14 q-4 -5 0 -10" fill="none" stroke="#9fb3bd" stroke-width="1.6"/></g></svg></td></tr>
+</table>
+
+<h3>Points de contrôle</h3>
+<ul class="chk">
+<li>Os et faitout rincés, sans écume grise (geste 1)</li>
+<li>Frémissement tenu, jamais à gros bouillons (geste 3)</li>
+<li>Épices ajoutées 1 h avant la fin seulement, aucune noircie (geste 4)</li>
+<li>Bouillon filtré limpide et assaisonné (geste 5)</li>
+<li>Bœuf cru tranché fin, gardé au frais jusqu'au dressage (geste 6)</li>
+<li>Bouillon bouillant au moment de verser, bœuf rosé dans chaque bol (geste 9)</li>
+</ul>
+<p>Les écarts et leur traitement figurent dans le tableau du mémento. Gravité : mineure = écart ponctuel sans effet sur le plat ; récurrente = écart qui revient et appelle une analyse de cause ; majeure = plat non conforme, qui n'est pas servi.</p>
+
+<h3>Conservation</h3>
+<p>Le bouillon restant refroidit hors du feu en moins de 2 h, puis se garde 3 jours au réfrigérateur ou 3 mois au congélateur ; il se réchauffe jusqu'à ébullition. Les nouilles se gardent à part, jamais dans le bouillon. Le bœuf cru tranché se consomme le jour même.</p>
+
+<h3>Indicateur et enregistrement</h3>
+<ul>
+<li><b>Indicateur</b> : bouillon limpide et bœuf rosé à la dégustation · cible : 6 bols sur 6</li>
+<li><b>Enregistrement</b> : date, durée de mijotage, assaisonnement final et retours des convives, notés dans le journal « Retours &amp; décisions — Modes opératoires »</li>
+</ul>
+
+<section class="annexes">
+<h2>Annexe A · Lexique (comprendre)</h2>
+<p>Les termes culinaires sont gardés dans les gestes et définis ici. Un terme qui demande un savoir-faire porte son mini-mode opératoire.</p>
+<table>
+<tr><th style="width:16%">Terme</th><th style="width:40%">Définition</th><th>Comment faire</th></tr>
+<tr><td>Phở bò</td><td>Soupe vietnamienne de nouilles de riz au bouillon de bœuf</td><td>—</td></tr>
+<tr><td>Blanchir</td><td>Porter à ébullition dans l'eau puis jeter cette eau, pour retirer le sang et les impuretés</td><td>Geste 1</td></tr>
+<tr><td>Écumer</td><td>Retirer la mousse grise qui monte à la surface au début de la cuisson</td><td>Passer l'écumoire à plat sous la mousse, la rincer dans un bol d'eau entre deux passages</td></tr>
+<tr><td>Frémissement</td><td>Ébullition très douce : quelques petites bulles crèvent en surface</td><td>Feu au plus bas qui garde ces bulles ; un bouillon qui s'agite trop se trouble</td></tr>
+<tr><td>Torréfier</td><td>Chauffer à sec pour libérer les arômes</td><td>Poêle sans matière grasse, feu moyen, remuer sans arrêt 2 min, retirer dès que le parfum monte</td></tr>
+<tr><td>Étamine</td><td>Toile fine qui retient les particules lors de la filtration</td><td>Une mousseline ou un torchon fin propre, posé dans le chinois</td></tr>
+<tr><td>Contre le fil</td><td>Couper perpendiculairement aux fibres de la viande, pour des tranches tendres</td><td>Repérer le sens des fibres, poser la lame en travers</td></tr>
+<tr><td>Badiane</td><td>Anis étoilé : épice en étoile au goût anisé, signature du phở</td><td>—</td></tr>
+<tr><td>Nuoc-mâm</td><td>Sauce de poisson fermenté, salée, qui assaisonne le bouillon</td><td>—</td></tr>
+<tr><td>Hoisin</td><td>Sauce épaisse sucrée-salée, servie à table</td><td>—</td></tr>
+</table>
+
+<div class="annexe-b">
+<h2>Annexe B · Options de surqualité (faire mieux)</h2>
+<p>Le déroulé principal donne un plat satisfaisant sans ces gestes. Chacun est facultatif ; il apporte un gain, au prix d'un temps ou d'un savoir-faire en plus. Chaque option est signalée au geste concerné et dans le logigramme.</p>
+<table>
+<tr><th style="width:15%">Option</th><th style="width:12%">Quand l'insérer</th><th>Comment faire</th><th style="width:20%">Gain attendu</th><th style="width:19%">Coût</th></tr>
+<tr><td>Mijoter 6 h</td><td>Au geste 3 (lancer 3 h plus tôt)</td><td>Prolonger le frémissement de 3 h, compléter d'eau chaude si le niveau baisse de plus de 2 cm</td><td>Bouillon plus corsé et plus gélatineux</td><td>3 h de cuisson et d'énergie en plus</td></tr>
+<tr><td>Dégraisser à froid la veille</td><td>Au geste 5</td><td>Préparer le bouillon la veille, le refroidir, le garder une nuit au réfrigérateur, retirer la couche de gras figée, le réchauffer jusqu'à ébullition</td><td>Bouillon plus limpide et plus léger, service plus rapide le jour J</td><td>Organisation sur 2 jours, place au réfrigérateur</td></tr>
+<tr><td>Passer le bœuf au congélateur</td><td>Avant le geste 6</td><td>Envelopper le bœuf et le laisser 20 min au congélateur, jusqu'à ce qu'il soit ferme sans être gelé</td><td>Tranches plus fines et plus régulières</td><td>20 min d'attente, à lancer pendant le mijotage</td></tr>
+</table>
+<h3>Règles de rédaction (pour le rédacteur)</h3>
+<p class="note">Ce sont celles de la « Fiche standard de mode opératoire », sans exception. Seul le vocabulaire change : ingrédients pour matières, ustensiles pour outils, plat et portion pour produit fini et volume, préparation et cuisson pour durée.</p>
+<div class="foot">Lumenescit · Faire émerger la clarté de la complexité</div>
+</div>
+</section>
+
+<section class="annexe-c">
+<div class="cl">
+ <div class="ch"><b><span class="ref">MOP-CUIS-008</span>Soupe phở au bœuf</b><span>Lumenescit · Check-list de préparation</span></div>
+ <div class="facts"><div><i>Pour</i>6 personnes (6 grands bols)</div><div><i>Préparation</i>45 min de gestes actifs</div><div><i>Cuisson</i>3 h 30, dont 3 h de mijotage</div></div>
+ <div class="cols">
+  <div><h4>Ingrédients à réunir</h4><ul>
+   <li>Os à moelle et de genou, sciés – 2 kg</li>
+   <li>Jarret ou plat de côte – 500 g</li>
+   <li>Faux-filet ou rumsteck qualité tartare – 400 g</li>
+   <li>2 gros oignons · gingembre 80 g</li>
+   <li>Badiane, cannelle, girofle, coriandre, fenouil</li>
+   <li>Nuoc-mâm 4 c. à s. · sucre roux 30 g · sel</li>
+   <li>Nouilles de riz plates – 500 g</li>
+   <li>Soja 200 g · basilic thaï · coriandre · 3 oignons nouveaux · 2 citrons verts · 1 piment</li>
+   <li>Sauces hoisin et sriracha</li></ul></div>
+  <div><h4>Ustensiles et équipements</h4><ul>
+   <li>Faitout de 8 L au moins</li>
+   <li>Gril du four ou poêle en fonte</li>
+   <li>Poêle à sec · mousseline à épices</li>
+   <li>Écumoire · louche</li>
+   <li>Chinois et étamine · bassine</li>
+   <li>Casserole de 3 L pour les nouilles</li>
+   <li>Couteau de chef affûté · planche</li>
+   <li>6 grands bols</li></ul></div>
+ </div>
+ <div class="bref"><b>En bref</b> : os blanchis puis mijotés 3 h au frémissement avec oignon et gingembre grillés, épices torréfiées pendant la dernière heure ; bouillon filtré et assaisonné, versé frémissant sur nouilles et bœuf cru.</div>
+ <div class="foot"><img class="qrimg" src="qr.svg" alt="QR code vers le mode opératoire"><div><b>Mode opératoire complet</b> : gestes, Mémento et tableau des écarts. Cette check-list reprend la partie « 1 · Avant de commencer ».</div></div>
+</div>
+<div class="cl">
+ <div class="ch"><b><span class="ref">MOP-CUIS-008</span>Soupe phở au bœuf</b><span>Lumenescit · Carnet de dégustation</span></div>
+ <div class="row2">
+  <div class="field"><i>Date du repas</i>Le ____ / ____ / ________ · ____ convives</div>
+  <div class="field"><i>Mijotage · geste 3</i><span class="cb"></span> 3 h <span class="cb"></span> 6 h (option) · durée réelle ____ h</div>
+ </div>
+ <h4>Options de surqualité retenues (annexe B)</h4>
+ <p class="hint"><span class="cb" style="margin-left:0"></span> Mijoter 6 h &nbsp;&nbsp; <span class="cb"></span> Dégraisser la veille &nbsp;&nbsp; <span class="cb"></span> Congeler le bœuf 20 min</p>
+ <h4>Assaisonnement final · geste 5</h4>
+ <p class="hint">Nuoc-mâm ____ c. à s. &nbsp;·&nbsp; sucre ____ g &nbsp;·&nbsp; sel ____ c. à s. &nbsp;·&nbsp; bouillon obtenu ____ L</p>
+ <div class="row2">
+  <div class="field"><i>Bouillon</i><span class="cb" style="margin-left:0"></span> limpide <span class="cb"></span> trouble · goût <span class="scale" style="display:inline-flex"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></span></div>
+  <div class="field"><i>Bœuf · geste 9</i><span class="cb" style="margin-left:0"></span> rosé dans les 6 bols · tendreté <span class="scale" style="display:inline-flex"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></span></div>
+ </div>
+ <div class="notes"><i>Retours des convives</i><div></div><div></div></div>
+ <div class="notes"><i>Notes pour le journal · ce qu'on change la prochaine fois</i><div></div><div></div></div>
+ <div class="alert"><b>Écart majeur</b> : bœuf cru à l'odeur aigre, gris ou verdâtre, ou resté plus de 2 h hors du réfrigérateur : ne pas le servir cru.</div>
+</div>
+</section>
+</body></html>

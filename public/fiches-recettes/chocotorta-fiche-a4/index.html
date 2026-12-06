@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOP-CUIS-006 — Chocotorta en verre</title>
+<style>@page { size: A4; margin: 14mm 14mm 16mm;
+  @bottom-left { content: "MOP-CUIS-006 · Chocotorta en verre · v2.1"; font: 7.5pt 'Source Sans 3'; color: #6b8794; }
+  @bottom-right { content: "Page " counter(page) " / " counter(pages); font: 7.5pt 'Source Sans 3'; color: #6b8794; } }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Source Sans 3', sans-serif; font-size: 9.2pt; line-height: 1.3; color: #0B4A66; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+p { margin: 0 0 1.6mm; text-align: justify; hyphens: auto; }
+h1 { font-size: 15pt; margin: 0; line-height: 1.15; }
+h2 { font-size: 11.5pt; margin: 3mm 0 1.5mm; padding-bottom: .8mm; border-bottom: 1.6px solid #FD5203; break-after: avoid; }
+h3 { font-size: 8.5pt; text-transform: uppercase; letter-spacing: .5px; color: #045B62; margin: 2.5mm 0 1mm; break-after: avoid; }
+.head { background: #F1E8D9; border-radius: 3px; padding: 3mm 4mm; border-bottom: 2.5px solid #0B4A66; margin-bottom: 3mm; }
+.brand { font-size: 8pt; font-weight: 700; letter-spacing: .8px; color: #045B62; text-transform: uppercase; }
+.sub { font-size: 9pt; margin-top: .8mm; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 2mm; font-size: 8.5pt; line-height: 1.22; }
+th, td { border: .6px solid #d9ccb5; padding: .8mm 1.5mm; vertical-align: top; text-align: left; }
+th { background: #0B4A66; color: #fff; font-weight: 600; }
+tr { break-inside: avoid; }
+td.k { font-weight: 600; width: 30%; background: #faf6ef; }
+td.c, th.c { text-align: center; }
+td.vis { padding: .2mm; text-align: center; vertical-align: middle; }
+td.vis svg { width: 14mm; height: 8mm; display: block; margin: 0 auto; }
+td { vertical-align: middle; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.two table { margin: 0; }
+ul { margin: 0 0 1.6mm; padding-left: 5mm; } li { margin: .3mm 0; }
+ul.chk { list-style: none; padding-left: 0; columns: 2; column-gap: 5mm; }
+ul.chk li { padding-left: 5mm; position: relative; break-inside: avoid; }
+ul.chk li::before { content: ""; position: absolute; left: 0; top: .9mm; width: 2.6mm; height: 2.6mm; border: 1.2px solid #FD5203; }
+.memento { break-before: page; }
+.memento .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2mm; margin: 2mm 0; }
+.memento .facts div { background: #F1E8D9; border-radius: 3px; padding: 1.5mm 2.5mm; font-size: 8.8pt; }
+.memento .facts b { display: block; font-size: 7.2pt; text-transform: uppercase; letter-spacing: .5px; color: #045B62; }
+figure { margin: 1mm 0 1.5mm; text-align: center; }
+figure img { max-width: 100%; max-height: 135mm; }
+figcaption { font-size: 7.8pt; color: #6b8794; }
+.retenir { background: #fff4ec; border-left: 3px solid #FD5203; padding: 1.8mm 3mm; margin: 2mm 0; }
+.annexes { break-before: page; }
+.annexe-b { break-inside: avoid; }
+.foot { margin-top: 4mm; font-style: italic; color: #6b8794; font-size: 8pt; text-align: right; }
+.note { font-size: 8.2pt; color: #3f6a7d; }
+.lv { text-align: center; font-size: 11pt; line-height: 1; } td.lv { vertical-align: middle; } .lv.n { color: #045B62; font-size: 14pt; } .lv.k2 { color: #FD5203; }
+
+@page cl { margin: 0; }
+.annexe-c { page: cl; break-before: page; }
+.cl { width: 210mm; height: 148.4mm; padding: 7mm 9mm; display: flex; flex-direction: column; overflow: hidden; }
+.cl + .cl { border-top: 1px dashed #9aa9b0; }
+.cl .ch { display: flex; justify-content: space-between; align-items: baseline; background: #F1E8D9; border-bottom: 2px solid #0B4A66; border-radius: 3px; padding: 1.8mm 3mm; }
+.cl .ch b { font-size: 13pt; } .cl .ch span { font-size: 7.5pt; color: #045B62; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; }
+.cl .ch .ref { background: #0B4A66; color: #fff; text-transform: none; font-weight: 700; font-size: 7.5pt; padding: .4mm 2mm; border-radius: 2px; margin-right: 2mm; }
+.cl .facts { display: grid; grid-template-columns: repeat(3,1fr); gap: 2mm; margin: 3mm 0; font-size: 9.5pt; }
+.cl .facts div { background: #F1E8D9; border-radius: 3px; padding: 1mm 2mm; }
+.cl .facts i { display: block; font-style: normal; font-size: 6.8pt; font-weight: 700; color: #045B62; text-transform: uppercase; letter-spacing: .5px; }
+.cl .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; font-size: 10.5pt; }
+.cl h4 { font-size: 8.3pt; text-transform: uppercase; letter-spacing: .5px; color: #045B62; margin: 0 0 1mm; border-bottom: 1.4px solid #FD5203; padding-bottom: .5mm; }
+.cl ul { list-style: none; padding: 0; margin: 0 0 2mm; } .cl li { display: flex; gap: 1.8mm; padding: 1mm 0; }
+.cl li::before { content: ""; flex: none; width: 3mm; height: 3mm; border: 1.3px solid #FD5203; margin-top: .6mm; }
+.cl .bref { margin-top: 1mm; font-size: 10pt; text-align: justify; hyphens: auto; }
+.cl .foot { font-style: normal; color: #0B4A66; text-align: left; margin-top: auto; display: flex; gap: 3mm; align-items: center; background: #F1E8D9; border-left: 3px solid #FD5203; border-radius: 3px; padding: 1.5mm 3mm; font-size: 8.5pt; }
+.cl .qr { width: 18mm; height: 18mm; flex: none; border: 1.2px dashed #045B62; background: #fff; font-size: 6pt; display: flex; align-items: center; justify-content: center; text-align: center; color: #045B62; }
+.cl .qrimg { width: 18mm; height: 18mm; flex: none; background: #fff; }
+.cl .hint { font-size: 9pt; margin: 3mm 0 2mm; color: #3f6a7d; }
+.cl table.carnet { font-size: 9pt; } .cl table.carnet td { height: 11mm; }
+.cl .cb { display: inline-block; width: 3.4mm; height: 3.4mm; border: 1.3px solid #FD5203; }
+.cl .alert { margin-top: auto; background: #fbebeb; border-left: 3px solid #c0392b; border-radius: 3px; padding: 1.5mm 3mm; font-size: 8.8pt; }
+@media screen { html { background: #e9e4da; } body { max-width: 210mm; margin: 16px auto; background: #fff; padding: 14mm; box-shadow: 0 2px 12px rgba(0,0,0,.15); } .annexe-c { margin: 8mm -14mm -14mm; } .cl { width: auto; } }
+@media screen and (max-width: 760px) {
+ html { background: #fff; }
+ body { max-width: none; margin: 0; padding: 14px; box-shadow: none; font-size: 15px; line-height: 1.45; }
+ h1 { font-size: 20px; } h2 { font-size: 17px; } h3 { font-size: 12px; }
+ .two, .memento .facts, .cl .cols, .cl .facts { grid-template-columns: 1fr; }
+ table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 13px; }
+ th, td { min-width: 90px; } td.c, th.c, td.lv { min-width: 40px; width: 40px; } td.k { min-width: 110px; }
+ ul.chk { columns: 1; }
+ figure img { width: 100%; max-height: none; }
+ .annexe-c { margin: 24px 0 0; }
+ .cl { width: auto; height: auto; padding: 14px 0; }
+ .cl .ch { flex-direction: column; gap: 4px; }
+}
+</style></head><body>
+
+<div class="head">
+  <div class="brand">Lumenescit · Mode opératoire qualité cuisine · Pâtisserie nomade en Argentine</div>
+  <h1>Monter des Chocotortas en verre, sans four</h1>
+  <div class="sub">MOP-CUIS-006 · version 2.1 du 06/12/2026 · à valider par le comité des enveloppes</div>
+</div>
+
+<p>Le mode opératoire décrit comment monter 4 Chocotortas en verre dans n'importe quelle cuisine de voyage, sans cuisson, en 15 minutes. Il reprend la version 1.0 diffusée avant l'embarquement, au format du modèle « Mode opératoire qualité cuisine ».</p>
+
+<div class="two">
+<div>
+<h3>Références documentaires</h3>
+<table>
+<tr><td class="k">Référence</td><td>MOP-CUIS-006 (anciennement MOP-PAT-001)</td></tr>
+<tr><td class="k">Procédure de rattachement</td><td>PRO-CUIS-002 · Gestion des envies gourmandes en voyage</td></tr>
+<tr><td class="k">Rédaction · validation</td><td>Le comité des enveloppes, à l'unanimité et la bouche pleine</td></tr>
+<tr><td class="k">Pilote</td><td>La voyageuse</td></tr>
+<tr><td class="k">Prochaine revue</td><td>Au retour, autour d'une dégustation</td></tr>
+<tr><td class="k">Version numérique</td><td>QR code en annexe C, à scanner si le papier finit couvert de dulce de leche</td></tr>
+</table>
+</div>
+<div>
+<h3>Historique des versions</h3>
+<table>
+<tr><th>Version</th><th>Date</th><th>Modification</th><th>Validé par</th></tr>
+<tr><td>2.1</td><td>06/12/2026</td><td>Quantités rappelées dans les gestes ; gestes dans l'ordre d'exécution ; temps T-xx ; version mobile « mode cuisine »</td><td>Le comité</td></tr>
+<tr><td>2.0</td><td>26/11/2026</td><td>Passage au modèle cuisine ; MOP-PAT-001 devient MOP-CUIS-006 ; frigo en option de surqualité</td><td>Le comité</td></tr>
+<tr><td>1.0</td><td>21/11/2026</td><td>Création, diffusion avant embarquement</td><td>Le comité</td></tr>
+</table>
+<h3>Sommaire</h3>
+<ul>
+<li>Mémento (page 2, à imprimer)</li>
+<li>1 · Avant de commencer (cadre de l'activité ci-dessous)</li>
+<li>2 · Pendant l'exécution</li>
+<li>3 · À la fin</li>
+<li>Annexes A · Lexique, B · Options de surqualité, C · Check-list et carnet de dégustation (A5)</li>
+</ul>
+</div>
+</div>
+
+<h3>Cadre de l'activité</h3>
+<table>
+<tr><td class="k">Objet</td><td>Obtenir 4 Chocotortas en verre conformes en 15 min, sans cuisson</td></tr><tr><td class="k">Fait générateur</td><td>Envie de douceur constatée par la pilote du processus</td></tr><tr><td class="k">Domaine d'application</td><td>Toute cuisine d'auberge, de location ou d'hôte sur le territoire argentin, équipée au minimum d'un bol et d'une fourchette</td></tr><tr><td class="k">Hors périmètre</td><td>Le four, les régimes, la culpabilité</td></tr><tr><td class="k">Niveau de compétence global</td><td>Novice, avec un geste conseillé à un cuisinier avéré (le montage des couches)</td></tr>
+</table>
+
+<section class="memento">
+<h2>Mémento (page à imprimer)</h2>
+<p><b>MOP-CUIS-006 · version 2.1 · validé par le comité des enveloppes</b> — Une Chocotorta en verre, sans four, en 15 minutes. Le mémento s'imprime seul et se glisse dans le sac à dos ; le détail suit l'ordre de l'exécution (avant, pendant, à la fin), à consulter au besoin.</p>
+<div class="facts">
+  <div><b>Pour</b>4 personnes (4 verres)</div>
+  <div><b>Préparation</b>15 min</div>
+  <div><b>Cuisson</b>Aucune</div>
+</div>
+<figure><img src="logigramme.svg" alt="Logigramme"><figcaption>Logigramme · fait générateur, 4 gestes, contrôle, action corrective, 1 option de surqualité</figcaption></figure>
+<div class="retenir"><p style="margin:0"><b>À retenir</b> : tremper 2 secondes ; lisser la crème avant le montage ; garder un verre pour soi.</p></div>
+<table>
+<tr><th style="width:38%">Je vois…</th><th>Je fais…</th><th class="c" style="width:13%">Gravité</th></tr>
+<tr><td>Biscuit trop trempé, effondré dans le café</td><td>Je le mange immédiatement à la cuillère</td><td class="c">Mineure</td></tr><tr><td>Stock de crème épuisé avant les biscuits</td><td>Je mange les biscuits restants nature</td><td class="c">Mineure</td></tr><tr><td>Crème dégustée avant le montage</td><td>J'accepte, par dérogation permanente</td><td class="c">Récurrente</td></tr><tr><td>Dessert partagé sans en garder pour moi</td><td>Je relance le mode opératoire dès le lendemain</td><td class="c"><b>Majeure</b></td></tr>
+</table>
+</section>
+
+<h2 style="break-before:page">1 · Avant de commencer</h2>
+<p>Ce qu'il faut réunir avant le premier geste : les ingrédients et les ustensiles ; le cadre de l'activité figure en page 1. Les termes argentins sont définis en annexe A ; le geste facultatif de surqualité est en annexe B.</p>
+
+<h3>Ingrédients à l'entrée (à l'achat)</h3>
+<table>
+<tr><th style="width:20%">Ingrédient</th><th style="width:20%">Quantité</th><th>Critère d'acceptation</th><th style="width:16%">Visuel</th></tr>
+<tr><td>Chocolinas</td><td>1 paquet (170 g)</td><td>Paquet scellé, peu de brisures</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><rect x="18" y="14" width="64" height="46" rx="5" fill="#0B4A66"/><rect x="18" y="14" width="64" height="10" rx="5" fill="#045B62"/><g fill="#4a2c1d" stroke="#2e1a10" stroke-width="1"><circle cx="38" cy="44" r="11"/><circle cx="50" cy="40" r="11"/><circle cx="62" cy="44" r="11"/></g><g fill="#2e1a10"><circle cx="50" cy="40" r="1.4"/><circle cx="46" cy="37" r="1.1"/><circle cx="54" cy="43" r="1.1"/></g></svg></td></tr><tr><td>Dulce de leche</td><td>200 g</td><td>« Clásico », onctueux</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><rect x="33" y="10" width="34" height="9" rx="2" fill="#FD5203"/><path d="M30 20 h40 v38 a6 6 0 0 1 -6 6 h-28 a6 6 0 0 1 -6 -6z" fill="#c98a3e" stroke="#00000022"/><rect x="34" y="32" width="32" height="16" rx="2" fill="#F1E8D9"/><rect x="38" y="37" width="24" height="2.5" rx="1" fill="#FD5203"/><rect x="40" y="42" width="20" height="2" rx="1" fill="#0B4A66"/></svg></td></tr><tr><td>Queso crema</td><td>150 g</td><td>Bien frais</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><ellipse cx="50" cy="24" rx="26" ry="7" fill="#045B62"/><path d="M26 26 L30 58 a20 5 0 0 0 40 0 L74 26 z" fill="#ffffff" stroke="#00000022"/><rect x="36" y="38" width="28" height="9" rx="2" fill="#F1E8D9"/><rect x="40" y="41" width="20" height="2.5" rx="1" fill="#045B62"/></svg></td></tr><tr><td>Café ou lait</td><td>1 tasse</td><td>Tiède</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><ellipse cx="48" cy="60" rx="30" ry="5" fill="#00000018"/><path d="M26 26 h44 v18 a22 16 0 0 1 -44 0z" fill="#ffffff" stroke="#0B4A66" stroke-width="2"/><ellipse cx="48" cy="27" rx="21" ry="4" fill="#4a2c1d"/><path d="M70 31 a8 8 0 0 1 0 14" fill="none" stroke="#0B4A66" stroke-width="3"/><path d="M42 14 q-4 -5 0 -9 M52 15 q-4 -5 0 -9" fill="none" stroke="#9fb3bd" stroke-width="1.6"/></svg></td></tr>
+</table>
+
+<h3>Ustensiles et équipements</h3>
+<table>
+<tr><th style="width:40%">Ustensile ou équipement</th><th>Réglage ou caractéristique</th></tr>
+<tr><td>Bol</td><td>Assez grand pour 350 g de crème</td></tr><tr><td>Fourchette</td><td>Sert à mélanger et à tremper</td></tr><tr><td>Verres</td><td>4 ; aucun investissement autorisé</td></tr>
+</table>
+
+<h2>2 · Pendant l'exécution</h2>
+<p>Chaque geste se nomme par un verbe d'action concret et porte un repère qui permet de savoir qu'il est réussi. La colonne Quand donne le temps avant le service (T0) ; avec l'option frigo, tout avancer de 2 h. La colonne Niveau indique qui peut le réaliser : <span class="lv n">●</span> délégable à un novice ; <span class="lv k2">★</span> cuisinier avéré conseillé. Aucune cuisson : tout se fait à froid, sur le plan de travail.</p>
+<table>
+<tr><th class="c" style="width:4%">#</th><th class="c" style="width:7%">Quand</th><th style="width:50%">Geste</th><th>Repère de réussite</th><th class="c" style="width:7%">Niveau</th></tr>
+<tr><td class="c">1</td><td class="c">T-15</td><td>Verser 200 g de dulce de leche et 150 g de queso crema dans le bol, puis les mélanger à la fourchette</td><td>Crème homogène, sans grumeaux (≈ 350 g)</td><td class="lv n">●</td></tr><tr><td class="c">2</td><td class="c">T-12</td><td>Aligner les 4 verres. Verser 1 tasse de café (ou de lait) tiède dans une tasse large. Mettre de côté 2 Chocolinas pour les miettes</td><td>Poste prêt : verres, café, crème à portée de main</td><td class="lv n">●</td></tr><tr><td class="c">3</td><td class="c">T-10</td><td>Tremper un biscuit 2 secondes dans le café, puis le poser aussitôt dans un verre ; finir la couche de biscuits, puis étaler une couche de crème ; répéter 2 ou 3 fois dans chacun des 4 verres, en gardant 1 c. à s. de crème par verre pour le dessus</td><td>Biscuit humide mais encore ferme (2 s, pas 10) ; couches nettes</td><td class="lv k2">★</td></tr><tr><td class="c">4</td><td class="c">T-3</td><td>Étaler la crème gardée (1 c. à s. par verre) en dernière couche, puis émietter les 2 biscuits mis de côté par-dessus. <i>Option de surqualité : passage au frigo 2 h (annexe B)</i></td><td>Verre plein jusqu'en haut</td><td class="lv n">●</td></tr>
+</table>
+<p class="note"><i>Pourquoi la Chocotorta ne va jamais au four ? Elle a déjà assez de couches.</i><br><i>Un biscuit trempé 10 secondes n'est plus un biscuit : c'est une soupe qui a des regrets.</i></p>
+
+<h3>Produits intermédiaires (repères en cours de route)</h3>
+<table>
+<tr><th style="width:22%">Préparation</th><th style="width:22%">Repère</th><th>Aspect attendu</th><th style="width:16%">Visuel</th></tr>
+<tr><td>Crème</td><td>Dulce de leche + queso crema</td><td>Lisse, caramel clair, sans grumeaux</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><ellipse cx="50" cy="30" rx="34" ry="8" fill="#e3b778"/><path d="M14 30 a36 30 0 0 0 72 0 z" fill="#ffffff" stroke="#0B4A66" stroke-width="2"/><ellipse cx="50" cy="30" rx="36" ry="7" fill="#e3b778" stroke="#c98a3e" stroke-width="1.4"/><path d="M34 29 q8 -4 16 0 q8 4 16 0" fill="none" stroke="#fff6" stroke-width="2"/><path d="M64 6 l10 26" stroke="#8a8f96" stroke-width="3" stroke-linecap="round"/></svg></td></tr><tr><td>Biscuit trempé</td><td>2 secondes</td><td>Humide mais encore ferme</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="38" r="22" fill="#4a2c1d"/><path d="M28 38 a22 22 0 0 0 44 0 z" fill="#2c180e"/><g fill="#6b4a36"><circle cx="40" cy="46" r="1.8"/><circle cx="56" cy="50" r="1.5"/></g><path d="M44 63 q2 4 0 6 q-2 -2 0 -6z M57 61 q2 4 0 6 q-2 -2 0 -6z" fill="#5b3a26"/><text x="50" y="12" text-anchor="middle" font-size="9" font-weight="700" fill="#045B62" font-family="Source Sans 3">2 s</text></svg></td></tr>
+</table>
+
+<h2>3 · À la fin</h2>
+<h3>Produit fini = résultat attendu</h3>
+<table>
+<tr><th style="width:20%">Plat</th><th style="width:20%">Portion</th><th>Aspect attendu = sortie vérifiable de l'étape</th><th style="width:16%">Visuel</th></tr>
+<tr><td>Chocotorta</td><td>4 verres</td><td>Couches nettes, verre plein</td><td class="vis"><svg viewBox="0 0 100 70" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="gl"><path d="M33 12 h34 v46 a4 4 0 0 1 -4 4 h-26 a4 4 0 0 1 -4 -4z"/></clipPath></defs><g clip-path="url(#gl)"><rect x="33" y="51" width="34" height="7" fill="#4a2c1d"/><rect x="33" y="44" width="34" height="7" fill="#e3b778"/><rect x="33" y="37" width="34" height="7" fill="#4a2c1d"/><rect x="33" y="30" width="34" height="7" fill="#e3b778"/><rect x="33" y="23" width="34" height="7" fill="#4a2c1d"/><rect x="33" y="16" width="34" height="7" fill="#e3b778"/><rect x="33" y="10" width="34" height="6" fill="#fff"/></g><g fill="#4a2c1d"><circle cx="40" cy="15" r="1.4"/><circle cx="47" cy="14" r="1.2"/><circle cx="55" cy="15" r="1.5"/><circle cx="61" cy="14" r="1.2"/></g><path d="M33 12 h34 v46 a4 4 0 0 1 -4 4 h-26 a4 4 0 0 1 -4 -4z" fill="none" stroke="#0B4A66" stroke-width="2"/><path d="M37 18 v38" stroke="#ffffff88" stroke-width="2"/></svg></td></tr>
+</table>
+
+<h3>Points de contrôle</h3>
+<ul class="chk"><li>Biscuits trempés 2 secondes, pas 10</li><li>Crème sans grumeaux</li><li>Verre rempli jusqu'en haut</li></ul>
+<p>Les écarts et leur traitement figurent dans le tableau du mémento. Gravité : mineure = écart ponctuel sans effet sur le plat ; récurrente = écart qui revient et appelle une analyse de cause ; majeure = plat non conforme.</p>
+
+<h3>Indicateur et enregistrement</h3>
+<ul>
+<li><b>Indicateur</b> : taux de satisfaction gustative · cible : 100 %</li>
+<li><b>Enregistrement</b> : photo du verre pour le comité des enveloppes ; carnet de dégustation (annexe C)</li>
+</ul>
+
+<section class="annexes">
+<h2>Annexe A · Lexique (comprendre)</h2>
+<p>Les termes argentins sont gardés dans les gestes, tels qu'ils figurent sur les étiquettes en rayon, et définis ici.</p>
+<table>
+<tr><th style="width:18%">Terme</th><th style="width:52%">Définition</th><th>Comment faire</th></tr>
+<tr><td>Chocolinas</td><td>Biscuits secs au chocolat vendus en Argentine, base de la Chocotorta</td><td>—</td></tr><tr><td>Dulce de leche</td><td>Confiture de lait caramélisée ; « clásico » = la version nature, la plus onctueuse</td><td>—</td></tr><tr><td>Queso crema</td><td>Fromage frais à tartiner, proche du Philadelphia</td><td>—</td></tr>
+</table>
+<div class="annexe-b">
+<h2>Annexe B · Options de surqualité (faire mieux)</h2>
+<p>Le déroulé principal donne une Chocotorta satisfaisante sans ce geste. Il est facultatif ; il apporte un gain, au prix d'une attente. Il est signalé au geste 4 et dans le logigramme.</p>
+<table>
+<tr><th style="width:15%">Option</th><th style="width:17%">Quand l'insérer</th><th>Comment faire</th><th style="width:22%">Gain attendu</th><th style="width:20%">Coût</th></tr>
+<tr><td>Passage au frigo</td><td>Après le geste 4, avant le contrôle</td><td>Placer les verres 2 h au frigo, si la ressource est disponible</td><td>Biscuits ramollis à cœur, couches qui se tiennent</td><td>2 h d'attente ; un frigo dans l'auberge</td></tr>
+</table>
+</div>
+<div class="foot">Lumenescit · Faire émerger la clarté de la complexité</div>
+</section>
+
+<section class="annexe-c">
+<div class="cl">
+ <div class="ch"><b><span class="ref">MOP-CUIS-006</span>Chocotorta en verre</b><span>Lumenescit · Check-list de préparation</span></div>
+ <div class="facts"><div><i>Pour</i>4 personnes (4 verres)</div><div><i>Préparation</i>15 min</div><div><i>Cuisson</i>Aucune</div></div>
+ <div class="cols">
+  <div><h4>Ingrédients à réunir</h4><ul><li>Chocolinas – 1 paquet (170 g), scellé</li><li>Dulce de leche « clásico » – 200 g</li><li>Queso crema – 150 g, bien frais</li><li>Café ou lait – 1 tasse, tiède</li></ul></div>
+  <div><h4>Ustensiles et équipements</h4><ul><li>Bol</li><li>Fourchette</li><li>4 verres</li></ul></div>
+ </div>
+ <div class="bref"><b>En bref</b> : crème 200 g de dulce de leche + 150 g de queso crema ; 2 biscuits de côté pour les miettes ; biscuits trempés 2 secondes, empilés en couches dans les 4 verres ; finir par 1 c. à s. de crème par verre et les miettes.</div>
+ <div class="foot"><img class="qrimg" src="qr.svg" alt="QR code vers le mode opératoire"><div><b>Mode opératoire complet</b> : gestes, Mémento et tableau des écarts. Cette check-list reprend la partie « 1 · Avant de commencer ».</div></div>
+</div>
+<div class="cl">
+ <div class="ch"><b><span class="ref">MOP-CUIS-006</span>Chocotorta en verre</b><span>Lumenescit · Carnet de dégustation</span></div>
+ <p class="hint">Une ligne par séance : elle alimente l'enregistrement et prépare la revue, au retour, autour d'une dégustation.</p>
+ <table class="carnet">
+ <tr><th style="width:13%">Date</th><th style="width:22%">Lieu · cuisine utilisée</th><th style="width:16%">Verres conformes / 4</th><th>Verdict du comité</th><th class="c" style="width:9%">Photo</th></tr>
+ <tr><td></td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr><tr><td></td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr><tr><td></td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr><tr><td></td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr><tr><td></td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr><tr><td></td><td></td><td></td><td></td><td class="c"><span class="cb"></span></td></tr>
+ </table>
+ <div class="alert"><b>Écart majeur</b> : dessert partagé sans en garder pour soi : relancer le mode opératoire dès le lendemain.</div>
+</div>
+</section>
+</body></html>

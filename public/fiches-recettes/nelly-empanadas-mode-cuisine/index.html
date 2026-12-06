@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Empanadas – mode cuisine</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F1E8D9,#0d2431);--card:light-dark(#fff,#123447);--ink:light-dark(#0B4A66,#eaf2f5);--sub:light-dark(#045B62,#8cc9cc);--acc:#FD5203;--line:light-dark(#e3d9c6,#21495e)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:640px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:30px;line-height:1.1;margin:6px 0 4px;text-wrap:balance}
+h2{font-size:20px;margin:28px 0 10px}
+h2 span{font-size:14px;font-weight:400;color:var(--sub)}
+.card{background:var(--card);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.top{font-size:14px;color:var(--sub);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px;white-space:nowrap}
+.serve{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.serve label{font-weight:700}
+.serve input{font:600 20px 'Source Sans 3',sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--acc);border-radius:8px;padding:6px 10px;min-height:44px}
+.serve small{color:var(--sub);font-size:14px;flex-basis:100%}
+.ing{list-style:none;margin:0;padding:0}
+.ing li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.ing li:last-child{border:0}
+.ing span:last-child{font-weight:700;text-align:right}
+.mat{margin:10px 0 0}
+.sq{margin-top:12px;border-left:4px solid var(--acc);padding:10px 14px}
+.sq b{color:var(--acc)}
+.tl{list-style:none;margin:0;padding:0}
+.st{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.st:last-child{border:0}
+.hr{font-size:22px;font-weight:700;color:var(--acc);white-space:nowrap;line-height:1.1}
+.hr small{display:block;font-size:13px;color:var(--sub);font-weight:600}
+.st b{display:block;font-size:18px}
+.st p{margin:4px 0 0}
+.who{display:inline-block;font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;margin-top:6px;background:var(--bg);color:var(--sub)}
+.who.e{background:var(--acc);color:#fff}
+.st .lol{font-size:15px;font-style:italic;color:var(--ink);background:var(--bg);border-left:3px solid var(--acc);border-radius:6px;padding:6px 10px;margin-top:8px}
+.st .lol b{display:inline;font-size:13px;font-style:normal;color:var(--acc);margin-right:4px}
+.st.done{opacity:.45}.st.done b{text-decoration:line-through}
+.ck{list-style:none;margin:0;padding:0}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:8px 0;min-height:44px;cursor:pointer}
+.ck input{width:24px;height:24px;accent-color:var(--acc);flex:none;margin-top:1px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+summary{padding:12px 16px;font-weight:700;cursor:pointer;min-height:44px;display:flex;justify-content:space-between;gap:10px}
+details p{margin:0;padding:0 16px 14px}
+.g{font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;white-space:nowrap;align-self:center}
+.g1{background:#d9ecec;color:#045B62}.g2{background:var(--bg);border:1px solid var(--ink)}.g3{background:var(--acc);color:#fff}
+.foot{margin-top:24px;font-size:14px;color:var(--sub);text-align:center}
+.foot button{font:600 15px 'Source Sans 3',sans-serif;background:none;border:1px solid var(--sub);color:var(--sub);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer}
+</style></head><body><div class="wrap">
+<div class="top">Lumenescit · Pâtisserie nomade · MOP-PAT-002 · v1.1</div>
+<h1>Empanadas jamón y queso à la poêle</h1>
+<div class="facts"><span>4 personnes · 12 empanadas</span><span>15 min de préparation</span><span>15 min de cuisson à la poêle, sur le feu</span></div>
+<div class="card serve"><label for="at">Servir à</label><input type="time" id="at"><small>Les heures de chaque étape se recalculent.</small></div>
+<h2>Ingrédients et matériel <span>— à réunir avant de commencer</span></h2>
+<div class="card"><ul class="ing"><li><span>Tapas para empanadas « para freír »</span><span>1 paquet (12 disques)</span></li><li><span>Jamón cocido, en tranches fines</span><span>150 g</span></li><li><span>Queso de máquina ou mozzarella, en dés</span><span>150 g</span></li><li><span>Huile neutre</span><span>3 à 4 c. à s.</span></li></ul><p class="mat"><b>Matériel :</b> une plaque de cuisson (feu), une poêle, une fourchette, une assiette, du papier absorbant.</p></div>
+<div class="card sq"><b>Surqualité évitée.</b> Pas de pâte maison : les tapas « para freír » du commerce suffisent.</div>
+<h2>Déroulement <span>— touchez une étape quand elle est faite</span></h2>
+<div class="card"><ol class="tl" id="tl"></ol></div>
+<h2>Points de contrôle</h2>
+<div class="card"><ul class="ck" id="ck"></ul></div>
+<h2>Si ça ne va pas</h2>
+<div id="nc"></div>
+<div class="foot"><button id="rs">Tout décocher</button><p>Lumenescit · Faire émerger la clarté de la complexité</p></div>
+</div>
+<script>
+{
+const S=[[-30, "Garnir les disques", "Poser un disque de pâte à plat, puis déposer au centre environ 12 g de jambon et 12 g de fromage (150 g de chaque pour les 12 disques), sans déborder.", 0, "Garniture au centre : l’empanada n’aime pas qu’on lui déborde dessus."], [-23, "Fermer", "Plier le disque en demi-lune, puis souder les bords en les pressant avec les dents de la fourchette. Répéter pour les 12 disques.", 1], [-16, "Préparer la cuisson", "Poser une feuille de papier absorbant sur l’assiette. Poser la poêle sur la plaque de cuisson, à feu moyen, verser 1 c. à s. d’huile et la chauffer jusqu’à ce qu’elle frémisse.", 1], [-15, "Cuire la fournée 1 à la poêle", "<b>À la poêle, sur le feu.</b> Cuire 4 empanadas 2 à 3 min par face, jusqu’à coloration dorée, puis les égoutter sur l’assiette garnie de papier absorbant.", 1, "Une empanada qui fuit n’est pas ratée : elle partage."], [-10, "Cuire la fournée 2", "Verser 1 c. à s. d’huile dans la poêle, sur le feu, puis cuire 4 empanadas 2 à 3 min par face. Les égoutter sur l’assiette.", 1], [-5, "Cuire la fournée 3", "Verser 1 c. à s. d’huile dans la poêle, sur le feu (une 4e si la poêle sèche), puis cuire les 4 dernières empanadas 2 à 3 min par face. Les égoutter sur l’assiette.", 1, "Le cuisinier a droit à une empanada de contrôle qualité. Une seule. En théorie."], [0, "Servir", "Servir les 12 empanadas chaudes.", 0, "Indicateur atteint dès qu’une empanada arrive jusqu’à la table."]];
+const C=["Garniture placée au centre, sans déborder", "Bords soudés sur toute la longueur", "Coloration dorée sur les deux faces"];
+const N=[["Fuite de fromage pendant la cuisson", "g1", "Mineure", "Considérer le fromage grillé comme un bonus."], ["Empanada brûlée d’un côté", "g1", "Mineure", "Servir face dorée visible."], ["Garniture trop généreuse, fermeture impossible", "g2", "Récurrente", "Manger l’excédent, recommencer."], ["Toutes les empanadas mangées pendant la cuisson", "g3", "Majeure", "Analyse des causes : faim sous-estimée. Doubler les quantités."]];
+const K="mop-pat-002-mobile-v1.1",LEAD=30;let st={};try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const at=document.getElementById('at'),tl=document.getElementById('tl'),ck=document.getElementById('ck');
+const p2=n=>String(n).padStart(2,'0');
+const lab=m=>{if(!m)return 'T0';const a=-m,h=Math.floor(a/60),r=a%60;return 'T-'+(h?h+'h'+(r?p2(r):''):r);};
+if(!st.at){const d=new Date(Date.now()+LEAD*60000);let m=Math.ceil(d.getMinutes()/5)*5,h=d.getHours();if(m===60){m=0;h=(h+1)%24}st.at=p2(h)+':'+p2(m)}
+at.value=st.at;st.s=st.s||[];st.c=st.c||[];
+function draw(){const[h,m]=at.value.split(':').map(Number);
+ tl.innerHTML=S.map((s,i)=>{let t=((h*60+m+s[0])%1440+1440)%1440;return '<li class="st'+(st.s[i]?' done':'')+'" data-i="'+i+'"><div class="hr">'+p2(Math.floor(t/60))+'h'+p2(t%60)+'<small>'+lab(s[0])+'</small></div><div><b>'+s[1]+'</b><p>'+s[2]+'</p><span class="who'+(s[3]?' e':'')+'">'+(s[3]?'Cuisinier avéré conseillé':'Délégable à un novice')+'</span>'+(s[4]?'<p class="lol"><b>Le mot du chef</b>'+s[4]+'</p>':'')+'</div></li>'}).join('');}
+ck.innerHTML=C.map((c,i)=>'<li><label><input type="checkbox" data-i="'+i+'"'+(st.c[i]?' checked':'')+'><span>'+c+'</span></label></li>').join('');
+document.getElementById('nc').innerHTML=N.map(n=>'<details><summary><span>'+n[0]+'</span><span class="g '+n[1]+'">'+n[2]+'</span></summary><p>'+n[3]+'</p></details>').join('');
+tl.addEventListener('click',e=>{const li=e.target.closest('.st');if(!li)return;const i=+li.dataset.i;st.s[i]=!st.s[i];save();draw();});
+ck.addEventListener('change',e=>{st.c[+e.target.dataset.i]=e.target.checked;save();});
+at.addEventListener('change',()=>{if(at.value){st.at=at.value;save();draw();}});
+document.getElementById('rs').addEventListener('click',()=>{st.s=[];st.c=[];save();draw();ck.querySelectorAll('input').forEach(x=>x.checked=false);});
+draw();
+}
+</script>
+</body></html>

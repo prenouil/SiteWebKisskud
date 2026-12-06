@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<title>MOP-CUIS-001 — Culotter une poêle neuve</title>
+<style>
+@page { size: A4; margin: 14mm 14mm 16mm;
+  @bottom-left { content: "MOP-CUIS-001 · Culotter une poêle neuve · v1.2"; font: 7.5pt 'Source Sans 3'; color: #6b8794; }
+  @bottom-right { content: "Page " counter(page) " / " counter(pages); font: 7.5pt 'Source Sans 3'; color: #6b8794; } }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Source Sans 3', sans-serif; font-size: 9.2pt; line-height: 1.3; color: #0B4A66; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+p { margin: 0 0 1.6mm; text-align: justify; hyphens: auto; }
+h1 { font-size: 15pt; margin: 0; line-height: 1.15; }
+h2 { font-size: 11.5pt; margin: 4mm 0 1.5mm; padding-bottom: .8mm; border-bottom: 1.6px solid #FD5203; break-after: avoid; }
+h3 { font-size: 8.5pt; text-transform: uppercase; letter-spacing: .5px; color: #045B62; margin: 3mm 0 1mm; break-after: avoid; }
+.head { background: #F1E8D9; border-radius: 3px; padding: 3mm 4mm; border-bottom: 2.5px solid #0B4A66; margin-bottom: 3mm; }
+.brand { font-size: 8pt; font-weight: 700; letter-spacing: .8px; color: #045B62; text-transform: uppercase; }
+.sub { font-size: 9pt; margin-top: .8mm; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 2mm; font-size: 8.5pt; line-height: 1.22; }
+th, td { border: .6px solid #d9ccb5; padding: .8mm 1.5mm; vertical-align: top; text-align: left; }
+th { background: #0B4A66; color: #fff; font-weight: 600; }
+tr { break-inside: avoid; }
+td.k { font-weight: 600; width: 30%; background: #faf6ef; }
+td.c, th.c { text-align: center; }
+td.v { color: #9aa9b0; font-style: italic; font-size: 7.8pt; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.two table { margin: 0; }
+ul { margin: 0 0 1.6mm; padding-left: 5mm; } li { margin: .3mm 0; }
+ul.chk { list-style: none; padding-left: 0; }
+ul.chk li { padding-left: 5mm; position: relative; break-inside: avoid; }
+ul.chk li::before { content: ""; position: absolute; left: 0; top: .9mm; width: 2.6mm; height: 2.6mm; border: 1.2px solid #FD5203; }
+.memento { break-before: page; }
+.memento .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2mm; margin: 2mm 0; }
+.memento .facts div { background: #F1E8D9; border-radius: 3px; padding: 1.5mm 2.5mm; font-size: 8.8pt; }
+.memento .facts b { display: block; font-size: 7.2pt; text-transform: uppercase; letter-spacing: .5px; color: #045B62; }
+figure { margin: 1mm 0 1.5mm; text-align: center; }
+figure svg.logi { height: 110mm; width: auto; max-width: 100%; display: block; margin: 0 auto; }
+figcaption { font-size: 7.8pt; color: #6b8794; }
+.retenir { background: #fff4ec; border-left: 3px solid #FD5203; padding: 1.8mm 3mm; margin: 2mm 0; }
+.annexes { break-before: page; }
+.annexe-b { break-inside: avoid; }
+.foot { margin-top: 4mm; font-style: italic; color: #6b8794; font-size: 8pt; text-align: right; }
+.note { font-size: 8.2pt; color: #3f6a7d; }
+.lol { font-style: italic; font-size: 8.6pt; background: #faf6ef; border-left: 3px solid #FD5203; padding: 1.2mm 3mm; margin: 1.5mm 0; }
+.lol b { font-style: normal; color: #FD5203; margin-right: 1.5mm; }
+.lv { text-align: center; font-size: 11pt; line-height: 1; } td.lv { vertical-align: middle; } .lv.n { color: #045B62; font-size: 14pt; } .lv.k2 { color: #FD5203; }
+
+@page cl { margin: 0; }
+.annexe-c { page: cl; break-before: page; }
+.cl { width: 210mm; height: 148.4mm; padding: 7mm 9mm; display: flex; flex-direction: column; overflow: hidden; }
+.cl + .cl { border-top: 1px dashed #9aa9b0; }
+.cl .ch { display: flex; justify-content: space-between; align-items: baseline; background: #F1E8D9; border-bottom: 2px solid #0B4A66; border-radius: 3px; padding: 1.8mm 3mm; }
+.cl .ch b { font-size: 13pt; } .cl .ch span { font-size: 7.5pt; color: #045B62; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; }
+.cl .ch .ref { background: #0B4A66; color: #fff; text-transform: none; font-weight: 700; font-size: 7.5pt; padding: .4mm 2mm; border-radius: 2px; margin-right: 2mm; }
+.cl .facts { display: grid; grid-template-columns: repeat(3,1fr); gap: 2mm; margin: 3mm 0; font-size: 9.5pt; }
+.cl .facts div { background: #F1E8D9; border-radius: 3px; padding: 1mm 2mm; }
+.cl .facts i { display: block; font-style: normal; font-size: 6.8pt; font-weight: 700; color: #045B62; text-transform: uppercase; letter-spacing: .5px; }
+.cl .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; font-size: 10pt; }
+.cl h4 { font-size: 8.3pt; text-transform: uppercase; letter-spacing: .5px; color: #045B62; margin: 0 0 1mm; border-bottom: 1.4px solid #FD5203; padding-bottom: .5mm; }
+.cl ul { list-style: none; padding: 0; margin: 0 0 2mm; } .cl li { display: flex; gap: 1.8mm; padding: .7mm 0; }
+.cl li::before { content: ""; flex: none; width: 3mm; height: 3mm; border: 1.3px solid #FD5203; margin-top: .6mm; }
+.cl ol.steps { margin: 0 0 2mm; padding-left: 6mm; font-size: 10.5pt; } .cl ol.steps li { display: list-item; padding: .9mm 0; } .cl ol.steps li::before { display: none; }
+.cl ul.no li::before { content: "✕"; border: 0; width: 3mm; height: auto; margin-top: 0; color: #c0392b; font-weight: 700; font-size: 10pt; line-height: 1.2; }
+.cl .bref { margin-top: 1mm; font-size: 10pt; text-align: justify; hyphens: auto; }
+.cl .foot { font-style: normal; color: #0B4A66; text-align: left; margin-top: auto; display: flex; gap: 3mm; align-items: center; background: #F1E8D9; border-left: 3px solid #FD5203; border-radius: 3px; padding: 1.5mm 3mm; font-size: 8.5pt; }
+.cl .qrimg { width: 18mm; height: 18mm; flex: none; background: #fff; }
+.cl .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; margin: 2.5mm 0; font-size: 9.5pt; }
+.cl .field { background: #F1E8D9; border-radius: 3px; padding: 1.2mm 2.5mm; }
+.cl .field i { display: block; font-style: normal; font-size: 7pt; font-weight: 700; color: #045B62; text-transform: uppercase; letter-spacing: .5px; }
+.cl .cb { display: inline-block; width: 3mm; height: 3mm; border: 1.3px solid #FD5203; vertical-align: -0.4mm; margin-left: 1.5mm; }
+.cl table { font-size: 9pt; } .cl td { height: 7mm; vertical-align: middle; }
+.cl .hint { font-size: 8.5pt; margin: 0 0 2mm; color: #3f6a7d; }
+.cl .alert { margin-top: auto; background: #fbebeb; border-left: 3px solid #c0392b; border-radius: 3px; padding: 1.5mm 3mm; font-size: 8.8pt; }
+.cl .notes { margin-top: 2mm; font-size: 7pt; } .cl .notes i { font-style: normal; font-weight: 700; color: #045B62; text-transform: uppercase; letter-spacing: .5px; } .cl .notes div { border-bottom: .6px solid #c9bda6; height: 6.5mm; }
+@media screen { html { background: #e9e4da; } body { max-width: 210mm; margin: 16px auto; background: #fff; padding: 14mm; box-shadow: 0 2px 12px rgba(0,0,0,.15); } .annexe-c { margin: 8mm -14mm -14mm; } .cl { width: auto; } }
+@media screen and (max-width: 760px) {
+ html { background: #fff; }
+ body { max-width: none; margin: 0; padding: 14px; box-shadow: none; font-size: 15px; line-height: 1.45; }
+ h1 { font-size: 20px; } h2 { font-size: 17px; } h3 { font-size: 12px; }
+ .two, .memento .facts, .cl .cols, .cl .facts, .cl .row2 { grid-template-columns: 1fr; }
+ table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 13px; }
+ th, td { min-width: 90px; } td.c, th.c, td.lv { min-width: 40px; width: 40px; } td.k { min-width: 110px; }
+ figure svg.logi { height: auto; width: 100%; }
+ .annexe-c { margin: 24px 0 0; }
+ .cl { width: auto; height: auto; padding: 14px 0; }
+ .cl .ch { flex-direction: column; gap: 4px; }
+}
+</style></head><body>
+<div class="head">
+  <div class="brand">Lumenescit · Mode opératoire qualité cuisine</div>
+  <h1>Culotter une poêle en acier carbone neuve (induction)</h1>
+  <div class="sub">MOP-CUIS-001 · version 1.2 du 06/12/2026 · à valider</div>
+</div>
+
+<p>Le mode opératoire décrit comment former la première couche de culottage d'une poêle en acier carbone neuve, sur la plaque à induction du foyer. Compter 45 minutes environ, temps de tiédissement compris.</p>
+
+<div class="two">
+<div>
+<h3>Références documentaires</h3>
+<table>
+<tr><td class="k">Référence</td><td>MOP-CUIS-001</td></tr>
+<tr><td class="k">Procédure de rattachement</td><td>Sans objet (usage domestique)</td></tr>
+<tr><td class="k">Rédaction · validation</td><td>Claude · Karine Renouil</td></tr>
+<tr><td class="k">Pilote</td><td>Karine Renouil (valideuse, faute de procédure de rattachement)</td></tr>
+<tr><td class="k">Prochaine revue</td><td>Après le premier culottage réel</td></tr>
+<tr><td class="k">Version numérique</td><td>Doc Claude « MOP-CUIS-001 — Culotter une poêle en acier carbone neuve » ; version téléphone « Culotter une poêle neuve – mode cuisine »</td></tr>
+</table>
+</div>
+<div>
+<h3>Historique des versions</h3>
+<table>
+<tr><th>Version</th><th>Date</th><th>Modification</th><th>Validé par</th></tr>
+<tr><td>1.0</td><td>22/11/2026</td><td>Création</td><td>Karine Renouil</td></tr>
+<tr><td>1.1</td><td>24/11/2026</td><td>Mise au format du modèle générique ; foyers de la plaque Bosch PUJ611BB5E précisés</td><td>Karine Renouil</td></tr>
+<tr><td>1.2</td><td>06/12/2026</td><td>Mise aux normes : quantités rappelées dans les gestes, plaque à induction nommée à chaque chauffe, repères T+, niveau par geste, 3 couches (4 si besoin), quantité d'huile d'amorçage corrigée, version mobile « mode cuisine »</td><td>À valider</td></tr>
+</table>
+<h3>Sommaire</h3>
+<ul>
+<li>Mémento (page 2, à imprimer)</li>
+<li>1 · Avant de commencer (cadre de l'activité ci-dessous)</li>
+<li>2 · Pendant l'exécution</li>
+<li>3 · À la fin</li>
+<li>Annexes A · Lexique, B · Options de surqualité, C · Check-list et fiche de suivi (A5)</li>
+</ul>
+</div>
+</div>
+
+<h3>Cadre de l'activité</h3>
+<table>
+<tr><td class="k">Objet</td><td>Obtenir une première couche de culottage homogène, qui protège l'acier de la rouille et amorce l'antiadhérence, en 45 minutes environ</td></tr>
+<tr><td class="k">Fait générateur</td><td>Réception d'une poêle neuve, ou culottage entièrement retiré (décapage)</td></tr>
+<tr><td class="k">Domaine d'application</td><td>Cuisine domestique équipée d'une plaque à induction (Bosch PUJ611BB5E) ; poêles en acier carbone (De Buyer Mineral B, Mauviel ou équivalent)</td></tr>
+<tr><td class="k">Hors périmètre</td><td>Entretien après usage (MOP-CUIS-002) ; poêles antiadhésives, inox, fonte émaillée</td></tr>
+<tr><td class="k">Niveau de compétence global</td><td>Confirmé (réalisé par Karine)</td></tr>
+</table>
+
+<section class="memento">
+<h2>Mémento (page à imprimer)</h2>
+<p><b>MOP-CUIS-001 · version 1.2 · à valider par Karine Renouil</b> — Obtenir une première couche de culottage homogène, qui protège l'acier de la rouille et amorce l'antiadhérence. Le mémento s'imprime seul ; le détail suit l'ordre de l'exécution (avant, pendant, à la fin), à consulter au besoin. Entretien après usage : MOP-CUIS-002.</p>
+<div class="facts">
+  <div><b>Volume</b>1 poêle</div>
+  <div><b>Durée</b>45 min environ, temps de tiédissement entre les couches compris</div>
+</div>
+<figure><svg xmlns="http://www.w3.org/2000/svg" class="logi" font-family="Source Sans 3, DejaVu Sans, Arial, sans-serif" viewBox="90 52 650 572" role="img" aria-label="Culottage de la poêle en 8 gestes" font-size="13"><defs><marker id="aff1-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6b75"/></marker></defs><g fill="none" stroke="#5b6b75" stroke-width="1.25"><path d="M260 104V132" marker-end="url(#aff1-arrow)"/><path d="M260 188V208" marker-end="url(#aff1-arrow)"/><path d="M260 264V284" marker-end="url(#aff1-arrow)"/><path d="M260 340V360" marker-end="url(#aff1-arrow)"/><path d="M260 416V436" marker-end="url(#aff1-arrow)"/><path d="M260 516V548" marker-end="url(#aff1-arrow)"/><path d="M360 476H490" marker-end="url(#aff1-arrow)"/><path d="M610 448V312H420" marker-end="url(#aff1-arrow)"/></g><g><rect x="130" y="64" width="260" height="40" rx="20" fill="#faf6ef" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="88" text-anchor="middle" font-weight="600" fill="#1d2a33">Réception d’une poêle neuve</text></g><g><rect x="100.0" y="132.0" width="320" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="156" text-anchor="middle" font-weight="600" fill="#1d2a33">1–2 · Décirer et sécher</text><text x="260" y="174" text-anchor="middle" font-size="11.5" fill="#5b6b75">Laver à l’eau chaude, sécher sur la plaque</text></g><g><rect x="100.0" y="208.0" width="320" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="232" text-anchor="middle" font-weight="600" fill="#1d2a33">3–4 · Amorcer aux épluchures</text><text x="260" y="250" text-anchor="middle" font-size="11.5" fill="#5b6b75">Huile + épluchures 10 min, puis essuyer</text></g><g><rect x="100.0" y="284.0" width="320" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="308" text-anchor="middle" font-weight="600" fill="#1d2a33">5–7 · Polymériser par couches</text><text x="260" y="326" text-anchor="middle" font-size="11.5" fill="#5b6b75">Huile fine + filet de fumée, 3 couches (4 si besoin)</text></g><g><rect x="100.0" y="360.0" width="320" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="384" text-anchor="middle" font-weight="600" fill="#1d2a33">8 · Refroidir et contrôler</text><text x="260" y="402" text-anchor="middle" font-size="11.5" fill="#5b6b75">Toucher et teinte de la surface</text></g><g><polygon points="160,476 260,436 360,476 260,516" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="480" text-anchor="middle" fill="#1d2a33">Lisse, brune, sèche ?</text></g><g><rect x="100.0" y="548.0" width="320" height="56" rx="8" fill="#045B62" fill-opacity="0.12" stroke="#045B62" stroke-width="2"/><text x="260" y="572" text-anchor="middle" font-weight="600" fill="#1d2a33">Poêle culottée</text><text x="260" y="590" text-anchor="middle" font-size="11.5" fill="#1d2a33">Photo de référence, puis MOP-CUIS-002</text></g><g><rect x="490.0" y="448.0" width="240" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="610" y="472" text-anchor="middle" font-weight="600" fill="#1d2a33">Voir le tableau ci-dessous</text><text x="610" y="490" text-anchor="middle" font-size="11.5" fill="#5b6b75">Je vois… / Je fais…</text></g><text x="272" y="536" font-size="11.5" fill="#5b6b75">Oui</text><text x="425" y="468" text-anchor="middle" font-size="11.5" fill="#5b6b75">Non</text><text x="618" y="384" font-size="11.5" fill="#5b6b75">reprendre</text></svg><figcaption>Logigramme · culottage de la poêle, 8 gestes, 1 contrôle</figcaption></figure>
+<div class="retenir"><p style="margin:0"><b>À retenir</b> : des couches d'huile très fines, une montée en puissance progressive, une fumée légère. Hotte en marche ou fenêtre ouverte.</p></div>
+<table>
+<tr><th style="width:30%">Je vois…</th><th>Je fais…</th><th class="c" style="width:13%">Gravité</th></tr>
+<tr><td>Bords plus clairs</td><td>Incliner la poêle, refaire les gestes 5 et 6</td><td class="c">Mineure</td></tr>
+<tr><td>Surface collante</td><td>Chauffer jusqu'au filet de fumée ; sinon frotter au gros sel</td><td class="c">Mineure</td></tr>
+<tr><td>Fumée épaisse</td><td>Baisser la puissance d'un cran</td><td class="c">Mineure</td></tr>
+<tr><td>Culottage qui s'écaille</td><td>Frotter à la paille de fer, refaire les gestes 5 à 7, chercher la cause</td><td class="c">Récurrente</td></tr>
+<tr><td>Poêle qui bascule sur la plaque</td><td>Arrêter, contacter le vendeur</td><td class="c"><b>Majeure</b></td></tr>
+</table>
+</section>
+
+<h2 style="break-before:page">1 · Avant de commencer</h2>
+<p>Ce qu'il faut réunir avant le premier geste : les matières et les outils ; le cadre de l'activité figure en page 1. Les termes de métier sont définis en annexe A. Chaque ressource porte un critère d'acceptation observable, illustré par un visuel si possible.</p>
+
+<h3>Matières à l'entrée</h3>
+<table>
+<tr><th style="width:24%">Matière</th><th style="width:18%">Quantité</th><th>Critère d'acceptation</th><th style="width:11%">Visuel</th></tr>
+<tr><td>Poêle en acier carbone neuve</td><td>1</td><td>Fond plat : posée sur la plaque à induction, elle reste stable ; un aimant colle au fond</td><td class="v">[Image à insérer]</td></tr>
+<tr><td>Huile neutre à point de fumée élevé (tournesol, colza, pépins de raisin)</td><td>Amorçage : 1 cm au fond (≈ 30 cl pour 20 cm, ≈ 60 cl pour 28 cm) ; couches : quelques gouttes chacune</td><td>Huile non parfumée ; huile d'olive et beurre réservés à la cuisine</td><td class="v">[Image à insérer]</td></tr>
+<tr><td>Épluchures de pommes de terre</td><td>2 à 3 pommes de terre</td><td>Épluchures fraîches ; à défaut, 2 poignées de gros sel</td><td class="v">[Image à insérer]</td></tr>
+<tr><td>Liquide vaisselle</td><td>Quelques gouttes</td><td>Produit vaisselle courant</td><td class="v">[Image à insérer]</td></tr>
+</table>
+
+<h3>Outils et équipements</h3>
+<table>
+<tr><th style="width:30%">Outil ou équipement</th><th>Réglage ou caractéristique</th></tr>
+<tr><td>Plaque à induction</td><td>Foyer adapté au fond de la poêle : poêle de 20 cm → foyer de 14,5 cm (arrière droit), grande poêle à anse → foyer de 28 cm (gauche) ; puissance moyenne, puis moyenne-forte ; montée progressive, sans booster</td></tr>
+<tr><td>Éponge douce</td><td>Face non abrasive</td></tr>
+<tr><td>Papier absorbant</td><td>6 à 8 feuilles</td></tr>
+<tr><td>Spatule en bois</td><td>Pour remuer les épluchures</td></tr>
+<tr><td>Gant ou manique</td><td>Pour saisir la queue en acier, qui chauffe</td></tr>
+<tr><td>Hotte ou fenêtre</td><td>Hotte en marche ou fenêtre ouverte : le culottage dégage de la fumée</td></tr>
+</table>
+
+<h2>2 · Pendant l'exécution</h2>
+<p>Chaque geste se nomme par un verbe d'action concret et porte un repère qui permet de savoir qu'il est réussi. Niveau par geste : <span class="lv n">○</span> délégable à un novice ; <span class="lv k2">★</span> cuisinier avéré conseillé (huile chaude). Repères T+ : minutes depuis le début (45 min en tout pour 3 couches).</p>
+<table>
+<thead><tr><th class="c" style="width:4%">#</th><th style="width:46%">Geste</th><th>Repère de réussite</th><th class="c" style="width:7%">Niveau</th><th style="width:10%">Visuel</th></tr></thead>
+<tr><td class="c">1</td><td><b>T+0</b> · Faire couler l'eau très chaude, verser quelques gouttes de liquide vaisselle sur la face douce de l'éponge, puis laver la poêle pour retirer la cire d'usine</td><td>Surface non grasse au toucher</td><td class="lv n">○</td><td class="v">[Image à insérer]</td></tr>
+<tr><td class="c">2</td><td><b>T+3</b> · Poser la poêle sur le foyer adapté de la plaque à induction, puis la sécher 1 à 2 min à puissance moyenne</td><td>Plus aucune trace d'eau</td><td class="lv n">○</td><td class="v">[Image à insérer]</td></tr>
+<tr><td class="c">3</td><td><b>T+5</b> · Verser 1 cm d'huile neutre dans la poêle (≈ 30 cl pour 20 cm, ≈ 60 cl pour 28 cm), ajouter les épluchures de 2 à 3 pommes de terre, puis chauffer 10 min sur la plaque à induction, à puissance moyenne, en remuant à la spatule en bois et en promenant l'huile jusqu'aux bords</td><td>Fond légèrement doré</td><td class="lv k2">★</td><td class="v">[Image à insérer]</td></tr>
+<tr><td class="c">4</td><td><b>T+15</b> · Saisir la queue avec le gant, jeter l'huile et les épluchures, puis essuyer la poêle au papier absorbant, sans la laver</td><td>Poêle vide, film gras léger</td><td class="lv k2">★</td><td class="v">[Image à insérer]</td></tr>
+<tr><td class="c">5</td><td><b>T+18</b> · Verser quelques gouttes d'huile neutre dans la poêle, les étaler au papier absorbant sur toute la surface intérieure, puis essuyer l'excédent avec une feuille propre</td><td>Surface d'aspect presque sec</td><td class="lv k2">★</td><td class="v">[Image à insérer]</td></tr>
+<tr><td class="c">6</td><td>Chauffer la poêle sur la plaque à induction, à puissance moyenne-forte, sans booster, jusqu'au filet de fumée ; maintenir 1 min en inclinant la poêle (gant) pour chauffer les bords, puis laisser tiédir hors du feu (couche 1)</td><td>Filet de fumée fin ; teinte qui fonce</td><td class="lv k2">★</td><td class="v">[Image à insérer]</td></tr>
+<tr><td class="c">7</td><td><b>T+25 et T+32</b> · Répéter les gestes 5 et 6 deux fois (couches 2 et 3) ; une troisième fois (couche 4, 7 min de plus) si la teinte n'est pas homogène</td><td>Teinte brun doré à brun foncé, homogène</td><td class="lv k2">★</td><td class="v">[Image à insérer]</td></tr>
+<tr><td class="c">8</td><td><b>T+39</b> · Laisser refroidir, contrôler la surface au toucher, prendre la photo de référence, puis ranger au sec</td><td>Surface lisse et sèche au toucher</td><td class="lv n">○</td><td class="v">[Image à insérer]</td></tr>
+</table>
+
+<p class="lol"><b>Le mot du chef</b>La poêle arrive cirée comme un parquet de château : on la décire avant de danser dessus.</p>
+<p class="lol"><b>Le mot du chef</b>Trois couches fines valent mieux qu'une épaisse : c'est vrai pour la poêle comme pour les excuses.</p>
+
+<h3 style="break-before:page">Produits intermédiaires (repères en cours de route)</h3>
+<table>
+<tr><th style="width:24%">Produit intermédiaire</th><th style="width:28%">Repère</th><th>Aspect attendu</th><th style="width:11%">Visuel</th></tr>
+<tr><td>Poêle décirée et sèche</td><td>Après lavage + 1 à 2 min sur la plaque à induction</td><td>Surface gris clair, non grasse au toucher, entièrement sèche</td><td class="v">[Image à insérer]</td></tr>
+<tr><td>Poêle amorcée</td><td>Après 10 min de cuisson aux épluchures</td><td>Fond légèrement doré ou brun</td><td class="v">[Image à insérer]</td></tr>
+<tr><td>Couche polymérisée</td><td>Après chaque passage huile + chauffe jusqu'au filet de fumée</td><td>Teinte plus foncée à chaque passage ; surface sèche au toucher après refroidissement</td><td class="v">[Image à insérer]</td></tr>
+</table>
+
+<h2>3 · À la fin</h2>
+<h3>Produit fini = résultat attendu</h3>
+<table>
+<tr><th style="width:20%">Produit fini</th><th style="width:10%">Quantité</th><th>Aspect attendu = sortie vérifiable</th><th style="width:11%">Visuel</th></tr>
+<tr><td>Poêle culottée</td><td>1</td><td>Surface intérieure lisse, brun doré à brun foncé, homogène jusqu'aux bords, sèche au toucher une fois refroidie</td><td class="v">[Image à insérer]</td></tr>
+</table>
+
+<h3>Points de contrôle</h3>
+<ul class="chk">
+<li>Après le geste 2 : surface non grasse et entièrement sèche</li>
+<li>Après le geste 5 : couche d'huile d'aspect presque sec, sans surplus visible</li>
+<li>Après le geste 8 : surface lisse, brun doré à brun foncé jusqu'aux bords, sèche au toucher (sortie vérifiable atteinte)</li>
+</ul>
+<p>Les écarts et leur traitement figurent dans le tableau du mémento. Gravité : mineure = écart ponctuel corrigé sur place ; récurrente = écart qui revient et appelle une analyse de cause ; majeure = poêle inutilisable sur induction.</p>
+
+<h3>Indicateur et enregistrement</h3>
+<ul>
+<li><b>Indicateur</b> : nombre de reprises du culottage dans les 3 mois suivant le culottage initial · cible : 0 ou 1</li>
+<li><b>Enregistrement</b> : date du culottage et photo de la poêle culottée, conservées avec cette fiche ; elles servent de visuel de référence pour MOP-CUIS-002</li>
+</ul>
+
+<section class="annexes">
+<h2>Annexe A · Lexique (comprendre)</h2>
+<p>Les termes de métier sont gardés dans les gestes et définis ici. Un terme qui demande un savoir-faire porte son mini-mode opératoire.</p>
+<table>
+<tr><th style="width:18%">Terme</th><th style="width:55%">Définition</th><th>Comment faire</th></tr>
+<tr><td>Culottage</td><td>Couche brune formée par l'huile cuite à haute température ; elle protège l'acier de la rouille et rend la poêle antiadhésive</td><td>—</td></tr>
+<tr><td>Cire d'usine</td><td>Film de cire d'abeille posé par le fabricant pour protéger la poêle de la rouille en magasin (le « B » de Mineral B)</td><td>Geste 1</td></tr>
+<tr><td>Point de fumée</td><td>Température à laquelle une huile commence à fumer ; plus il est élevé, mieux l'huile supporte le culottage</td><td>—</td></tr>
+<tr><td>Filet de fumée</td><td>Fumée fine et régulière qui monte de la poêle : l'huile est en train de se transformer en culottage</td><td>—</td></tr>
+<tr><td>Couche polymérisée</td><td>Huile transformée par la chaleur en couche dure et sèche, accrochée à l'acier</td><td>Gestes 5 et 6</td></tr>
+<tr><td>Booster</td><td>Fonction de la plaque qui pousse un foyer au-delà de sa puissance maximale pendant quelques minutes</td><td>—</td></tr>
+</table>
+
+<div class="annexe-b">
+<h2>Annexe B · Options de surqualité (faire mieux)</h2>
+<p>Aucune option de surqualité identifiée à ce jour : le déroulé principal suffit.</p>
+<h3>Règles de rédaction (pour le rédacteur)</h3>
+<p class="note">Ce sont celles de la « Fiche standard de mode opératoire », sans exception.</p>
+<div class="foot">Lumenescit · Faire émerger la clarté de la complexité</div>
+</div>
+</section>
+
+<section class="annexe-c">
+<div class="cl">
+ <div class="ch"><b><span class="ref">MOP-CUIS-001</span>Culotter une poêle neuve</b><span>Lumenescit · Check-list de préparation</span></div>
+ <div class="facts"><div><i>Volume</i>1 poêle en acier carbone</div><div><i>Durée</i>45 min environ</div><div><i>Niveau</i>Confirmé ★</div></div>
+ <div class="cols">
+  <div><h4>Matières à réunir</h4><ul>
+   <li>Poêle neuve, stable sur la plaque, aimantée</li>
+   <li>Huile neutre (tournesol, colza, pépins de raisin) – 1 cm au fond + quelques gouttes par couche</li>
+   <li>Épluchures de 2 à 3 pommes de terre (ou 2 poignées de gros sel)</li>
+   <li>Liquide vaisselle – quelques gouttes</li></ul></div>
+  <div><h4>Outils et équipements</h4><ul>
+   <li>Foyer adapté : 14,5 cm (arrière droit) ou 28 cm (gauche)</li>
+   <li>Éponge douce, face non abrasive</li>
+   <li>Papier absorbant – 6 à 8 feuilles</li>
+   <li>Spatule en bois</li>
+   <li>Gant ou manique</li>
+   <li>Hotte en marche ou fenêtre ouverte</li></ul></div>
+ </div>
+ <div class="bref"><b>En bref</b> : décirer, sécher, amorcer 10 min aux épluchures, puis 3 couches d'huile très fines (4 si besoin) chauffées jusqu'au filet de fumée, sans booster.</div>
+ <div class="foot"><img class="qrimg" src="qr.svg" alt="QR code vers le mode opératoire"><div><b>Mode opératoire complet</b> : gestes, mémento et tableau des écarts. Cette check-list reprend la partie « 1 · Avant de commencer ».</div></div>
+</div>
+<div class="cl">
+ <div class="ch"><b><span class="ref">MOP-CUIS-001</span>Culotter une poêle neuve</b><span>Lumenescit · Fiche de suivi du culottage</span></div>
+ <div class="row2">
+  <div class="field"><i>Poêle</i>□ 20 cm &nbsp; □ grande à anse &nbsp; □ autre : ________</div>
+  <div class="field"><i>Culottage réalisé le · par</i>____ / ____ / ________ · ____________</div>
+ </div>
+ <h4>Couches polymérisées · gestes 5 à 7 : cocher chaque passage</h4>
+ <table>
+  <tr><th style="width:16%">Passage</th><th style="width:20%">Filet de fumée atteint</th><th style="width:20%">Teinte plus foncée</th><th>Observation (bords, taches, collant)</th></tr>
+  <tr><td>Couche 1</td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td><td></td></tr>
+  <tr><td>Couche 2</td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td><td></td></tr>
+  <tr><td>Couche 3</td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td><td></td></tr>
+  <tr><td>Couche 4 (si besoin)</td><td class="c"><span class="cb"></span></td><td class="c"><span class="cb"></span></td><td></td></tr>
+ </table>
+ <div class="row2">
+  <div class="field"><i>Contrôle final · geste 8</i><span class="cb" style="margin:0 1mm 0 0"></span> Lisse, brune jusqu'aux bords, sèche au toucher</div>
+  <div class="field"><i>Photo de référence (pour MOP-CUIS-002)</i><span class="cb" style="margin:0 1mm 0 0"></span> Prise le ____ / ____</div>
+ </div>
+ <div class="field"><i>Indicateur · reprises du culottage dans les 3 mois (cible : 0 ou 1)</i>Reprise 1 le ____ / ____ cause : ______________ &nbsp; Reprise 2 le ____ / ____ cause : ______________</div>
+ <div class="alert"><b>Écart majeur</b> : poêle qui bascule sur la plaque : arrêter et contacter le vendeur.</div>
+</div>
+</section>
+
+</body></html>

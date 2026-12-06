@@ -8,13 +8,97 @@ import { url } from '../utils/url';
 // Les recettes sont des copies publiques (dossier public/fiches-recettes/) des artefacts Claude,
 // qui restent la référence. Copie mise à jour au bilan de clôture des conversations où une recette change.
 
-// Ajouter ici les recettes : un titre, puis un lien par version
-// { titre: 'Nom de la recette', mobile: url('/fiches-recettes/<dossier-mode-cuisine>/'), pc: url('/fiches-recettes/<dossier-fiche-a4>/') }
-const recettes: { titre: string; mobile: string; pc: string }[] = [
+// Ajouter ici les recettes : un titre, puis un lien par version.
+type Lien = { libelle: string; lien: string };
+type Recette = { titre: string; liens: Lien[] };
+
+const mobile = (dossier: string): Lien => ({
+  libelle: 'Mode cuisine (téléphone)',
+  lien: url(`/fiches-recettes/${dossier}/`),
+});
+const a4 = (dossier: string): Lien => ({
+  libelle: 'Fiche A4 (ordinateur)',
+  lien: url(`/fiches-recettes/${dossier}/`),
+});
+
+const groupes: { nom: string; recettes: Recette[] }[] = [
   {
-    titre: 'Tournedos de bœuf et pommes de terre rôties',
-    mobile: url('/fiches-recettes/tournedos-mode-cuisine/'),
-    pc: url('/fiches-recettes/tournedos-fiche-a4/'),
+    nom: 'Plats',
+    recettes: [
+      {
+        titre: 'Tournedos de bœuf et pommes de terre rôties',
+        liens: [mobile('tournedos-mode-cuisine'), a4('tournedos-fiche-a4')],
+      },
+      {
+        titre: 'Filet mignon de porc et chou rouge au four',
+        liens: [
+          mobile('filet-mignon-mode-cuisine'),
+          a4('filet-mignon-fiche-a4'),
+          { libelle: 'Pense-bête A5', lien: url('/fiches-recettes/filet-mignon-pense-bete/') },
+        ],
+      },
+      {
+        titre: 'Soupe phở au bœuf',
+        liens: [mobile('pho-mode-cuisine'), a4('pho-fiche-a4')],
+      },
+      {
+        titre: 'Empanadas à la poêle',
+        liens: [mobile('empanadas-mode-cuisine'), a4('empanadas-fiche-a4')],
+      },
+      {
+        titre: 'Pizzas maison, dont une sans tomate',
+        liens: [mobile('pizza-mode-cuisine'), a4('pizza-fiche-a4')],
+      },
+    ],
+  },
+  {
+    nom: 'Desserts, boissons et conserves',
+    recettes: [
+      {
+        titre: 'Chocotorta en verre',
+        liens: [mobile('chocotorta-mode-cuisine'), a4('chocotorta-fiche-a4')],
+      },
+      {
+        titre: 'Thé à la menthe fraîche du jardin',
+        liens: [mobile('the-menthe-mode-cuisine'), a4('the-menthe-fiche-a4')],
+      },
+      {
+        titre: 'Olives noires en saumure',
+        liens: [mobile('olives-mode-cuisine'), a4('olives-fiche-a4')],
+      },
+    ],
+  },
+  {
+    nom: 'Poêle en acier carbone',
+    recettes: [
+      {
+        titre: 'Culotter une poêle neuve',
+        liens: [mobile('poele-culottage-mode-cuisine'), a4('poele-culottage-fiche-a4')],
+      },
+      {
+        titre: 'Entretenir la poêle',
+        liens: [mobile('poele-entretien-mode-cuisine'), a4('poele-entretien-fiche-a4')],
+      },
+    ],
+  },
+  {
+    nom: 'Pâtisserie nomade (Nelly)',
+    recettes: [
+      {
+        titre: 'Chocotorta en verre et empanadas',
+        liens: [
+          {
+            libelle: 'Chocotorta – mode cuisine (téléphone)',
+            lien: url('/fiches-recettes/nelly-chocotorta-mode-cuisine/'),
+          },
+          {
+            libelle: 'Empanadas – mode cuisine (téléphone)',
+            lien: url('/fiches-recettes/nelly-empanadas-mode-cuisine/'),
+          },
+          a4('nelly-fiche-a4'),
+        ],
+      },
+    ],
   },
 ];
 ---
@@ -23,25 +107,25 @@ const recettes: { titre: string; mobile: string; pc: string }[] = [
   <section class="container-site py-20">
     <h1 class="text-4xl text-primary">Recettes</h1>
     {
-      recettes.length === 0 ? (
-        <p class="mt-6 text-ink/70">Aucune recette pour l'instant.</p>
-      ) : (
-        <ul class="mt-8 space-y-6">
-          {recettes.map((r) => (
-            <li>
-              <h2 class="text-2xl text-primary">{r.titre}</h2>
-              <p class="mt-2 flex flex-wrap gap-x-6 gap-y-1">
-                <a href={r.mobile} class="text-accent underline">
-                  Mode cuisine (téléphone)
-                </a>
-                <a href={r.pc} class="text-accent underline">
-                  Fiche A4 (ordinateur)
-                </a>
-              </p>
-            </li>
-          ))}
-        </ul>
-      )
+      groupes.map((g) => (
+        <div class="mt-12">
+          <h2 class="text-3xl text-primary">{g.nom}</h2>
+          <ul class="mt-6 space-y-6">
+            {g.recettes.map((r) => (
+              <li>
+                <h3 class="text-2xl text-primary">{r.titre}</h3>
+                <p class="mt-2 flex flex-wrap gap-x-6 gap-y-1">
+                  {r.liens.map((l) => (
+                    <a href={l.lien} class="text-accent underline">
+                      {l.libelle}
+                    </a>
+                  ))}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
     }
   </section>
 </BaseLayout>

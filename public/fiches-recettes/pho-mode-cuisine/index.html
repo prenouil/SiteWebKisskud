@@ -1,0 +1,157 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soupe phở au bœuf – mode cuisine</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calme, pratique, lisible mains occupées. IDEA: la fiche plastifiée accrochée à la hotte.
+   PICTURE: la ligne de temps avec les heures réelles. COLOUR: bleu pétrole Lumenescit, sable, orange accent.
+   TYPE: Source Sans 3. LAYOUT: une colonne, grosses cibles tactiles. */
+:root{color-scheme:light dark;--bg:light-dark(#F1E8D9,#0d2431);--card:light-dark(#fff,#123447);--ink:light-dark(#0B4A66,#eaf2f5);--sub:light-dark(#045B62,#8cc9cc);--acc:#FD5203;--line:light-dark(#e3d9c6,#21495e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:640px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:30px;line-height:1.1;margin:6px 0 4px;text-wrap:balance}
+h2{font-size:20px;margin:28px 0 10px}
+.card{background:var(--card);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><div class="wrap">
+
+<style>
+.top{font-size:14px;color:var(--sub);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px;white-space:nowrap}
+.serve{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.serve label{font-weight:700}
+.serve input{font:600 20px 'Source Sans 3',sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--acc);border-radius:8px;padding:6px 10px;min-height:44px}
+.serve small{color:var(--sub);font-size:14px;flex-basis:100%}
+</style>
+<div class="top">Lumenescit · MOP-CUIS-008 · v1.1</div>
+<h1>Soupe phở au bœuf</h1>
+<div class="facts"><span>6 personnes</span><span>≈ 4 h, dont 45 min actives</span><span>Mijotage 3 h au frémissement</span></div>
+<div class="card serve"><label for="at">Servir à</label><input type="time" id="at"><small>Les heures de chaque étape se recalculent. Lancer 4 h avant le service.</small></div>
+
+<style>
+.ing{list-style:none;margin:0;padding:0}
+.ing li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.ing li:last-child{border:0}
+.ing span:last-child{font-weight:700;text-align:right}
+.ing.mat span:last-child{font-weight:400;color:var(--sub)}
+.sq{margin-top:12px;border-left:4px solid var(--acc);padding:10px 14px}
+.sq b{color:var(--acc)}
+</style>
+<h2>Ingrédients <span style="font-size:14px;font-weight:400;color:var(--sub)">— à réunir avant de commencer</span></h2>
+<div class="card"><ul class="ing">
+<li><span>Os de bœuf à moelle et os de genou, sciés en tronçons</span><span>2 kg</span></li>
+<li><span>Jarret ou plat de côte de bœuf</span><span>500 g</span></li>
+<li><span>Faux-filet ou rumsteck, qualité tartare, acheté le jour même (servi cru)</span><span>400 g</span></li>
+<li><span>Oignons jaunes</span><span>2 gros</span></li>
+<li><span>Gingembre frais</span><span>8 cm (80 g)</span></li>
+<li><span>Badiane (anis étoilé)</span><span>5 étoiles</span></li>
+<li><span>Cannelle</span><span>1 bâton</span></li>
+<li><span>Clous de girofle</span><span>6</span></li>
+<li><span>Graines de coriandre</span><span>1 c. à s.</span></li>
+<li><span>Graines de fenouil</span><span>1 c. à c.</span></li>
+<li><span>Eau froide</span><span>5 L</span></li>
+<li><span>Nuoc-mâm</span><span>4 c. à s.</span></li>
+<li><span>Sucre roux ou sucre candi</span><span>30 g</span></li>
+<li><span>Sel fin</span><span>1 c. à s.</span></li>
+<li><span>Nouilles de riz plates (bánh phở), 3 à 5 mm</span><span>500 g sèches</span></li>
+<li><span>Pousses de soja</span><span>200 g</span></li>
+<li><span>Basilic thaï · coriandre fraîche</span><span>1 bouquet de chaque</span></li>
+<li><span>Oignons nouveaux</span><span>3</span></li>
+<li><span>Citrons verts</span><span>2</span></li>
+<li><span>Piment rouge frais</span><span>1</span></li>
+<li><span>Sauce hoisin · sriracha</span><span>1 flacon de chaque</span></li>
+</ul></div>
+
+<h2>Matériel</h2>
+<div class="card"><ul class="ing mat">
+<li><span>Grand faitout avec couvercle</span><span>8 L au moins</span></li>
+<li><span>Gril du four (ou brûleur à gaz, ou poêle en fonte)</span><span>pleine puissance</span></li>
+<li><span>Poêle pour torréfier à sec</span><span>feu moyen</span></li>
+<li><span>Mousseline ou boule à épices</span><span>pour toutes les épices</span></li>
+<li><span>Écumoire · louche</span><span></span></li>
+<li><span>Chinois doublé d'étamine · bassine stable</span><span>filtration</span></li>
+<li><span>Grande casserole</span><span>3 L, pour les nouilles</span></li>
+<li><span>Couteau de chef affûté · planche</span><span>tranches de 2 mm</span></li>
+<li><span>Grands bols</span><span>6 × 750 ml</span></li>
+</ul></div>
+<div class="card sq"><b>Surqualité évitée.</b> Pas de mijotage de 6 h, pas de dégraissage à froid la veille, pas de bœuf passé au congélateur : le déroulé donne un phở satisfaisant sans ces gestes (options en annexe B de la fiche A4).</div>
+
+<style>
+.tl{list-style:none;margin:0;padding:0}
+.st{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.st:last-child{border:0}
+.hr{font-size:22px;font-weight:700;color:var(--acc);white-space:nowrap;line-height:1.1}
+.hr small{display:block;font-size:13px;color:var(--sub);font-weight:600}
+.st b{display:block;font-size:18px}
+.st p{margin:4px 0 0}
+.who{display:inline-block;font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;margin-top:6px;background:var(--bg);color:var(--sub)}
+.who.e{background:var(--acc);color:#fff}
+.st .lol{font-size:15px;font-style:italic;color:var(--ink);background:var(--bg);border-left:3px solid var(--acc);border-radius:6px;padding:6px 10px;margin-top:8px}
+.st .lol b{display:inline;font-size:13px;font-style:normal;color:var(--acc);margin-right:4px}
+.st.done{opacity:.45}.st.done b{text-decoration:line-through}
+</style>
+<h2>Déroulement <span style="font-size:14px;font-weight:400;color:var(--sub)">— touchez une étape quand elle est faite</span></h2>
+<div class="card"><ol class="tl" id="tl"></ol></div>
+
+<style>
+.ck{list-style:none;margin:0;padding:0}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:8px 0;min-height:44px;cursor:pointer}
+.ck input{width:24px;height:24px;accent-color:var(--acc);flex:none;margin-top:1px}
+</style>
+<h2>Points de contrôle</h2>
+<div class="card"><ul class="ck" id="ck"></ul></div>
+
+<style>
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+summary{padding:12px 16px;font-weight:700;cursor:pointer;min-height:44px;display:flex;justify-content:space-between;gap:10px}
+details p{margin:0;padding:0 16px 14px}
+.g{font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;white-space:nowrap;align-self:center}
+.g1{background:#d9ecec;color:#045B62}.g2{background:var(--bg);border:1px solid var(--ink)}.g3{background:var(--acc);color:#fff}
+.cons{margin-top:10px;font-size:15px}
+.foot{margin-top:24px;font-size:14px;color:var(--sub);text-align:center}
+.foot button{font:600 15px 'Source Sans 3',sans-serif;background:none;border:1px solid var(--sub);color:var(--sub);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer}
+</style>
+<h2>Si ça ne va pas</h2>
+<div id="nc"></div>
+<div class="card cons"><b>Conservation.</b> Le bouillon restant refroidit hors du feu en moins de 2 h, puis se garde 3 jours au réfrigérateur ou 3 mois au congélateur ; le réchauffer jusqu'à ébullition. Les nouilles se gardent à part, jamais dans le bouillon. Le bœuf cru tranché se consomme le jour même.</div>
+<div class="foot"><button id="rs">Tout décocher</button><p>Lumenescit · Faire émerger la clarté de la complexité</p></div>
+
+</div>
+<script>
+{
+const S=[
+ [-240,"Blanchir les os et le jarret","Mettre les 2 kg d'os et les 500 g de jarret dans le faitout et les couvrir d'eau froide. Poser le faitout sur le feu, porter à ébullition et laisser bouillir 10 min. Égoutter, puis rincer les os, le jarret et le faitout.",0],
+ [-240,"Griller les aromates (en même temps)","Allumer le gril du four à pleine puissance. Couper les 2 gros oignons en deux. Poser les demi-oignons et le gingembre entier (80 g) sur la plaque du four, puis les griller 10 à 15 min sous le gril, en les retournant. Sans gril : à la flamme du brûleur à gaz, ou dans la poêle en fonte à sec sur feu vif. Rester devant le four.",0],
+ [-215,"Lancer le bouillon","Remettre les os et le jarret dans le faitout propre, ajouter les oignons et le gingembre grillés, puis verser 5 L d'eau froide (laisser 5 cm sous le bord). Poser le faitout sur le feu et porter à ébullition (≈ 15 min). Écumer pendant les 20 premières minutes, puis baisser le feu au plus bas qui garde un frémissement. Compter 3 h de mijotage depuis l'ébullition, couvercle entrouvert.",0,"Le bouillon frémit, il ne bout pas : c'est un bouillon zen, pas un bouillon en colère."],
+ [-80,"Torréfier et ajouter les épices","Poser la poêle à sec sur feu moyen. Y torréfier 2 min, en remuant sans arrêt : 5 étoiles de badiane, 1 bâton de cannelle, 6 clous de girofle, 1 c. à s. de graines de coriandre et 1 c. à c. de graines de fenouil. Les enfermer dans la mousseline, puis les plonger dans le bouillon (1 h avant la fin du mijotage). Retirer le jarret dès qu'il se défait à la fourchette.",0,"Les épices arrivent dans la dernière heure : comme certains invités, trop tôt, elles prennent toute la place."],
+ [-60,"Trancher le bœuf cru","Poser les 400 g de faux-filet sur la planche. Le trancher au couteau de chef, contre le fil, en tranches de 2 mm, presque translucides. Le réserver au réfrigérateur jusqu'au dressage. Émincer le jarret cuit.",1],
+ [-45,"Préparer les garnitures","Laver et égoutter 1 bouquet de basilic thaï, 1 bouquet de coriandre et 200 g de pousses de soja. Ciseler les 3 oignons nouveaux, couper les 2 citrons verts en quartiers et le piment en rondelles, puis tout disposer sur un plat.",0,"Phở se prononce à peu près « feu » : aucun rapport avec l'état de la cuisine à la fin."],
+ [-20,"Filtrer et assaisonner","Poser le chinois doublé d'étamine sur une bassine stable, puis y verser le bouillon à la louche. Remettre le bouillon filtré (≈ 3 L) dans le faitout propre, sur le feu. L'assaisonner avec 4 c. à s. de nuoc-mâm, 30 g de sucre roux et 1 c. à s. de sel, goûter, et le garder au frémissement.",1],
+ [-15,"Cuire les nouilles","Poser la grande casserole d'eau sur le feu et porter à ébullition. Y cuire les 500 g de nouilles de riz selon le paquet, les égoutter, puis les rincer à l'eau tiède pour qu'elles se séparent.",0],
+ [-5,"Dresser et servir","Chauffer les 6 bols à l'eau chaude et les vider. Répartir les nouilles dans les bols, poser le jarret émincé et le bœuf cru, parsemer d'oignon nouveau. Porter le bouillon à ébullition, puis verser 2 louches (≈ 500 ml) de bouillon bouillant directement sur la viande de chaque bol. Servir avec le plat de garnitures et les sauces.",0,"Le bœuf finit de cuire dans le bol : le seul plat qui termine sa cuisson à table sans aide."]];
+const C=["Os et faitout rincés, sans écume grise (blanchiment)","Frémissement tenu, jamais à gros bouillons","Épices ajoutées 1 h avant la fin seulement, aucune noircie","Bouillon filtré limpide et assaisonné","Bœuf cru tranché fin, gardé au frais jusqu'au dressage","Bouillon bouillant au moment de verser, bœuf rosé dans chaque bol"];
+const N=[["Nouilles collées en bloc","g1","Mineure","Les passer sous l'eau chaude et les séparer à la main avant de dresser."],
+ ["Bouillon trouble à la filtration","g1","Mineure","Le repasser à l'étamine. Au prochain cycle, baisser le feu dès l'ébullition (frémissement)."],
+ ["Bouillon amer ou trop anisé","g2","Récurrente","Allonger d'eau bouillante et réajuster l'assaisonnement. Vérifier la durée des épices et la torréfaction, noter la cause dans le journal."],
+ ["Bœuf cru à l'odeur aigre, gris ou verdâtre, ou resté plus de 2 h hors du réfrigérateur","g3","Majeure","Ne pas le servir cru : le jeter. Servir le phở avec la viande du bouillon ou sans viande, et prévenir le pilote."]];
+const K="mop-pho-mobile-v11";let st={};try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const at=document.getElementById('at'),tl=document.getElementById('tl'),ck=document.getElementById('ck');
+const p2=n=>String(n).padStart(2,'0');
+const rel=n=>{if(!n)return 'T0';const a=-n,h=Math.floor(a/60),m=a%60;return 'T-'+(h?h+' h'+(m?' '+p2(m):''):m+' min')};
+if(!st.at){const d=new Date(Date.now()+240*60000);let m=Math.ceil(d.getMinutes()/5)*5,h=d.getHours();if(m===60){m=0;h=(h+1)%24}st.at=p2(h)+':'+p2(m)}
+at.value=st.at;st.s=st.s||[];st.c=st.c||[];
+function draw(){const[h,m]=at.value.split(':').map(Number);
+ tl.innerHTML=S.map((s,i)=>{let t=((h*60+m+s[0])%1440+1440)%1440;return '<li class="st'+(st.s[i]?' done':'')+'" data-i="'+i+'"><div class="hr">'+p2(Math.floor(t/60))+'h'+p2(t%60)+'<small>'+rel(s[0])+'</small></div><div><b>'+s[1]+'</b><p>'+s[2]+'</p><span class="who'+(s[3]?' e':'')+'">'+(s[3]?'Cuisinier avéré conseillé':'Délégable à un novice')+'</span>'+(s[4]?'<p class="lol"><b>Le mot du chef</b>'+s[4]+'</p>':'')+'</div></li>'}).join('');}
+ck.innerHTML=C.map((c,i)=>'<li><label><input type="checkbox" data-i="'+i+'"'+(st.c[i]?' checked':'')+'><span>'+c+'</span></label></li>').join('');
+document.getElementById('nc').innerHTML=N.map(n=>'<details><summary><span>'+n[0]+'</span><span class="g '+n[1]+'">'+n[2]+'</span></summary><p>'+n[3]+'</p></details>').join('');
+tl.addEventListener('click',e=>{const li=e.target.closest('.st');if(!li)return;const i=+li.dataset.i;st.s[i]=!st.s[i];save();draw();});
+ck.addEventListener('change',e=>{st.c[+e.target.dataset.i]=e.target.checked;save();});
+at.addEventListener('change',()=>{if(at.value){st.at=at.value;save();draw();}});
+document.getElementById('rs').addEventListener('click',()=>{st.s=[];st.c=[];save();draw();ck.querySelectorAll('input').forEach(x=>x.checked=false);});
+draw();
+}
+</script>
+</body></html>

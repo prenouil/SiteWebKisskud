@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Filet mignon et chou rouge – mode cuisine</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calme, pratique, lisible mains occupées. IDEA: la fiche plastifiée accrochée à la hotte.
+   PICTURE: la ligne de temps avec les heures réelles. COLOUR: bleu pétrole Lumenescit, sable, orange accent.
+   TYPE: Source Sans 3. LAYOUT: une colonne, grosses cibles tactiles. */
+:root{color-scheme:light dark;--bg:light-dark(#F1E8D9,#0d2431);--card:light-dark(#fff,#123447);--ink:light-dark(#0B4A66,#eaf2f5);--sub:light-dark(#045B62,#8cc9cc);--acc:#FD5203;--line:light-dark(#e3d9c6,#21495e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:640px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:30px;line-height:1.1;margin:6px 0 4px;text-wrap:balance}
+h2{font-size:20px;margin:28px 0 10px}
+h3{font-size:15px;margin:14px 0 4px;color:var(--sub);text-transform:none}
+.card{background:var(--card);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><div class="wrap">
+
+<style>
+.top{font-size:14px;color:var(--sub);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px;white-space:nowrap}
+.serve{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.serve label{font-weight:700}
+.serve input{font:600 20px 'Source Sans 3',sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--acc);border-radius:8px;padding:6px 10px;min-height:44px}
+.serve small{color:var(--sub);font-size:14px;flex-basis:100%}
+</style>
+<div class="top">Lumenescit · MOP-CUIS-003 / 004 · v1.1</div>
+<h1>Filet mignon de porc et chou rouge rôti</h1>
+<div class="facts"><span>5 à 6 parts de viande</span><span>3 à 4 parts de chou</span><span>≈ 70 min</span><span>Un seul four : 200 °C chaleur tournante</span></div>
+<div class="card serve"><label for="at">Servir à</label><input type="time" id="at"><small>Les heures de chaque étape se recalculent.</small></div>
+
+<style>
+.ing{list-style:none;margin:0;padding:0}
+.ing li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.ing li:last-child{border:0}
+.ing span:last-child{font-weight:700;text-align:right}
+.sq{margin-top:12px;border-left:4px solid var(--acc);padding:10px 14px}
+.sq b{color:var(--acc)}
+</style>
+<h2>Ingrédients <span style="font-size:14px;font-weight:400;color:var(--sub)">— à réunir avant de commencer</span></h2>
+<div class="card">
+<h3 style="margin-top:0">Filets mignons</h3>
+<ul class="ing">
+<li><span>Filets mignons de porc</span><span>2 × 500 g</span></li>
+<li><span>Huile neutre (supporte la chaleur)</span><span>1 c. à s.</span></li>
+<li><span>Sel fin</span><span>1 c. à c.</span></li>
+<li><span>Poivre du moulin (après cuisson)</span><span>à goût</span></li>
+</ul>
+<h3>Chou rouge</h3>
+<ul class="ing">
+<li><span>Chou rouge, feuilles serrées</span><span>¼ (≈ 300 g)</span></li>
+<li><span>Huile neutre (généreuse : le chou est sec)</span><span>2 c. à s.</span></li>
+<li><span>Sel fin</span><span>½ c. à c.</span></li>
+<li><span>Poivre du moulin</span><span>à goût</span></li>
+</ul></div>
+<h2>Matériel</h2>
+<div class="card"><ul class="ing">
+<li><span>Four, grille du haut + grille du milieu</span><span>200 °C CT</span></li>
+<li><span>Plaque du four (chou)</span><span>1</span></li>
+<li><span>Plat à four (filets)</span><span>1</span></li>
+<li><span>Poêle (saisie sur le feu)</span><span>1</span></li>
+<li><span>Planche, grand couteau, couteau d'office</span><span>—</span></li>
+<li><span>Pinceau (ou les mains), papier absorbant, aluminium</span><span>—</span></li>
+<li><span>Thermomètre de cuisson</span><span>conseillé</span></li>
+</ul></div>
+<div class="card sq"><b>Surqualité évitée.</b> Retirer la membrane nacrée des filets est facultatif : parer suffit. Si vous avez 5 min et la main sûre, retirez-la au moment de parer : le filet ne se tordra pas à la cuisson.</div>
+
+<style>
+.tl{list-style:none;margin:0;padding:0}
+.st{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.st:last-child{border:0}
+.hr{font-size:22px;font-weight:700;color:var(--acc);white-space:nowrap;line-height:1.1}
+.hr small{display:block;font-size:13px;color:var(--sub);font-weight:600}
+.st b{display:block;font-size:18px}
+.st p{margin:4px 0 0}
+.who{display:inline-block;font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;margin-top:6px;background:var(--bg);color:var(--sub)}
+.who.e{background:var(--acc);color:#fff}
+.st .lol{font-size:15px;font-style:italic;color:var(--ink);background:var(--bg);border-left:3px solid var(--acc);border-radius:6px;padding:6px 10px;margin-top:8px}
+.st .lol b{display:inline;font-size:13px;font-style:normal;color:var(--acc);margin-right:4px}
+.st.done{opacity:.45}.st.done b{text-decoration:line-through}
+</style>
+<h2>Déroulement <span style="font-size:14px;font-weight:400;color:var(--sub)">— touchez une étape quand elle est faite</span></h2>
+<div class="card"><ol class="tl" id="tl"></ol></div>
+
+<style>
+.ck{list-style:none;margin:0;padding:0}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:8px 0;min-height:44px;cursor:pointer}
+.ck input{width:24px;height:24px;accent-color:var(--acc);flex:none;margin-top:1px}
+.cuis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.cuis div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.cuis b{display:block;font-size:24px;color:var(--acc)}
+</style>
+<h2>Points de contrôle</h2>
+<div class="cuis"><div>Filets, sortie du four<b>60 °C</b>à cœur</div><div>Filets, après repos<b>63 °C</b>à cœur</div></div>
+<div class="card" style="margin-top:10px"><ul class="ck" id="ck"></ul></div>
+
+<style>
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+summary{padding:12px 16px;font-weight:700;cursor:pointer;min-height:44px;display:flex;justify-content:space-between;gap:10px}
+details p{margin:0;padding:0 16px 14px}
+.g{font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;white-space:nowrap;align-self:center}
+.g1{background:#d9ecec;color:#045B62}.g2{background:var(--bg);border:1px solid var(--ink)}.g3{background:var(--acc);color:#fff}
+.foot{margin-top:24px;font-size:14px;color:var(--sub);text-align:center}
+.foot button{font:600 15px 'Source Sans 3',sans-serif;background:none;border:1px solid var(--sub);color:var(--sub);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer}
+</style>
+<h2>Si ça ne va pas</h2>
+<div id="nc"></div>
+<div class="foot"><button id="rs">Tout décocher</button><p>Lumenescit · Faire émerger la clarté de la complexité</p></div>
+
+</div>
+<script>
+{
+const S=[
+ [-70,"Tempérer les filets","Sortir les 2 filets mignons (2 × 500 g) du frigo, 30 min avant de les saisir.",0,"Un filet mignon sorti du frigo, c'est comme un collègue le lundi matin : il lui faut un temps de chauffe."],
+ [-60,"Préchauffer et couper le chou","Préchauffer le four à 200 °C chaleur tournante (210 °C en chaleur statique), une grille en haut, une au milieu. Retirer les feuilles extérieures abîmées du ¼ de chou rouge (≈ 300 g), puis le couper en 3 quartiers dans la hauteur, en passant par le trognon : c'est lui qui tient les feuilles ensemble.",1],
+ [-55,"Huiler le chou","Badigeonner les 3 quartiers de 2 c. à s. d'huile sur toutes les faces, en faisant pénétrer entre les feuilles. Saler avec ½ c. à c. de sel fin, puis poivrer. Poser les quartiers sur la plaque du four, une face coupée contre la plaque, bien espacés.",0],
+ [-50,"Enfourner le chou","Enfourner la plaque du four sur la grille du haut, au four à 200 °C, pour 20 min.",0],
+ [-50,"Parer les filets","Parer les 2 filets : glisser la pointe du couteau d'office sous le gras et les petits nerfs visibles, et les retirer. Éponger ensuite les filets au papier absorbant : une viande sèche colore mieux.",1],
+ [-45,"Huiler et saler les filets","Badigeonner les 2 filets d'1 c. à s. d'huile, puis saler toutes les faces avec 1 c. à c. de sel fin. Ne pas poivrer maintenant : le poivre brûle à la saisie et devient amer.",0],
+ [-40,"Saisir les filets à la poêle","<b>À la poêle, sur le feu (pas au four).</b> Poser la poêle sur le feu, à feu vif, et la laisser bien chauffer. Y poser les filets et les saisir environ 1 min par face, en les faisant rouler, jusqu'à une croûte dorée tout autour. Feu indisponible : sauter cette étape et ajouter 5 min de four à l'étape suivante.",1,"Saisir, c'est dorer dehors sans cuire dedans. Comme une bonne première impression."],
+ [-35,"Enfourner les filets","Déposer les filets dans le plat à four, côte à côte sans qu'ils se touchent, puis enfourner le plat au milieu du four (toujours 200 °C), pour 22 min.",1],
+ [-30,"Retourner le chou","Ouvrir le four, retourner les quartiers de chou sur l'autre face coupée, sur la plaque du four, et refermer pour 20 min encore.",1,"Retournez le chou, pas la cuisine : les filets dorment juste en dessous."],
+ [-13,"Sortir et contrôler les filets","Sortir le plat du four. Contrôler la température à cœur, au centre de la partie la plus épaisse : 60 °C visés. Couvrir les filets d'aluminium et laisser reposer 10 min.",1],
+ [-10,"Éteindre le four","Éteindre le four et y laisser la plaque de chou au chaud jusqu'au service : les bords doivent être foncés et croustillants.",0],
+ [-3,"Poivrer et trancher","Poivrer les filets, les trancher en biais en tranches de 1,5 cm, puis les napper du jus du plat.",0],
+ [0,"Servir","Dresser les tranches de filet et les quartiers de chou sur assiettes chaudes.",0,"Si on vous demande la recette, répondez : « MOP-CUIS-003 et 004, version 1.1 ». Effet garanti."]];
+const C=["Filets parés et épongés avant la saisie","60 °C à cœur à la sortie du four, 63 °C après repos","Sans thermomètre : un pique enfoncé au cœur fait sortir un jus rosé clair, pas rouge","Repos complet de 10 min avant de trancher","Trognon conservé : les quartiers de chou ne se défont pas","Huile sur toutes les faces du chou, y compris entre les feuilles","Lame qui entre sans résistance jusqu'au trognon","Bords du chou très foncés : c'est le goût recherché, pas une brûlure"];
+const N=[["Filet : cœur encore rouge à la découpe","g1","Mineure","Remettre les tranches 3 à 4 min dans le four éteint, encore chaud."],
+ ["Filet : viande sèche et grise","g2","Récurrente","Thermomètre obligatoire au prochain cycle. Retirer 3 min de four."],
+ ["Filet tordu pendant la cuisson","g1","Mineure","Option de surqualité au prochain cycle : retirer la membrane nacrée en parant."],
+ ["Filets tranchés dès la sortie du four, jus perdu","g3","Majeure","Récupérer le jus pour napper. Respecter le repos de 10 min au prochain cycle."],
+ ["Chou : quartiers défaits en feuilles éparses","g1","Mineure","Les regrouper sur la plaque du four. Ils grillent plus vite : surveiller."],
+ ["Chou : cœur encore dur au bout de 40 min","g1","Mineure","Prolonger de 5 à 10 min. Couper des quartiers plus fins au prochain cycle."],
+ ["Chou : bords secs et cartonnés","g2","Récurrente","Huile insuffisante : passer à 3 c. à s. au prochain cycle."],
+ ["Chou grignoté sur la plaque du four avant le service","g3","Majeure","Analyse des causes : quantité sous-dimensionnée. Passer à ½ chou."]];
+const K="mop-cuis-003-004-mobile-v1.1";let st={};try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const at=document.getElementById('at'),tl=document.getElementById('tl'),ck=document.getElementById('ck');
+const p2=n=>String(n).padStart(2,'0');
+if(!st.at){const d=new Date(Date.now()+70*60000);let m=Math.ceil(d.getMinutes()/5)*5,h=d.getHours();if(m===60){m=0;h=(h+1)%24}st.at=p2(h)+':'+p2(m)}
+at.value=st.at;st.s=st.s||[];st.c=st.c||[];
+function draw(){const[h,m]=at.value.split(':').map(Number);
+ tl.innerHTML=S.map((s,i)=>{let t=((h*60+m+s[0])%1440+1440)%1440;return '<li class="st'+(st.s[i]?' done':'')+'" data-i="'+i+'"><div class="hr">'+p2(Math.floor(t/60))+'h'+p2(t%60)+'<small>'+(s[0]?'T'+s[0]:'T0')+'</small></div><div><b>'+s[1]+'</b><p>'+s[2]+'</p><span class="who'+(s[3]?' e':'')+'">'+(s[3]?'Cuisinier avéré conseillé':'Délégable à un novice')+'</span>'+(s[4]?'<p class="lol"><b>Le mot du chef</b>'+s[4]+'</p>':'')+'</div></li>'}).join('');}
+ck.innerHTML=C.map((c,i)=>'<li><label><input type="checkbox" data-i="'+i+'"'+(st.c[i]?' checked':'')+'><span>'+c+'</span></label></li>').join('');
+document.getElementById('nc').innerHTML=N.map(n=>'<details><summary><span>'+n[0]+'</span><span class="g '+n[1]+'">'+n[2]+'</span></summary><p>'+n[3]+'</p></details>').join('');
+tl.addEventListener('click',e=>{const li=e.target.closest('.st');if(!li)return;const i=+li.dataset.i;st.s[i]=!st.s[i];save();draw();});
+ck.addEventListener('change',e=>{st.c[+e.target.dataset.i]=e.target.checked;save();});
+at.addEventListener('change',()=>{if(at.value){st.at=at.value;save();draw();}});
+document.getElementById('rs').addEventListener('click',()=>{st.s=[];st.c=[];save();draw();ck.querySelectorAll('input').forEach(x=>x.checked=false);});
+draw();
+}
+</script>
+</body></html>
