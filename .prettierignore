@@ -5,3 +5,6 @@ package-lock.json
 
 # Questionnaire BD : script inline volontairement compact
 src/pages/questionnaire.astro
+
+# Recettes : copies conformes des artefacts Claude (ne pas reformater)
+public/fiches-recettes/
