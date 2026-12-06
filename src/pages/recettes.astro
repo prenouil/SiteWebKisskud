@@ -8,15 +8,13 @@ import { url } from '../utils/url';
 // Les recettes sont des copies publiques (dossier public/fiches-recettes/) des artefacts Claude,
 // qui restent la référence. Copie mise à jour au bilan de clôture des conversations où une recette change.
 
-// Ajouter ici les recettes : { titre: 'Nom de la recette', lien: url('/fiches-recettes/<dossier>/') }
-const recettes: { titre: string; lien: string }[] = [
+// Ajouter ici les recettes : un titre, puis un lien par version
+// { titre: 'Nom de la recette', mobile: url('/fiches-recettes/<dossier-mode-cuisine>/'), pc: url('/fiches-recettes/<dossier-fiche-a4>/') }
+const recettes: { titre: string; mobile: string; pc: string }[] = [
   {
-    titre: 'Tournedos de bœuf et pommes de terre rôties – mode cuisine (téléphone)',
-    lien: url('/fiches-recettes/tournedos-mode-cuisine/'),
-  },
-  {
-    titre: 'Tournedos de bœuf et pommes de terre rôties – fiche mode opératoire A4',
-    lien: url('/fiches-recettes/tournedos-fiche-a4/'),
+    titre: 'Tournedos de bœuf et pommes de terre rôties',
+    mobile: url('/fiches-recettes/tournedos-mode-cuisine/'),
+    pc: url('/fiches-recettes/tournedos-fiche-a4/'),
   },
 ];
 ---
@@ -28,12 +26,18 @@ const recettes: { titre: string; lien: string }[] = [
       recettes.length === 0 ? (
         <p class="mt-6 text-ink/70">Aucune recette pour l'instant.</p>
       ) : (
-        <ul class="mt-8 space-y-3">
+        <ul class="mt-8 space-y-6">
           {recettes.map((r) => (
             <li>
-              <a href={r.lien} class="text-accent underline">
-                {r.titre}
-              </a>
+              <h2 class="text-2xl text-primary">{r.titre}</h2>
+              <p class="mt-2 flex flex-wrap gap-x-6 gap-y-1">
+                <a href={r.mobile} class="text-accent underline">
+                  Mode cuisine (téléphone)
+                </a>
+                <a href={r.pc} class="text-accent underline">
+                  Fiche A4 (ordinateur)
+                </a>
+              </p>
             </li>
           ))}
         </ul>
