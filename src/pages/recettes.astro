@@ -1,0 +1,30 @@
+---
+// Page personnelle de Karine : liens vers ses recettes de cuisine.
+// Volontairement cachée : liée nulle part sur le site, exclue du sitemap
+// (astro.config.mjs) et marquée noindex pour les moteurs de recherche.
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+// Ajouter ici les recettes : { titre: 'Nom de la recette', lien: 'https://…' }
+const recettes: { titre: string; lien: string }[] = [];
+---
+
+<BaseLayout title="Recettes" noindex>
+  <section class="container-site py-20">
+    <h1 class="text-4xl text-primary">Recettes</h1>
+    {
+      recettes.length === 0 ? (
+        <p class="mt-6 text-ink/70">Aucune recette pour l'instant.</p>
+      ) : (
+        <ul class="mt-8 space-y-3">
+          {recettes.map((r) => (
+            <li>
+              <a href={r.lien} class="text-accent underline" target="_blank" rel="noopener">
+                {r.titre}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </section>
+</BaseLayout>
