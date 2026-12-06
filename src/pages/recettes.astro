@@ -116,9 +116,7 @@ const groupes: { nom: string; recettes: Recette[] }[] = [
                 <h3 class="text-2xl text-primary">{r.titre}</h3>
                 <p class="mt-2 flex flex-wrap gap-x-6 gap-y-1">
                   {r.liens.map((l) => (
-                    <a href={l.lien} class="text-accent underline">
-                      {l.libelle}
-                    </a>
+                    <a href={l.lien} class="text-accent underline">{l.libelle}</a>
                   ))}
                 </p>
               </li>
