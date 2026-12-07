@@ -1,0 +1,108 @@
+---
+// Page personnelle de Karine : sommaire de ses produits de prestation (mock-ups et process génériques).
+// Volontairement cachée : liée nulle part sur le site, exclue du sitemap
+// (astro.config.mjs) et marquée noindex pour les moteurs de recherche.
+// IMPORTANT : le dépôt est public. Cette page ne contient QUE des titres et des liens
+// vers les docs Claude de Karine, qui restent privés (le lien ne s'ouvre que pour elle).
+// Ne jamais copier le contenu d'un produit dans ce dépôt.
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+// genre : 'Mock-up' (support visuel / modèle à montrer) ou 'Process' (process générique de la thématique).
+// lien absent = produit pas encore en doc Claude (il est dans les fichiers du projet « Produits de mon activité »).
+type Produit = { titre: string; genre: 'Mock-up' | 'Process'; lien?: string };
+type Theme = { nom: string; produits: Produit[] };
+
+const doc = (id: string) => `https://claude.ai/artifact/${id}`;
+
+const themes: Theme[] = [
+  {
+    nom: 'Pilotage et gouvernance',
+    produits: [
+      { titre: 'Construire un schéma directeur', genre: 'Process', lien: doc('7ZUrr17CDGVjNAjZb44YQE') },
+      { titre: 'Prioriser avec les matrices impact-effort et Eisenhower', genre: 'Process', lien: doc('9HCa7TF8fUyUP7pLw3eUnF') },
+      { titre: 'Suivi des décisions du codir (kanban, panneau des décisions)', genre: 'Mock-up' },
+      { titre: 'Planche de pilotage : règles en séance', genre: 'Mock-up' },
+      { titre: 'Cartographie des rituels (fréquence × niveau)', genre: 'Mock-up' },
+    ],
+  },
+  {
+    nom: 'Organisation et rôles',
+    produits: [
+      { titre: 'Mise à jour de la cartographie des acteurs par rôle', genre: 'Process', lien: doc('Lx7cmhN3zyrL6QGn3aaTWY') },
+    ],
+  },
+  {
+    nom: 'Amélioration continue et résolution de problèmes',
+    produits: [
+      { titre: 'Dispositif Performance-Terrain (remontée et traitement des problèmes)', genre: 'Process' },
+      { titre: 'Ishikawa adapté aux services', genre: 'Mock-up' },
+      { titre: 'Les mudas en société de services', genre: 'Mock-up', lien: doc('1cwFhf9hZQFS2dUp68NBxT') },
+      { titre: 'Couleurs en management visuel', genre: 'Mock-up', lien: doc('5M28WErVgg38fWvqxDbKhm') },
+      { titre: 'Animation SMED : pit stops F1 1950 vs 2013', genre: 'Mock-up', lien: doc('VKnnqnBmEQE9sUZVX1EAbr') },
+    ],
+  },
+  {
+    nom: 'Documentation et standards qualité',
+    produits: [
+      { titre: 'Fiche standard de procédure (modèle vierge)', genre: 'Mock-up', lien: doc('3wtgLoAk4Zt8twYq5CDUp8') },
+      { titre: 'Fiche standard de mode opératoire (modèle vierge)', genre: 'Mock-up', lien: doc('PvDcnVEWwYC4AML7SXHShZ') },
+      { titre: 'Définir un process : du fonctionnel à l’organisationnel (exemple pizza)', genre: 'Process', lien: doc('28eiqCBPhPjjzmMZ8UuYC4') },
+      { titre: 'Procédure qualité redéfinie avec paragraphe « process fonctionnel »', genre: 'Process' },
+      { titre: 'Classement documentaire selon le cycle de vie ITIL', genre: 'Process' },
+    ],
+  },
+  {
+    nom: 'Continuité informatique',
+    produits: [{ titre: 'Trame de PRI / PCI', genre: 'Mock-up' }],
+  },
+  {
+    nom: 'Audit',
+    produits: [{ titre: 'Procédure personnelle d’audit et checklist', genre: 'Process' }],
+  },
+  {
+    nom: 'Démarrer un accompagnement',
+    produits: [
+      { titre: 'Questionnaire BD : profil à la prise de contact', genre: 'Process', lien: doc('Jm6uX55i3AmWsnhuhLpiHW') },
+      { titre: 'Aperçu du questionnaire BD', genre: 'Mock-up', lien: doc('LGriPVDrD3h7X6w1joCNk8') },
+      { titre: 'Checklist : premier rendez-vous client', genre: 'Process', lien: doc('F94dpiAme49KYD2Uzkd9HQ') },
+    ],
+  },
+  {
+    nom: 'Vidéos pédagogiques',
+    produits: [
+      { titre: 'Idées de vidéos', genre: 'Mock-up', lien: doc('8xZF1sAhmo7jLeGYNVw7G2') },
+      { titre: 'TikTok ados : l’écoute active', genre: 'Mock-up' },
+      { titre: 'TikTok ados : signaler un problème', genre: 'Mock-up' },
+    ],
+  },
+];
+---
+
+<BaseLayout title="Atelier produits" noindex>
+  <section class="container-site py-20">
+    <h1 class="text-4xl text-primary">Atelier produits</h1>
+    <p class="mt-4">
+      Liens vers mes docs Claude privés : ils ne s’ouvrent que connectée à mon compte.
+      Sans lien = pas encore en doc Claude.
+    </p>
+    {
+      themes.map((t) => (
+        <div class="mt-12">
+          <h2 class="text-3xl text-primary">{t.nom}</h2>
+          <ul class="mt-6 space-y-3">
+            {t.produits.map((p) => (
+              <li class="flex flex-wrap items-baseline gap-x-3">
+                <span class="text-sm uppercase tracking-wide opacity-70">{p.genre}</span>
+                {p.lien ? (
+                  <a href={p.lien} class="text-accent underline" target="_blank" rel="noopener noreferrer">{p.titre}</a>
+                ) : (
+                  <span>{p.titre}</span>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+  </section>
+</BaseLayout>

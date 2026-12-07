@@ -17,5 +17,5 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
 
-  integrations: [sitemap({ filter: (page) => !page.includes('/404') && !page.includes('/recettes') })],
+  integrations: [sitemap({ filter: (page) => !page.includes('/404') && !page.includes('/recettes') && !page.includes('/atelier-produits') })],
 });
