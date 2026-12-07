@@ -2,25 +2,45 @@
 // Page personnelle de Karine : sommaire de ses produits de prestation (modes opératoires et process génériques).
 // Volontairement cachée : liée nulle part sur le site, exclue du sitemap
 // (astro.config.mjs) et marquée noindex pour les moteurs de recherche.
-// IMPORTANT : le dépôt est public. Cette page ne contient QUE des titres et des liens
-// vers les docs Claude de Karine, qui restent privés (le lien ne s'ouvre que pour elle).
-// Ne jamais copier le contenu d'un produit dans ce dépôt.
+// IMPORTANT : le dépôt est public. Cette page contient des titres, des liens vers les docs
+// Claude de Karine (privés : le lien ne s'ouvre que pour elle) et des modèles de livrables
+// téléchargeables (public/modeles/). Ces modèles sont TOUJOURS des versions génériques et
+// anonymisées : rien qui permette d'identifier un employeur ou un client (règle du 07/12/2026).
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { url } from '../utils/url';
 
 // genre : 'Mode opératoire' (comment faire, pas à pas) ou 'Process' (process générique de la thématique).
 // lien absent = produit pas encore en doc Claude (il est dans les fichiers du projet « Produits de mon activité »).
-type Produit = { titre: string; genre: 'Mode opératoire' | 'Process'; lien?: string };
+type Modele = { nom: string; fichier: string };
+type Produit = { titre: string; genre: 'Mode opératoire' | 'Process'; lien?: string; modeles?: Modele[] };
 type Theme = { nom: string; produits: Produit[] };
 
 const doc = (id: string) => `https://claude.ai/artifact/${id}`;
+const modele = (chemin: string) => url(`/modeles/${chemin}`);
 
 const themes: Theme[] = [
   {
     nom: 'Pilotage et gouvernance',
     produits: [
-      { titre: 'Construire un schéma directeur', genre: 'Process', lien: doc('7ZUrr17CDGVjNAjZb44YQE') },
+      {
+        titre: 'Construire un schéma directeur',
+        genre: 'Process',
+        lien: doc('7ZUrr17CDGVjNAjZb44YQE'),
+        modeles: [
+          { nom: 'Procédure (Word)', fichier: modele('schema-directeur/procedure-construire-un-schema-directeur.docx') },
+          { nom: 'Trame vierge du schéma directeur (Word)', fichier: modele('schema-directeur/trame-schema-directeur-vierge.docx') },
+          { nom: 'Fichier de pilotage : plan de collecte et Gantt (Excel)', fichier: modele('schema-directeur/fichier-pilotage-schema-directeur-vierge.xlsx') },
+        ],
+      },
       { titre: 'Prioriser avec les matrices impact-effort et Eisenhower', genre: 'Process', lien: doc('9HCa7TF8fUyUP7pLw3eUnF') },
-      { titre: 'Suivi des décisions du codir (kanban, panneau des décisions)', genre: 'Mode opératoire' },
+      {
+        titre: 'Suivi des décisions du codir (kanban, panneau des décisions)',
+        genre: 'Mode opératoire',
+        modeles: [
+          { nom: 'Fond de panneau Iobeya (JPEG)', fichier: modele('decisions-codir/kanban-decisions-codir.jpg') },
+          { nom: 'Planche de gestion des cartes sur le panneau (PDF)', fichier: modele('decisions-codir/planche-decisions-codir.pdf') },
+        ],
+      },
       { titre: 'Planche de pilotage : règles en séance', genre: 'Mode opératoire' },
       { titre: 'Cartographie des rituels (fréquence × niveau)', genre: 'Mode opératoire' },
     ],
@@ -28,7 +48,12 @@ const themes: Theme[] = [
   {
     nom: 'Organisation et rôles',
     produits: [
-      { titre: 'Mise à jour de la cartographie des acteurs par rôle', genre: 'Process', lien: doc('Lx7cmhN3zyrL6QGn3aaTWY') },
+      {
+        titre: 'Mise à jour de la cartographie des acteurs par rôle',
+        genre: 'Process',
+        lien: doc('Lx7cmhN3zyrL6QGn3aaTWY'),
+        modeles: [{ nom: 'Procédure (Word)', fichier: modele('cartographie-acteurs/procedure-cartographie-acteurs-par-role.docx') }],
+      },
     ],
   },
   {
@@ -48,7 +73,11 @@ const themes: Theme[] = [
       { titre: 'Fiche standard de mode opératoire (modèle vierge)', genre: 'Mode opératoire', lien: doc('PvDcnVEWwYC4AML7SXHShZ') },
       { titre: 'Définir un process : du fonctionnel à l’organisationnel (exemple pizza)', genre: 'Process', lien: doc('28eiqCBPhPjjzmMZ8UuYC4') },
       { titre: 'Procédure qualité redéfinie avec paragraphe « process fonctionnel »', genre: 'Process' },
-      { titre: 'Classement documentaire selon le cycle de vie ITIL', genre: 'Process' },
+      {
+        titre: 'Classement documentaire selon le cycle de vie ITIL',
+        genre: 'Process',
+        modeles: [{ nom: 'Grille de classement vierge (Excel)', fichier: modele('classement-itil/grille-classement-documentaire-itil-vierge.xlsx') }],
+      },
     ],
   },
   {
@@ -83,7 +112,7 @@ const themes: Theme[] = [
     <h1 class="text-4xl text-primary">Modes opératoires et process</h1>
     <p class="mt-4">
       Liens vers mes docs Claude privés : ils ne s’ouvrent que connectée à mon compte.
-      Sans lien = pas encore en doc Claude.
+      Sans lien = pas encore en doc Claude. Les modèles de livrables sont des versions génériques, téléchargeables.
     </p>
     {
       themes.map((t) => (
@@ -97,6 +126,16 @@ const themes: Theme[] = [
                   <a href={p.lien} class="text-accent underline" target="_blank" rel="noopener noreferrer">{p.titre}</a>
                 ) : (
                   <span>{p.titre}</span>
+                )}
+                {p.modeles && (
+                  <ul class="mt-1 w-full space-y-1 pl-6 text-sm">
+                    {p.modeles.map((m) => (
+                      <li>
+                        <span class="opacity-70">Modèle :</span>{' '}
+                        <a href={m.fichier} class="text-accent underline" download>{m.nom}</a>
+                      </li>
+                    ))}
+                  </ul>
                 )}
               </li>
             ))}
