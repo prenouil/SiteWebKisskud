@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Poulet rôti au four</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page { size:A4; margin:0; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:'Source Sans 3',sans-serif; color:#0B4A66; font-size:9.5pt; line-height:1.3; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.sheet { width:210mm; min-height:296mm; padding:11mm 14mm 9mm; display:flex; flex-direction:column; }
+.head { display:grid; grid-template-columns:28mm 1fr auto; align-items:center; gap:5mm; background:#F1E8D9; border-radius:5px; padding:3mm 6mm; border-bottom:3px solid #0B4A66; }
+.head img { width:28mm; display:block; }
+.name { font-size:18pt; font-weight:700; letter-spacing:.8px; line-height:1.1; }
+.tag { font-size:8.5pt; color:#045B62; max-width:62mm; }
+.head h1 { font-size:14pt; line-height:1.15; margin:0; text-align:right; }
+.acc { color:#FD5203; }
+.cart { display:grid; grid-template-columns:1fr 1fr 1fr; gap:1.5mm 5mm; margin:3mm 0 1mm; font-size:9pt; border-bottom:1px solid #F1E8D9; padding-bottom:2.5mm; }
+b.l, .cart b { display:block; color:#045B62; font-size:7.6pt; text-transform:uppercase; letter-spacing:.6px; }
+.ptitle { display:flex; align-items:center; gap:4mm; border-bottom:3px solid #FD5203; padding-bottom:1.2mm; margin-top:3mm; }
+.ref { background:#0B4A66; color:#fff; font-weight:700; font-size:9pt; padding:1mm 3mm; border-radius:3px; white-space:nowrap; }
+h2 { font-size:14pt; margin:0; flex:1; }
+.pfacts { display:flex; gap:6mm; margin-top:1.5mm; font-size:8.8pt; flex-wrap:wrap; } .pfacts b.l { display:inline; margin-right:1.5mm; }
+.meta { display:grid; grid-template-columns:1fr 1fr 1fr 1.1fr; gap:2.5mm; margin-top:2mm; font-size:8.3pt; line-height:1.25; }
+.meta div, .kpi { background:#F1E8D9; padding:1.6mm 3mm; border-radius:3px; }
+h3 { font-size:8.6pt; text-transform:uppercase; letter-spacing:.8px; color:#045B62; margin:3mm 0 1.2mm; padding-bottom:.6mm; border-bottom:1px solid #F1E8D9; }
+table { width:100%; border-collapse:collapse; font-size:9pt; }
+th { background:#045B62; color:#fff; text-align:left; padding:1mm 2.5mm; font-weight:600; }
+td { padding:.8mm 2.5mm; border-bottom:1px solid #e3d9c6; height:5.6mm; }
+tbody tr:nth-child(even) td { background:#faf6ef; }
+.two { display:grid; grid-template-columns:62mm 1fr; gap:6mm; }
+.band { display:flex; align-items:stretch; gap:1.5mm; }
+.grp { background:#fbf8f2; border:1px solid #e3d9c6; border-radius:4px; padding:1.2mm 1.5mm 1.5mm; }
+.g1 { flex:4.3; } .g2 { flex:1.25; border-color:#045B6255; } .g3 { flex:1.25; border:1.5px solid #FD5203; background:#fff7f2; }
+.gt { font-size:7.2pt; font-weight:700; text-transform:uppercase; letter-spacing:.5px; color:#045B62; margin-bottom:.8mm; }
+.g3 .gt { color:#FD5203; } .gt span { text-transform:none; font-weight:400; letter-spacing:0; }
+.band .row { display:flex; gap:1.5mm; }
+.it { flex:1; text-align:center; font-size:7pt; line-height:1.15; min-width:0; }
+.pic { height:13mm; border:1.2px dashed #045B6288; border-radius:3px; display:flex; align-items:center; justify-content:center; font-size:6.5pt; color:#045B62; cursor:pointer; background:#fff; overflow:hidden; }
+.pic img { max-width:100%; max-height:100%; }
+.pic.has { border:none; background:none; }
+.nm { font-weight:700; font-size:7.4pt; margin-top:.5mm; } .qt { color:#045B62; font-weight:600; } .cr { color:#4d6470; font-style:italic; }
+.arrow { align-self:center; color:#FD5203; font-size:12pt; font-weight:700; }
+.lv { display:inline-block; width:3.8mm; height:3.8mm; vertical-align:-0.8mm; cursor:pointer; }
+.lv svg { width:100%; height:100%; display:block; }
+.lv.E .n, .lv.N .e { display:none; }
+.fbox { position:relative; }
+.lv.fl { position:absolute; top:-1.8mm; right:-1.8mm; }
+.leg { font-size:8.5pt; margin-top:3mm; background:#F1E8D9; border-radius:3px; padding:1.6mm 3mm; display:flex; gap:5mm; align-items:center; flex-wrap:wrap; }
+.leg b { color:#045B62; font-size:7.6pt; text-transform:uppercase; letter-spacing:.6px; }
+.leg .lv { cursor:default; }
+.flow { display:flex; flex-direction:column; align-items:center; position:relative; padding-right:14mm; }
+.pill { background:#0B4A66; color:#fff; border-radius:20px; padding:1.1mm 4mm; font-weight:600; text-align:center; width:44mm; }
+.pill.end { background:#FD5203; }
+.fbox { border:1.4px solid #045B62; border-radius:3px; padding:.7mm 2mm; width:42mm; text-align:center; font-size:8.2pt; }
+.arr { width:0; height:2.6mm; border-left:1.5px solid #0B4A66; position:relative; }
+.arr::after { content:""; position:absolute; left:-4px; bottom:-1px; border:3.5px solid transparent; border-top:5px solid #0B4A66; }
+.dia { width:12.5mm; height:12.5mm; transform:rotate(45deg); background:#F1E8D9; border:1.6px solid #FD5203; display:flex; align-items:center; justify-content:center; margin:2.8mm 0 3mm; }
+.dia > span { transform:rotate(-45deg); font-weight:700; font-size:7.2pt; line-height:1.05; text-align:center; width:16mm; display:block; }
+.lab { font-size:8pt; font-weight:700; color:#045B62; align-self:center; margin-left:8mm; line-height:1; }
+.ko { position:absolute; right:-4mm; bottom:10mm; width:22mm; border:1.4px dashed #FD5203; color:#FD5203; border-radius:3px; padding:1.2mm; font-size:7.8pt; font-weight:600; text-align:center; background:#fff; }
+.ko::before { content:"Non →"; display:block; font-size:7.5pt; }
+ol.steps { margin:0; padding:0; list-style:none; counter-reset:s; }
+ol.steps li { counter-increment:s; position:relative; padding:0 0 1.2mm 8mm; min-height:6mm; }
+ol.steps li::before { content:counter(s); position:absolute; left:0; top:0; width:5.5mm; height:5.5mm; border-radius:50%; background:#045B62; color:#fff; font-weight:700; font-size:8.5pt; text-align:center; line-height:5.5mm; }
+ul.checks { list-style:none; margin:0; padding:0; }
+ul.checks li { padding:.6mm 0; display:flex; gap:3mm; align-items:center; }
+.box { width:3.6mm; height:3.6mm; border:1.5px solid #FD5203; flex:none; }
+.badge { font-size:8pt; font-weight:700; padding:.3mm 2mm; border-radius:8px; white-space:nowrap; }
+.g-min { background:#d9ecec; color:#045B62; } .g-rec { background:#F1E8D9; border:1px solid #0B4A66; } .g-maj { background:#FD5203; color:#fff; }
+.foot { margin-top:auto; padding-top:2mm; display:grid; grid-template-columns:1fr 1fr; gap:5mm; }
+.foot > div { background:#F1E8D9; border-left:3px solid #045B62; border-radius:3px; padding:1.8mm 4mm; }
+.qr { display:flex; gap:3mm; align-items:center; border-left-color:#0B4A66!important; }
+.qrph { width:15mm; height:15mm; flex:none; border:1.5px dashed #045B62; display:flex; align-items:center; justify-content:center; text-align:center; font-size:7pt; color:#045B62; background:#fff; }
+.sig { display:flex; justify-content:space-between; font-size:8pt; color:#0B4A66; margin-top:2mm; }
+.tb { position:sticky; top:0; z-index:10; background:#0B4A66; color:#fff; font-size:13px; padding:8px 14px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+.tb button { background:#FD5203; color:#fff; border:0; border-radius:4px; padding:5px 10px; font:600 12px 'Source Sans 3',sans-serif; cursor:pointer; }
+.tb .s { opacity:.85; }
+.ph { outline:none; border-radius:2px; }
+.ph:hover { background:rgba(253,82,3,.08); }
+.ph:focus { background:rgba(253,82,3,.12); }
+.ph:empty::before { content:"…"; color:#9bb; }
+@media screen { body { background:#e9e4da; } .sheet { background:#fff; margin:18px auto; box-shadow:0 2px 12px rgba(0,0,0,.15); } }
+@media screen and (max-width:800px) { .sheet { width:100%; margin:0; padding:5mm; } .two,.meta,.cart { grid-template-columns:1fr; } .band { flex-direction:column; } .arrow { transform:rotate(90deg); } }
+@media print { .tb { display:none; } .ph:hover,.ph:focus { background:none; } }
+</style></head><body>
+<div class="tb"><b>Mode opératoire – Poulet rôti au four</b><span class="s">Cliquez sur un texte pour le modifier. Vos saisies restent enregistrées dans ce navigateur.</span><button id="rst">Revenir à la version d'origine</button></div>
+<div class="sheet">
+<div class="head"><img src="logo_aquarelle.png" alt="Logo Lumenescit"><div><div class="name">Lumenescit</div><div class="tag">Accompagnement en performance humaine et organisationnelle · Mise en action</div></div>
+<h1><span class="ph" contenteditable="true">Modes opératoires</span><br><span class="acc"><span class="ph" contenteditable="true">Cuisine du quotidien</span></span></h1></div>
+<div class="cart">
+ <div><b>Procédure de rattachement</b><span class="ph" contenteditable="true">Repas familial · préparation du plat principal</span></div>
+ <div><b>Pilote</b><span class="ph" contenteditable="true">Karine</span></div>
+ <div><b>Rédaction et validation</b><span class="ph" contenteditable="true">Claude · Karine</span></div>
+ <div><b>Version</b><span class="ph" contenteditable="true">1.0 – 07/12/2026 (création)</span></div>
+ <div><b>Prochaine revue</b><span class="ph" contenteditable="true">Après le premier essai (retours des convives)</span></div>
+ <div><b>Hors périmètre</b><span class="ph" contenteditable="true">Accompagnement, sauce liée, dessert</span></div>
+</div>
+<div class="ptitle"><span class="ref"><span class="ph" contenteditable="true">MOP-CUIS-012</span></span><h2><span class="ph" contenteditable="true">Poulet rôti au four, plat en verre</span></h2></div>
+<div class="pfacts"><span><b class="l">Pour</b><span class="ph" contenteditable="true">4 personnes (poulet de 1,25 kg)</span></span><span><b class="l">Préparation</b><span class="ph" contenteditable="true">10 min (+ 30 min de mise à température, en temps masqué)</span></span><span><b class="l">Cuisson</b><span class="ph" contenteditable="true">65 min au four à 180 °C chaleur tournante + 10 min de repos</span></span></div>
+<div class="meta">
+ <div><b class="l">Objet</b><span class="ph" contenteditable="true">Servir un poulet cuit à cœur, à la peau dorée et à la chair juteuse, sans risque pour le plat en verre</span></div>
+ <div><b class="l">Fait générateur</b><span class="ph" contenteditable="true">Repas familial, 4 couverts</span></div>
+ <div><b class="l">Ressources matérielles</b><span class="ph" contenteditable="true">Four chaleur tournante, plat en verre à la taille du poulet, thermomètre sonde (conseillé), papier absorbant, pinceau ou cuillère, maniques, aluminium, planche en bois, couteau à découper, saucière</span></div>
+ <div><b class="l">Indicateur</b><span class="ph" contenteditable="true">Cuisse à 74 °C minimum · cible 100 %</span><b class="l" style="margin-top:1mm">Enregistrement</b><span class="ph" contenteditable="true">Température relevée + photo du poulet découpé</span></div>
+</div>
+<h3>Ressources matières et repères visuels</h3>
+<div class="band">
+ <div class="grp g1"><div class="gt">1 · Matières premières <span>(à l'achat)</span></div><div class="row">
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Poulet prêt à cuire</span></div><div class="qt"><span class="ph" contenteditable="true">1,25 kg</span></div><div class="cr"><span class="ph" contenteditable="true">Vidé, peau intacte, sans odeur, DLC respectée</span></div></div>
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Beurre, huile d'olive</span></div><div class="qt"><span class="ph" contenteditable="true">30 g · 1 c. à s.</span></div><div class="cr"><span class="ph" contenteditable="true">Beurre ramolli, pas fondu</span></div></div>
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Ail, thym</span></div><div class="qt"><span class="ph" contenteditable="true">4 gousses · 2 branches</span></div><div class="cr"><span class="ph" contenteditable="true">2 gousses dans le poulet, 2 en chemise dans le plat</span></div></div>
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Sel, poivre, eau</span></div><div class="qt"><span class="ph" contenteditable="true">≈ 1 c. à c. rase de sel · 10 cl d'eau</span></div><div class="cr"><span class="ph" contenteditable="true">Eau à température ambiante</span></div></div>
+ </div></div><div class="arrow">➜</div>
+ <div class="grp g2"><div class="gt">2 · Produit intermédiaire</div><div class="row">
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Poulet prêt à enfourner</span></div><div class="qt"><span class="ph" contenteditable="true">Tempéré, épongé, beurré, assaisonné</span></div><div class="cr"><span class="ph" contenteditable="true">Sur le dos dans le plat, 10 cl d'eau au fond</span></div></div>
+ </div></div><div class="arrow">➜</div>
+ <div class="grp g3"><div class="gt">3 · Produit fini</div><div class="row"><div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Poulet rôti découpé</span></div><div class="qt"><span class="ph" contenteditable="true">~300 g par personne (os compris) + jus</span></div><div class="cr"><span class="ph" contenteditable="true">Peau dorée, jus clair, chair juteuse</span></div></div></div></div>
+</div>
+<div class="leg"><b>Surqualité évitée</b><span class="ph" contenteditable="true">Pas de bridage, de farce ni de tournebroche : pour un poulet de 1,25 kg, le beurre, deux arrosages et le repos suffisent.</span></div>
+<input type="file" id="fpick" accept="image/*" style="display:none">
+<div class="two">
+ <div><h3>Logigramme</h3><div class="flow">
+  <div class="pill"><span class="ph" contenteditable="true">Repas – 4 couverts</span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Tempérer le poulet, préchauffer le four</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Éponger, beurrer, assaisonner, mettre dans le plat</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Rôtir 65 min au four, arroser 2 fois</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="dia"><span class="ph" contenteditable="true">Cuisse à 74 °C ?</span></div>
+  <div class="lab">Oui</div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Reposer 10 min sous aluminium</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Découper, verser le jus en saucière</span><span class="lv E fl"></span></div><div class="arr"></div>
+  <div class="pill end"><span class="ph" contenteditable="true">Servir chaud</span></div>
+  <div class="ko" style="bottom:auto;top:62mm"><span class="ph" contenteditable="true">+10 min au four, recontrôler</span></div>
+ </div></div>
+ <div><h3>Déroulement</h3><ol class="steps">
+  <li><span class="ph" contenteditable="true"><b>T-105 min</b> — Sortir le poulet de 1,25 kg du réfrigérateur et le laisser 30 min à température ambiante. Sortir aussi 30 g de beurre pour qu'il ramollisse. Laisser le plat en verre à température ambiante.</span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-90 min</b> — Placer la grille à mi-hauteur, puis préchauffer le four à 180 °C chaleur tournante (190 °C en traditionnelle). Ne pas préchauffer le plat en verre vide.</span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-80 min</b> — Éponger le poulet au papier absorbant, dessus, dessous et à l'intérieur. Saler et poivrer l'intérieur, puis y glisser 2 branches de thym et 2 gousses d'ail écrasées. Mélanger 30 g de beurre mou et 1 c. à s. d'huile d'olive, puis en badigeonner toute la peau. Saler (≈ 1 c. à c. rase de sel fin au total) et poivrer l'extérieur. <b>T-77 min</b> — Poser le poulet sur le dos dans le plat en verre, glisser 2 gousses d'ail en chemise autour, puis verser 10 cl d'eau à température ambiante au fond du plat.</span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-75 min</b> — <b>Au four, dans le plat en verre.</b> Poser le plat sur la grille à mi-hauteur, cuisses vers le fond du four, pour 65 min environ. Arroser à la cuillère avec le jus du plat à T-55 et T-35 min, en refermant vite. Si le fond est sec ou noircit, ajouter 5 cl d'eau <b>chaude</b> (jamais froide : le verre chaud peut éclater). <i style="color:#4d6470">Arroser le poulet, pas le cuisinier.</i></span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-15 min</b> — Le poulet reste dans le four. Piquer la sonde au plus épais de la cuisse, sans toucher l'os : 74 °C minimum. Sans sonde : piquer la cuisse, le jus doit couler clair, sans rose. Sinon, prolonger de 10 min et recontrôler. Peau pâle : finir 5 min à 200 °C.</span> <span class="lv E"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-10 min</b> — Sortir le plat du four avec des maniques et le poser sur une planche en bois ou un dessous-de-plat sec (jamais sur un plan froid ou mouillé, ni sur la plaque vitrocéramique). Couvrir le poulet d'aluminium, laisser reposer 10 min. <i style="color:#4d6470">Un poulet qui se repose n'est pas paresseux : il est conforme.</i></span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-3 min</b> — Poser le poulet sur la planche. Découper les cuisses, puis les ailes, puis les blancs en tranches. Verser le jus du plat dans une saucière (retirer un peu de gras si besoin). Servir aussitôt.</span> <span class="lv E"></span></li>
+ </ol>
+  <h3>Points de contrôle</h3><ul class="checks">
+  <li><span class='box'></span><span class="ph" contenteditable="true">Plat en verre à température ambiante ; jamais de liquide froid sur le verre chaud</span></li>
+  <li><span class='box'></span><span class="ph" contenteditable="true">Peau épongée, puis beurrée sur toute la surface</span></li>
+  <li><span class='box'></span><span class="ph" contenteditable="true">Cuisse à 74 °C minimum (ou jus clair) ; plat posé sur support sec, repos de 10 min respecté</span></li>
+  </ul>
+  <div class="leg"><b>Qui peut le faire ?</b><span><span class="lv E"></span> Cuisinier avéré conseillé</span><span><span class="lv N"></span> Délégable à un novice</span></div>
+ </div>
+</div>
+<h3>Traitement des non-conformités</h3>
+<table><thead><tr><th>Non-conformité</th><th style="width:26mm">Gravité</th><th>Action corrective</th></tr></thead><tbody>
+<tr><td><span class="ph" contenteditable="true">Peau molle, pas dorée</span></td><td><span class="badge g-min">Mineure</span></td><td><span class="ph" contenteditable="true">Finir 5 min à 200 °C chaleur tournante ; mieux éponger la peau la prochaine fois (le plat juste à la taille retient un peu de vapeur)</span></td></tr>
+<tr><td><span class="ph" contenteditable="true">Fond du plat qui noircit</span></td><td><span class="badge g-min">Mineure</span></td><td><span class="ph" contenteditable="true">Ajouter 5 cl d'eau chaude (jamais froide) et gratter les sucs à la cuillère en bois</span></td></tr>
+<tr><td><span class="ph" contenteditable="true">Blanc sec</span></td><td><span class="badge g-rec">Récurrente</span></td><td><span class="ph" contenteditable="true">Servir avec le jus ; prochaine fois, faire les 2 arrosages, respecter le repos sous aluminium, contrôler 5 min plus tôt</span></td></tr>
+<tr><td><span class="ph" contenteditable="true">Cuisse rosée ou sous 74 °C</span></td><td><span class="badge g-maj">Majeure</span></td><td><span class="ph" contenteditable="true">Remettre 10 min au four à 180 °C et recontrôler ; ne jamais servir une volaille qui n'est pas cuite à cœur</span></td></tr>
+<tr><td><span class="ph" contenteditable="true">Plat en verre fêlé ou éclaté</span></td><td><span class="badge g-maj">Majeure</span></td><td><span class="ph" contenteditable="true">Jeter tout le contenu (risque d'éclats de verre). Cause : choc thermique (liquide froid, support froid ou mouillé)</span></td></tr></tbody></table>
+<div class="foot">
+ <div><b class="l">Domaine d'application</b><span class="ph" contenteditable="true">Poulet de 1 à 1,8 kg : compter 20 min par 500 g + 15 min à 180 °C chaleur tournante, et toujours contrôler à la sonde</span></div>
+ <div class="qr"><div class="qrph">QR code<br>à insérer</div><div><b class="l">Version numérique</b><span class="ph" contenteditable="true">Recueil des modes opératoires cuisine Lumenescit</span></div></div>
+</div>
+<div class="sig"><span>Lumenescit · Faire émerger la clarté de la complexité</span><span><span class="ph" contenteditable="true">Page 1 / 1</span></span></div>
+</div>
+<script>
+{
+const SVG='<svg viewBox="0 0 20 20"><g class="e"><circle cx="10" cy="10" r="9" fill="#FD5203"/><polygon points="10.00,3.60 11.69,7.67 16.09,8.02 12.74,10.89 13.76,15.18 10.00,12.88 6.24,15.18 7.26,10.89 3.91,8.02 8.31,7.67" fill="#fff"/></g><g class="n"><circle cx="10" cy="10" r="8.2" fill="#fff" stroke="#045B62" stroke-width="1.8"/><circle cx="10" cy="10" r="3.2" fill="#045B62"/></g></svg>';
+document.querySelectorAll('.lv').forEach(function(b){b.innerHTML=SVG;if(!b.closest('.leg'))b.title="Cliquer : cuisinier avéré / novice";});
+var K="lumenescit-mop-poulet-roti-v10";var els=[].slice.call(document.querySelectorAll('[contenteditable]'));
+try{var d=JSON.parse(localStorage.getItem(K)||"null");if(d&&d.length===els.length)els.forEach(function(e,i){e.innerHTML=d[i];});}catch(e){}
+function save(){try{localStorage.setItem(K,JSON.stringify(els.map(function(e){return e.innerHTML;})));}catch(e){}}
+els.forEach(function(e){e.addEventListener('input',save);});
+document.getElementById('rst').addEventListener('click',function(){try{localStorage.removeItem(K);localStorage.removeItem(K+"-lv");localStorage.removeItem(K+"-img");}catch(e){}location.reload();});
+var lvs=[].slice.call(document.querySelectorAll('.lv')).filter(function(b){return !b.closest('.leg');});
+try{var L=JSON.parse(localStorage.getItem(K+"-lv")||"null");if(L&&L.length===lvs.length)lvs.forEach(function(b,i){b.classList.remove("E","N");b.classList.add(L[i]);});}catch(e){}
+lvs.forEach(function(b){b.addEventListener('click',function(){var e=b.classList.contains("E");b.classList.toggle("E",!e);b.classList.toggle("N",e);try{localStorage.setItem(K+"-lv",JSON.stringify(lvs.map(function(x){return x.classList.contains("E")?"E":"N";})));}catch(err){}});});
+var pics=[].slice.call(document.querySelectorAll('.pic')),fp=document.getElementById('fpick'),cur=null;
+function setImg(p,src){p.innerHTML='<img alt="">';p.firstChild.src=src;p.classList.add('has');}
+try{var I=JSON.parse(localStorage.getItem(K+"-img")||"null");if(I)pics.forEach(function(p,i){if(I[i])setImg(p,I[i]);});}catch(e){}
+pics.forEach(function(p){p.addEventListener('click',function(){cur=p;fp.value="";fp.click();});});
+fp.addEventListener('change',function(){var f=fp.files&&fp.files[0];if(!f||!cur)return;var r=new FileReader();r.onload=function(){setImg(cur,r.result);try{localStorage.setItem(K+"-img",JSON.stringify(pics.map(function(p){var im=p.querySelector('img');return im?im.src:null;})));}catch(e){}};r.readAsDataURL(f);});
+}
+</script>
+</body></html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Poulet rôti – mode cuisine</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calme, pratique, lisible mains occupées. IDEA: la fiche plastifiée accrochée à la hotte.
+   PICTURE: la ligne de temps avec les heures réelles. COLOUR: bleu pétrole Lumenescit, sable, orange accent.
+   TYPE: Source Sans 3. LAYOUT: une colonne, grosses cibles tactiles. */
+:root{color-scheme:light dark;--bg:light-dark(#F1E8D9,#0d2431);--card:light-dark(#fff,#123447);--ink:light-dark(#0B4A66,#eaf2f5);--sub:light-dark(#045B62,#8cc9cc);--acc:#FD5203;--line:light-dark(#e3d9c6,#21495e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:640px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:30px;line-height:1.1;margin:6px 0 4px;text-wrap:balance}
+h2{font-size:20px;margin:28px 0 10px}
+.card{background:var(--card);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><div class="wrap">
+
+<style>
+.top{font-size:14px;color:var(--sub);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px;white-space:nowrap}
+.serve{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.serve label{font-weight:700}
+.serve input{font:600 20px 'Source Sans 3',sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--acc);border-radius:8px;padding:6px 10px;min-height:44px}
+.serve small{color:var(--sub);font-size:14px;flex-basis:100%}
+</style>
+<div class="top">Lumenescit · MOP-CUIS-012 · v1.0</div>
+<h1>Poulet rôti au four, plat en verre</h1>
+<div class="facts"><span>4 personnes</span><span>Poulet 1,25 kg</span><span>≈ 1 h 45 (dont 30 min de mise à température)</span><span>Four 180 °C chaleur tournante, 65 min</span></div>
+<div class="card serve"><label for="at">Servir à</label><input type="time" id="at"><small>Les heures de chaque étape se recalculent.</small></div>
+
+<style>
+.ing{list-style:none;margin:0;padding:0}
+.ing li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.ing li:last-child{border:0}
+.ing span:last-child{font-weight:700;text-align:right}
+.mat{margin:0;padding-left:20px}
+.mat li{padding:3px 0}
+.sq{margin-top:12px;border-left:4px solid var(--acc);padding:10px 14px}
+.sq b{color:var(--acc)}
+</style>
+<h2>Ingrédients <span style="font-size:14px;font-weight:400;color:var(--sub)">— à réunir avant de commencer</span></h2>
+<div class="card"><ul class="ing">
+<li><span>Poulet prêt à cuire (vidé)</span><span>1,25 kg</span></li>
+<li><span>Beurre mou</span><span>30 g</span></li>
+<li><span>Huile d'olive</span><span>1 c. à s.</span></li>
+<li><span>Ail (2 dans le poulet, 2 en chemise dans le plat)</span><span>4 gousses</span></li>
+<li><span>Thym</span><span>2 branches</span></li>
+<li><span>Sel fin (extérieur + un peu à l'intérieur), poivre</span><span>≈ 1 c. à c. rase</span></li>
+<li><span>Eau à température ambiante (+ 5 cl d'eau chaude si besoin)</span><span>10 cl</span></li>
+</ul></div>
+<h2>Matériel</h2>
+<div class="card"><ul class="mat">
+<li>Plat en verre à la taille du poulet, <b>à température ambiante</b></li>
+<li>Thermomètre sonde (conseillé), papier absorbant, pinceau ou cuillère</li>
+<li>Maniques, papier aluminium, planche en bois ou dessous-de-plat sec</li>
+<li>Couteau à découper, saucière</li>
+</ul></div>
+<div class="card sq"><b>Surqualité évitée.</b> Pas de bridage, de farce ni de tournebroche : pour un poulet de 1,25 kg, le beurre, deux arrosages et le repos suffisent.</div>
+
+<style>
+.tl{list-style:none;margin:0;padding:0}
+.st{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.st:last-child{border:0}
+.hr{font-size:22px;font-weight:700;color:var(--acc);white-space:nowrap;line-height:1.1}
+.hr small{display:block;font-size:13px;color:var(--sub);font-weight:600}
+.st b{display:block;font-size:18px}
+.st p{margin:4px 0 0}
+.who{display:inline-block;font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;margin-top:6px;background:var(--bg);color:var(--sub)}
+.who.e{background:var(--acc);color:#fff}
+.st .lol{font-size:15px;font-style:italic;color:var(--ink);background:var(--bg);border-left:3px solid var(--acc);border-radius:6px;padding:6px 10px;margin-top:8px}
+.st .lol b{display:inline;font-size:13px;font-style:normal;color:var(--acc);margin-right:4px}
+.st.done{opacity:.45}.st.done b{text-decoration:line-through}
+</style>
+<h2>Déroulement <span style="font-size:14px;font-weight:400;color:var(--sub)">— touchez une étape quand elle est faite</span></h2>
+<div class="card"><ol class="tl" id="tl"></ol></div>
+
+<style>
+.ck{list-style:none;margin:0;padding:0}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:8px 0;min-height:44px;cursor:pointer}
+.ck input{width:24px;height:24px;accent-color:var(--acc);flex:none;margin-top:1px}
+.cuis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.cuis div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.cuis b{display:block;font-size:24px;color:var(--acc)}
+</style>
+<h2>Points de contrôle</h2>
+<div class="cuis"><div>Cœur de la cuisse<b>74 °C min.</b>à la sonde, sans toucher l'os</div><div>Sans sonde<b>Jus clair</b>aucune trace de rose</div></div>
+<div class="card" style="margin-top:10px"><ul class="ck" id="ck"></ul></div>
+
+<style>
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+summary{padding:12px 16px;font-weight:700;cursor:pointer;min-height:44px;display:flex;justify-content:space-between;gap:10px}
+details p{margin:0;padding:0 16px 14px}
+.g{font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;white-space:nowrap;align-self:center}
+.g1{background:#d9ecec;color:#045B62}.g2{background:var(--bg);border:1px solid var(--ink)}.g3{background:var(--acc);color:#fff}
+.foot{margin-top:24px;font-size:14px;color:var(--sub);text-align:center}
+.foot button{font:600 15px 'Source Sans 3',sans-serif;background:none;border:1px solid var(--sub);color:var(--sub);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer}
+</style>
+<h2>Si ça ne va pas</h2>
+<div id="nc"></div>
+<div class="foot"><button id="rs">Tout décocher</button><p>Lumenescit · Faire émerger la clarté de la complexité</p></div>
+
+</div>
+<script>
+{
+const S=[
+ [-105,"Tempérer le poulet","Sortir le poulet de 1,25 kg du réfrigérateur et le laisser 30 min à température ambiante. Sortir aussi 30 g de beurre pour qu'il ramollisse. Laisser le plat en verre à température ambiante.",0,"Ce poulet a traversé la route pour arriver jusqu'ici : il a bien mérité 30 min de pause."],
+ [-90,"Préchauffer le four","Placer la grille à mi-hauteur, puis préchauffer le four à 180 °C chaleur tournante (190 °C en chaleur traditionnelle). Ne pas préchauffer le plat en verre vide.",0],
+ [-80,"Préparer le poulet","Éponger le poulet au papier absorbant, dessus, dessous et à l'intérieur. Saler et poivrer l'intérieur, puis y glisser 2 branches de thym et 2 gousses d'ail écrasées. Mélanger 30 g de beurre mou et 1 c. à s. d'huile d'olive, puis en badigeonner toute la peau. Saler (≈ 1 c. à c. rase de sel fin au total) et poivrer l'extérieur.",0],
+ [-77,"Mettre dans le plat","Poser le poulet sur le dos dans le plat en verre. Glisser 2 gousses d'ail en chemise dans les espaces libres. Verser 10 cl d'eau à température ambiante au fond du plat.",0],
+ [-75,"Enfourner","<b>Au four, dans le plat en verre.</b> Poser le plat sur la grille à mi-hauteur, cuisses vers le fond du four, pour 65 min environ.",0],
+ [-55,"Premier arrosage","Ouvrir le four, arroser le poulet à la cuillère avec le jus du plat. Refermer vite.",0,"Arroser le poulet, pas le cuisinier."],
+ [-35,"Second arrosage","Arroser de nouveau. Si le fond du plat est sec ou noircit, ajouter 5 cl d'eau chaude du robinet (jamais froide : le verre chaud peut éclater).",0,"Le verre, c'est comme un budget de fin d'année : un choc de température et tout vole en éclats."],
+ [-15,"Contrôler la cuisson","Le poulet reste dans le four. Piquer la sonde au plus épais de la cuisse, sans toucher l'os : 74 °C minimum. Sans sonde : piquer la cuisse, le jus doit couler clair, sans rose. Sinon, prolonger de 10 min et recontrôler. Peau pâle : finir 5 min à 200 °C.",1],
+ [-10,"Sortir et laisser reposer","Sortir le plat du four avec des maniques et le poser sur une planche en bois ou un dessous-de-plat sec (jamais sur un plan froid ou mouillé, ni sur la plaque vitrocéramique). Couvrir le poulet d'une feuille d'aluminium, laisser reposer 10 min.",0,"Un poulet qui se repose n'est pas paresseux : il est conforme."],
+ [-3,"Découper","Poser le poulet sur la planche. Découper les cuisses, puis les ailes, puis les blancs en tranches. Verser le jus du plat dans une saucière et retirer un peu de gras en surface si besoin.",1],
+ [0,"Servir","Servir aussitôt, avec le jus chaud à part.",0]];
+const C=["Plat en verre à température ambiante avant d'enfourner","Peau épongée, puis beurrée sur toute la surface","Jamais de liquide froid sur le verre chaud","Cuisse à 74 °C minimum ou jus clair","Plat posé sur un support sec ; repos de 10 min respecté"];
+const N=[["Peau molle, pas dorée","g1","Mineure","Finir 5 min à 200 °C chaleur tournante. Prochaine fois : mieux éponger la peau (le plat juste à la taille du poulet retient un peu de vapeur)."],
+ ["Fond du plat qui noircit","g1","Mineure","Ajouter 5 cl d'eau chaude (jamais froide) et gratter les sucs à la cuillère en bois."],
+ ["Blanc sec","g2","Récurrente","Servir avec le jus. Prochaine fois : faire les 2 arrosages, respecter le repos sous aluminium, contrôler 5 min plus tôt."],
+ ["Cuisse rosée ou sous 74 °C","g3","Majeure","Remettre 10 min au four à 180 °C et recontrôler. Ne jamais servir une volaille qui n'est pas cuite à cœur."],
+ ["Plat en verre fêlé ou éclaté","g3","Majeure","Jeter tout le contenu (risque d'éclats de verre). Cause : choc thermique (liquide froid, support froid ou mouillé)."]];
+const K="mop-poulet-mobile";let st={};try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const at=document.getElementById('at'),tl=document.getElementById('tl'),ck=document.getElementById('ck');
+const p2=n=>String(n).padStart(2,'0');
+if(!st.at){const d=new Date(Date.now()+105*60000);let m=Math.ceil(d.getMinutes()/5)*5,h=d.getHours();if(m===60){m=0;h=(h+1)%24}st.at=p2(h)+':'+p2(m)}
+at.value=st.at;st.s=st.s||[];st.c=st.c||[];
+function draw(){const[h,m]=at.value.split(':').map(Number);
+ tl.innerHTML=S.map((s,i)=>{let t=((h*60+m+s[0])%1440+1440)%1440;return '<li class="st'+(st.s[i]?' done':'')+'" data-i="'+i+'"><div class="hr">'+p2(Math.floor(t/60))+'h'+p2(t%60)+'<small>'+(s[0]?'T'+s[0]:'T0')+'</small></div><div><b>'+s[1]+'</b><p>'+s[2]+'</p><span class="who'+(s[3]?' e':'')+'">'+(s[3]?'Cuisinier avéré conseillé':'Délégable à un novice')+'</span>'+(s[4]?'<p class="lol"><b>Le mot du chef</b>'+s[4]+'</p>':'')+'</div></li>'}).join('');}
+ck.innerHTML=C.map((c,i)=>'<li><label><input type="checkbox" data-i="'+i+'"'+(st.c[i]?' checked':'')+'><span>'+c+'</span></label></li>').join('');
+document.getElementById('nc').innerHTML=N.map(n=>'<details><summary><span>'+n[0]+'</span><span class="g '+n[1]+'">'+n[2]+'</span></summary><p>'+n[3]+'</p></details>').join('');
+tl.addEventListener('click',e=>{const li=e.target.closest('.st');if(!li)return;const i=+li.dataset.i;st.s[i]=!st.s[i];save();draw();});
+ck.addEventListener('change',e=>{st.c[+e.target.dataset.i]=e.target.checked;save();});
+at.addEventListener('change',()=>{if(at.value){st.at=at.value;save();draw();}});
+document.getElementById('rs').addEventListener('click',()=>{st.s=[];st.c=[];save();draw();ck.querySelectorAll('input').forEach(x=>x.checked=false);});
+draw();
+}
+</script>
+</body></html>
