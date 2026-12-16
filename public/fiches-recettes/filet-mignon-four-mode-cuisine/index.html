@@ -58,7 +58,7 @@ h2{font-size:20px;margin:28px 0 10px}
 <li>Petit bol, cuillère ou pinceau, papier absorbant</li>
 <li>Pince (pour retourner), papier aluminium</li>
 <li>Planche, grand couteau, couteau d'office</li>
-<li>Thermomètre de cuisson (conseillé)</li>
+<li>Thermomètre de cuisson (conseillé si le four chauffe différemment)</li>
 </ul></div>
 <div class="card sq"><b>Surqualité évitée.</b> Pas de saisie à la poêle, pas de marinade, pas de membrane à retirer, pas de sauce à part : le jus du plat suffit. Trois aromates, pas plus.</div>
 
@@ -88,7 +88,7 @@ h2{font-size:20px;margin:28px 0 10px}
 .cuis b{display:block;font-size:24px;color:var(--acc)}
 </style>
 <h2>Points de contrôle</h2>
-<div class="cuis"><div>À la sortie du four<b>60 °C</b>à cœur</div><div>Après le repos<b>63 °C</b>à cœur</div></div>
+<div class="cuis"><div>À la sortie du four<b>Jus rosé clair</b>pas rouge</div><div>Avec thermomètre (conseillé)<b>60 °C</b>à cœur</div></div>
 <div class="card" style="margin-top:10px"><ul class="ck" id="ck"></ul></div>
 
 <style>
@@ -114,12 +114,12 @@ const S=[
  [-40,"Assaisonner","Dans un petit bol, mélanger 1 c. à s. d'huile, 1 c. à c. de sel fin, 2 c. à c. de paprika fumé, 1 c. à c. d'ail en semoule et 1 c. à c. de thym séché. Badigeonner ce mélange sur toutes les faces des 2 filets. Ne pas poivrer maintenant : le poivre devient amer à la cuisson.",0,"Tu badigeonnes. Paprika sur les doigts, sur le bol, sur ton téléphone. Un peu sur la viande, aussi."],
  [-35,"Enfourner","<b>Au four, dans le plat à four.</b> Poser les filets dans le plat, côte à côte sans qu'ils se touchent, puis poser le plat sur la grille du milieu, à 200 °C, pour 22 min au total.",0],
  [-24,"Retourner à mi-cuisson","Ouvrir le four, retourner les 2 filets à la pince dans le plat, puis refermer vite. Sans saisie à la poêle, c'est ce qui fait dorer les deux faces.",0,"Tu ouvres le four. Tu cherches la pince partout. Elle est dans ta main."],
- [-13,"Sortir et contrôler","Sortir le plat du four. Piquer le thermomètre au centre de la partie la plus épaisse : 60 °C visés. Sans thermomètre : le jus qui sort est rosé clair, pas rouge. En dessous, remettre 3 min au four et recontrôler. Couvrir ensuite les filets d'aluminium et laisser reposer 10 min.",1,"Tu soulèves l'alu. Tu le reposes. Tu le resoulèves. La viande, elle, se repose vraiment."],
+ [-13,"Sortir et contrôler","Sortir le plat du four. Piquer la pointe d'un couteau au centre de la partie la plus épaisse : le jus qui sort doit être rosé clair, pas rouge. S'il est rouge, remettre 3 min au four et recontrôler. Thermomètre conseillé si le four chauffe différemment : 60 °C à cœur. Couvrir ensuite les filets d'aluminium et laisser reposer 10 min.",1,"Tu soulèves l'alu. Tu le reposes. Tu le resoulèves. La viande, elle, se repose vraiment."],
  [-3,"Poivrer et trancher","Poivrer les filets, puis les trancher en biais, en tranches de 1,5 cm. Napper du jus du plat.",0],
  [0,"Servir","Dresser les tranches sur assiettes chaudes, avec le jus du plat.",0]];
-const C=["Filets parés et épongés avant d'assaisonner","Mélange d'épices sur toutes les faces","Filets retournés à mi-cuisson","60 °C à cœur à la sortie du four, 63 °C après repos (ou jus rosé clair)","Repos complet de 10 min avant de trancher"];
+const C=["Filets parés et épongés avant d'assaisonner","Mélange d'épices sur toutes les faces","Filets retournés à mi-cuisson","Jus rosé clair à la sortie du four (ou 60 °C à cœur au thermomètre)","Repos complet de 10 min avant de trancher"];
 const N=[["Cœur encore rouge à la découpe","g1","Mineure","Remettre les tranches 3 à 4 min dans le four éteint, encore chaud."],
- ["Viande sèche et grise","g2","Récurrente","Servir avec le jus. Prochaine fois : thermomètre obligatoire, et contrôler 3 min plus tôt."],
+ ["Viande sèche et grise","g2","Récurrente","Servir avec le jus. Prochaine fois : contrôler 3 min plus tôt (thermomètre conseillé si le four chauffe plus que prévu)."],
  ["Croûte pâle","g1","Mineure","Normal sans saisie à la poêle. Prochaine fois : mieux éponger avant d'assaisonner, et bien retourner à mi-cuisson."],
  ["Épices noircies, goût amer","g1","Mineure","Gratter le dessus des tranches. Prochaine fois : poser le plat un cran plus bas dans le four."],
  ["Filets tranchés dès la sortie du four, jus perdu","g3","Majeure","Récupérer le jus pour napper. Respecter le repos de 10 min au prochain cycle."]];
