@@ -26,9 +26,9 @@ h2{font-size:20px;margin:28px 0 10px}
 .serve input{font:600 20px 'Source Sans 3',sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--acc);border-radius:8px;padding:6px 10px;min-height:44px}
 .serve small{color:var(--sub);font-size:14px;flex-basis:100%}
 </style>
-<div class="top">Lumenescit · MOP-CUIS-013 · v1.0</div>
+<div class="top">Lumenescit · MOP-CUIS-013 · v1.1</div>
 <h1>Filet mignon au four, paprika fumé</h1>
-<div class="facts"><span>5 à 6 personnes</span><span>2 filets de 500 g</span><span>≈ 1 h 15 (dont 30 min de mise à température)</span><span>Four seul : 200 °C chaleur tournante, 27 min</span></div>
+<div class="facts"><span>5 à 6 personnes</span><span>2 filets de 500 g</span><span>≈ 1 h 10 (dont 30 min de mise à température)</span><span>Four seul : 200 °C chaleur tournante, 22 min</span></div>
 <div class="card serve"><label for="at">Servir à</label><input type="time" id="at"><small>Les heures de chaque étape se recalculent.</small></div>
 
 <style>
@@ -108,12 +108,12 @@ details p{margin:0;padding:0 16px 14px}
 <script>
 {
 const S=[
- [-75,"Tempérer les filets","Sortir les 2 filets mignons (2 × 500 g) du réfrigérateur et les laisser 30 min à température ambiante.",0,"Tu sors les filets. Tu te retournes. Le chat les a vus. Tu ranges le chat."],
- [-55,"Préchauffer le four","Placer la grille au milieu, puis préchauffer le four à 200 °C chaleur tournante (210 °C en chaleur traditionnelle).",0],
- [-50,"Parer et éponger","Parer les 2 filets : glisser la pointe du couteau d'office sous le gras et les petits nerfs visibles, et les retirer. Éponger ensuite les filets au papier absorbant : une viande sèche colore mieux.",1],
- [-45,"Assaisonner","Dans un petit bol, mélanger 1 c. à s. d'huile, 1 c. à c. de sel fin, 2 c. à c. de paprika fumé, 1 c. à c. d'ail en semoule et 1 c. à c. de thym séché. Badigeonner ce mélange sur toutes les faces des 2 filets. Ne pas poivrer maintenant : le poivre devient amer à la cuisson.",0,"Tu badigeonnes. Paprika sur les doigts, sur le bol, sur ton téléphone. Un peu sur la viande, aussi."],
- [-40,"Enfourner","<b>Au four, dans le plat à four.</b> Poser les filets dans le plat, côte à côte sans qu'ils se touchent, puis poser le plat sur la grille du milieu, à 200 °C, pour 27 min au total.",0],
- [-27,"Retourner à mi-cuisson","Ouvrir le four, retourner les 2 filets à la pince dans le plat, puis refermer vite. Sans saisie à la poêle, c'est ce qui fait dorer les deux faces.",0,"Tu ouvres le four. Tu cherches la pince partout. Elle est dans ta main."],
+ [-70,"Tempérer les filets","Sortir les 2 filets mignons (2 × 500 g) du réfrigérateur et les laisser 30 min à température ambiante.",0,"Tu sors les filets. Tu te retournes. Le chat les a vus. Tu ranges le chat."],
+ [-50,"Préchauffer le four","Placer la grille au milieu, puis préchauffer le four à 200 °C chaleur tournante (210 °C en chaleur traditionnelle).",0],
+ [-45,"Parer et éponger","Parer les 2 filets : glisser la pointe du couteau d'office sous le gras et les petits nerfs visibles, et les retirer. Éponger ensuite les filets au papier absorbant : une viande sèche colore mieux.",1],
+ [-40,"Assaisonner","Dans un petit bol, mélanger 1 c. à s. d'huile, 1 c. à c. de sel fin, 2 c. à c. de paprika fumé, 1 c. à c. d'ail en semoule et 1 c. à c. de thym séché. Badigeonner ce mélange sur toutes les faces des 2 filets. Ne pas poivrer maintenant : le poivre devient amer à la cuisson.",0,"Tu badigeonnes. Paprika sur les doigts, sur le bol, sur ton téléphone. Un peu sur la viande, aussi."],
+ [-35,"Enfourner","<b>Au four, dans le plat à four.</b> Poser les filets dans le plat, côte à côte sans qu'ils se touchent, puis poser le plat sur la grille du milieu, à 200 °C, pour 22 min au total.",0],
+ [-24,"Retourner à mi-cuisson","Ouvrir le four, retourner les 2 filets à la pince dans le plat, puis refermer vite. Sans saisie à la poêle, c'est ce qui fait dorer les deux faces.",0,"Tu ouvres le four. Tu cherches la pince partout. Elle est dans ta main."],
  [-13,"Sortir et contrôler","Sortir le plat du four. Piquer le thermomètre au centre de la partie la plus épaisse : 60 °C visés. Sans thermomètre : le jus qui sort est rosé clair, pas rouge. En dessous, remettre 3 min au four et recontrôler. Couvrir ensuite les filets d'aluminium et laisser reposer 10 min.",1,"Tu soulèves l'alu. Tu le reposes. Tu le resoulèves. La viande, elle, se repose vraiment."],
  [-3,"Poivrer et trancher","Poivrer les filets, puis les trancher en biais, en tranches de 1,5 cm. Napper du jus du plat.",0],
  [0,"Servir","Dresser les tranches sur assiettes chaudes, avec le jus du plat.",0]];
@@ -123,11 +123,11 @@ const N=[["Cœur encore rouge à la découpe","g1","Mineure","Remettre les tranc
  ["Croûte pâle","g1","Mineure","Normal sans saisie à la poêle. Prochaine fois : mieux éponger avant d'assaisonner, et bien retourner à mi-cuisson."],
  ["Épices noircies, goût amer","g1","Mineure","Gratter le dessus des tranches. Prochaine fois : poser le plat un cran plus bas dans le four."],
  ["Filets tranchés dès la sortie du four, jus perdu","g3","Majeure","Récupérer le jus pour napper. Respecter le repos de 10 min au prochain cycle."]];
-const K="mop-cuis-013-mobile-v1.0";let st={};try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const K="mop-cuis-013-mobile-v1.1";let st={};try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
 const at=document.getElementById('at'),tl=document.getElementById('tl'),ck=document.getElementById('ck');
 const p2=n=>String(n).padStart(2,'0');
-if(!st.at){const d=new Date(Date.now()+75*60000);let m=Math.ceil(d.getMinutes()/5)*5,h=d.getHours();if(m===60){m=0;h=(h+1)%24}st.at=p2(h)+':'+p2(m)}
+if(!st.at){const d=new Date(Date.now()+70*60000);let m=Math.ceil(d.getMinutes()/5)*5,h=d.getHours();if(m===60){m=0;h=(h+1)%24}st.at=p2(h)+':'+p2(m)}
 at.value=st.at;st.s=st.s||[];st.c=st.c||[];
 function draw(){const[h,m]=at.value.split(':').map(Number);
  tl.innerHTML=S.map((s,i)=>{let t=((h*60+m+s[0])%1440+1440)%1440;return '<li class="st'+(st.s[i]?' done':'')+'" data-i="'+i+'"><div class="hr">'+p2(Math.floor(t/60))+'h'+p2(t%60)+'<small>'+(s[0]?'T'+s[0]:'T0')+'</small></div><div><b>'+s[1]+'</b><p>'+s[2]+'</p><span class="who'+(s[3]?' e':'')+'">'+(s[3]?'Cuisinier avéré conseillé':'Délégable à un novice')+'</span>'+(s[4]?'<p class="lol"><b>Le mot du chef</b>'+s[4]+'</p>':'')+'</div></li>'}).join('');}
