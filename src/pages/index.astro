@@ -168,6 +168,7 @@ const competences = [
       <hr class="accent" />
       <p class="mention">{site.mention}</p>
       <p class="promesse">{site.promesse}</p>
+      <p class="situation"><strong>{site.situation}</strong> : {site.actions}</p>
       <div class="actions">
         <a class="btn btn-accent" href={url('/questionnaire')}>
           Prendre un rendez-vous
@@ -204,18 +205,18 @@ const competences = [
       <div class="cards">
         <div class="card">
           <span class="num">01</span>
-          <h3>Un diagnostic</h3>
-          <p>Comprendre ce qui se passe réellement, sur le terrain, avec les équipes.</p>
+          <h3>Rendre visible ce qui bloque</h3>
+          <p>Voir ce qui se passe réellement, sur le terrain, avec les équipes : flux, rôles, décisions, attentes.</p>
         </div>
         <div class="card">
           <span class="num">02</span>
-          <h3>Des actions priorisées</h3>
+          <h3>Prioriser les actions</h3>
           <p>Un plan d'actions clair, réaliste, qui commence par ce qui compte le plus.</p>
         </div>
         <div class="card">
           <span class="num">03</span>
-          <h3>Des gains mesurés</h3>
-          <p>Des résultats visibles et suivis, pour les personnes comme pour l'organisation.</p>
+          <h3>Faire tenir les décisions</h3>
+          <p>Des standards, des rituels et un suivi qui font durer les décisions, avec des résultats mesurés, pour les personnes comme pour l'organisation.</p>
         </div>
       </div>
     </div>
@@ -539,6 +540,15 @@ const competences = [
     margin: 0;
     color: var(--color-primary-light);
     font-size: 1.15rem;
+  }
+  .situation {
+    margin: -1.25rem auto 2.25rem;
+    max-width: 46ch;
+    font-size: 1.05rem;
+    line-height: 1.4;
+  }
+  .situation strong {
+    color: var(--color-primary);
   }
   .promesse {
     margin: 1.75rem auto 2.25rem;
