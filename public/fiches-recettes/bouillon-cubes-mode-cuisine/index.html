@@ -1,0 +1,110 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOP-CUIS-014 — Bouillon cubes noisette-miso – mode cuisine</title>
+<meta name="claude:search" content="Version mobile mode cuisine des bouillons cubes maison noisette et miso : heure de début réglable, étapes à cocher, photos, liste de courses.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F1E8D9,#0d2431);--card:light-dark(#fff,#123447);--ink:light-dark(#0B4A66,#eaf2f5);--sub:light-dark(#045B62,#8cc9cc);--acc:#FD5203;--line:light-dark(#e3d9c6,#21495e)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:640px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:30px;line-height:1.1;margin:6px 0 4px;text-wrap:balance}
+h2{font-size:20px;margin:28px 0 10px}
+h2 small{font-size:14px;font-weight:400;color:var(--sub)}
+.card{background:var(--card);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+.top{font-size:14px;color:var(--sub);font-weight:600}
+.hero{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;display:block;margin:10px 0 4px}
+.cap{font-size:13px;color:var(--sub);text-align:center;margin:0 0 6px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px}
+.serve{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.serve label{font-weight:700}
+.serve input{font:600 20px 'Source Sans 3',sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--acc);border-radius:8px;padding:6px 10px;min-height:44px}
+.serve small{color:var(--sub);font-size:14px;flex-basis:100%}
+.ing{list-style:none;margin:0;padding:0}
+.ing li{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.ing li:last-child{border:0}
+.ing img,.ing .ph{width:48px;height:48px;border-radius:8px;object-fit:cover;display:block}
+.ing .ph{background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:22px}
+.ing span:last-child{font-weight:700;text-align:right}
+.ing small{display:block;font-size:13px;color:var(--sub)}
+.alt{display:block;color:var(--acc);font-weight:700}
+.orig{font-size:14px;color:var(--sub);margin:0 0 6px}
+.mat{margin:0;padding-left:20px}.mat li{padding:3px 0}
+.sq{margin-top:12px;border-left:4px solid var(--acc);padding:10px 14px}.sq b{color:var(--acc)}
+.tl{list-style:none;margin:0;padding:0}
+.st{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.st:last-child{border:0}
+.hr{font-size:22px;font-weight:700;color:var(--acc);white-space:nowrap;line-height:1.1}
+.hr small{display:block;font-size:13px;color:var(--sub);font-weight:600}
+.st b{display:block;font-size:18px}
+.st p{margin:4px 0 0}
+.st img{width:100%;border-radius:10px;margin-top:8px;display:block;max-height:260px;object-fit:cover}
+.who{display:inline-block;font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;margin-top:6px;background:var(--bg);color:var(--sub)}
+.who.e{background:var(--acc);color:#fff}
+.st .lol{font-size:15px;font-style:italic;background:var(--bg);border-left:3px solid var(--acc);border-radius:6px;padding:6px 10px;margin-top:8px}
+.st .lol b{display:inline;font-size:13px;font-style:normal;color:var(--acc);margin-right:4px}
+.st.done{opacity:.45}.st.done b{text-decoration:line-through}
+.sep{font-size:14px;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:.5px;padding:14px 0 0}
+.ck{list-style:none;margin:0;padding:0}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:8px 0;min-height:44px;cursor:pointer}
+.ck input{width:24px;height:24px;accent-color:var(--acc);flex:none;margin-top:1px}
+.ck small{color:var(--sub);font-size:13px;display:block}
+.cuis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.cuis div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.cuis b{display:block;font-size:22px;color:var(--acc)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+summary{padding:12px 16px;font-weight:700;cursor:pointer;min-height:44px;display:flex;justify-content:space-between;gap:10px}
+details p{margin:0;padding:0 16px 14px}
+.g{flex:none;font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;white-space:nowrap;align-self:center}
+.g1{background:#d9ecec;color:#045B62}.g2{background:var(--bg);border:1px solid var(--ink)}.g3{background:var(--acc);color:#fff}
+.foot{margin-top:24px;font-size:14px;color:var(--sub);text-align:center}
+.foot button{font:600 15px 'Source Sans 3',sans-serif;background:none;border:1px solid var(--sub);color:var(--sub);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div class="wrap">
+<div class="top">Lumenescit · MOP-CUIS-014 · v1.3</div>
+<h1>Bouillon cubes maison, noisette et miso</h1>
+<img class="hero" src="img_cubes.jpg" alt="Les cubes, prêts à ranger"><p class="cap">Les cubes, prêts à ranger</p>
+<div class="facts"><span>12 cubes</span><span>30 min</span><span>+ 1 nuit au réfrigérateur</span><span>Se garde 15 jours au frais</span></div>
+<div class="card serve"><label for="at">Commencer à</label><input type="time" id="at"><small>Les heures de chaque étape se recalculent.</small></div>
+<h2>Ingrédients <small>— à réunir avant de commencer</small></h2>
+<p class="orig">Texte normal = recette d'origine (« Des soupes qui nous font du bien », Clémence Catz &amp; Clea, éd. La Plage) · <b style="color:var(--acc)">Alt. placard</b> = adaptation avec mes ingrédients</p>
+<div class="card"><ul class="ing" id="ing"></ul></div>
+<h2>Matériel</h2>
+<div class="card"><ul class="mat"><li>Poêle, sur la plaque vitrocéramique</li><li>Petit mixeur</li><li>Bol, couteau d'office, planche, râpe à muscade</li><li>Papier sulfurisé, boîte hermétique, marqueur</li></ul></div>
+<div class="card sq"><b>Surqualité évitée.</b> Pas besoin d'ôter toutes les peaux des noisettes, ni de cubes au cordeau, ni de séchage au four : une nuit au froid suffit pour qu'ils se tiennent.</div>
+<h2>Courses <small>— cochez ce que vous avez déjà</small></h2>
+<div class="card"><ul class="ck" id="shop"></ul></div>
+<h2>Déroulement <small>— touchez une étape quand elle est faite</small></h2>
+<div class="card"><ol class="tl" id="tl"></ol></div>
+<h2>Points de contrôle</h2>
+<div class="cuis"><div>Torréfaction<b>Doré</b>jamais noirci</div><div>Pâte étalée<b>1 cm</b>d'épaisseur</div></div>
+<div class="card" style="margin-top:10px"><ul class="ck" id="ck"></ul></div>
+<h2>Si ça ne va pas</h2>
+<div id="nc"></div>
+<div class="foot"><button id="rs">Tout décocher</button><p>Lumenescit · Faire émerger la clarté de la complexité</p></div>
+</div>
+<script>
+{
+const D={"key": "mop-cuis-014-mobile-v1.3", "ing": [["", "Dattes", "2", "🌴", "entières, avec noyau<span class=alt>Alt. placard : figues sèches moelleuses, queue ôtée</span>"], ["i_noisettes.jpg", "Noisettes", "40 g", "", "entières, décortiquées<span class=alt>Alt. placard : tournesol ou courge, même poids</span>"], ["i_sarrasin.jpg", "Sarrasin en grains", "40 g", "", "non grillé<span class=alt>Alt. placard : 20 g max remplacés par tournesol ou sésame</span>"], ["i_cumin.jpg", "Cumin moulu", "1 c. à c.", "", ""], ["i_muscade.jpg", "Muscade râpée", "1 belle pincée", "", ""], ["i_miso.jpg", "Miso brun", "2 c. à s.", "", "d'orge ou de riz"], ["i_huile.jpg", "Huile", "1 c. à s.", "", "colza, noix ou noisette (+ 1 c. à c. si pâte friable)"]], "shop": [["Dattes entières <span class=alt>Alt. placard : figues sèches moelleuses</span>", "2", "1 petite barquette · fruits secs — rien si tu prends les figues du placard"], ["Noisettes décortiquées <span class=alt>Alt. placard : tournesol ou courge</span>", "40 g", "1 sachet de 100 g · fruits secs — rien si tu prends les graines du placard"], ["Sarrasin en grains, non grillé", "40 g", "1 sachet de 500 g · rayon bio"], ["Miso brun d'orge ou de riz", "2 c. à s.", "1 pot · rayon bio ou asiatique (sert aussi aux balles MOP-CUIS-015)"], ["Cumin moulu", "1 c. à c.", "1 pot · épices"], ["Noix de muscade entière", "1 pincée", "1 pot · épices"], ["Huile de colza, noix ou noisette", "1 c. à s.", "1 bouteille · huiles"]], "steps": [[0, "Faire tremper les dattes", "Mettre les 2 dattes dans un bol, puis les couvrir d'eau chaude et les laisser tremper 10 min.", 0], [0, "Torréfier les noisettes", "<b>À la poêle, sur la plaque vitrocéramique, sans matière grasse.</b> Préchauffer la poêle 3 min, plaque sur 6. Verser les 40 g de noisettes et les torréfier 6 min en remuant : elles doivent être dorées, pas noires. Les verser sur une assiette.", 1, "", "i_noisettes.jpg"], [9, "Torréfier le sarrasin", "Dans la même poêle, plaque toujours sur 6, verser les 40 g de sarrasin et le torréfier 4 min en remuant, jusqu'à ce qu'il soit doré. Le verser dans le bol du petit mixeur.", 1, "Tu remues. Ça sent bon. Tu regardes ton téléphone. Ça sent autre chose."], [13, "Peler les noisettes", "Frotter les noisettes encore tièdes entre les paumes des mains pour ôter leurs petites peaux, puis les ajouter dans le bol du mixeur.", 0, "Tu frottes les noisettes. Les peaux s'envolent. Partout. Sauf dans la poubelle."], [16, "Mixer à sec avec les épices", "Ajouter 1 c. à c. de cumin moulu et 1 belle pincée de muscade râpée, puis mixer par à-coups : le mélange doit rester grossier.", 0, "", "img_mixeur.jpg"], [18, "Ajouter les dattes", "Égoutter les 2 dattes, les dénoyauter (alt. placard, figues : ôter la queue), les couper en petits morceaux, puis les ajouter au mixeur et mixer de nouveau.", 0], [21, "Lier avec le miso et l'huile", "Ajouter 2 c. à s. de miso brun et 1 c. à s. d'huile, puis mixer jusqu'à obtenir une boule de pâte souple. Si elle est friable, ajouter 1 c. à c. d'huile et remixer.", 1], [24, "Étaler", "Poser une feuille de papier sulfurisé sur le plan de travail, puis déposer la pâte dessus et l'étaler du plat de la main sur 1 cm d'épaisseur.", 0], [27, "Mettre au froid pour la nuit", "Placer la feuille et la pâte dans une boîte hermétique, puis la boîte au réfrigérateur pour la nuit.", 0], ["J+1", "Le lendemain : découper et dater", "Découper la plaque en 12 cubes (3 rangées de 4), les remettre dans la boîte et écrire dessus la date limite : jour + 15 jours. Conserver au réfrigérateur.", 0, "Tu découpes. Tu goûtes un cube pour vérifier. Puis pour confirmer. Puis pour rien.", "img_plaque.jpg"]], "checks": ["Noisettes et sarrasin dorés, sans grain noirci", "Pâte souple qui forme une boule", "Épaisseur régulière de 1 cm", "Date limite écrite sur la boîte"], "nc": [["Noisettes ou sarrasin noircis, goût amer", "g3", "Majeure", "Jeter et recommencer la torréfaction, plaque sur 5."], ["Pâte friable, ne fait pas boule", "g1", "Mineure", "Ajouter 1 c. à c. d'huile, remixer."], ["Pâte qui colle à la main pendant l'étalage", "g1", "Mineure", "Poser une 2e feuille de papier sulfurisé dessus, puis étaler à travers."], ["Cubes qui s'émiettent à la découpe", "g2", "Récurrente", "Remettre la plaque 2 h au réfrigérateur ; couper avec un couteau mouillé."], ["Odeur anormale ou moisissure avant la date limite", "g3", "Majeure", "Jeter toute la boîte ; vérifier le joint de la boîte."]]};
+const K=D.key;let st={};try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const $=id=>document.getElementById(id),p2=n=>String(n).padStart(2,'0');
+if(!st.at){const d=new Date(Date.now()+10*60000);let m=Math.ceil(d.getMinutes()/5)*5,h=d.getHours();if(m===60){m=0;h=(h+1)%24}st.at=p2(h)+':'+p2(m)}
+$('at').value=st.at;st.s=st.s||[];st.c=st.c||[];st.b=st.b||[];
+$('ing').innerHTML=D.ing.map(i=>'<li>'+(i[0]?'<img src="'+i[0]+'" alt="">':'<span class="ph">'+i[3]+'</span>')+'<span>'+i[1]+(i[4]?'<small>'+i[4]+'</small>':'')+'</span><span>'+i[2]+'</span></li>').join('');
+function draw(){const[h,m]=$('at').value.split(':').map(Number);
+ $('tl').innerHTML=D.steps.map((s,i)=>{let hr;
+  if(s[0]==="sep")return '<li class="sep">'+s[1]+'</li>';
+  if(typeof s[0]==="number"){let t=((h*60+m+s[0])%1440+1440)%1440;hr=p2(Math.floor(t/60))+'h'+p2(t%60)+'<small>T+'+s[0]+'</small>'}else hr='<span style="font-size:15px;white-space:normal;display:block;word-break:break-word">'+s[0]+'</span>';
+  return '<li class="st'+(st.s[i]?' done':'')+'" data-i="'+i+'"><div class="hr">'+hr+'</div><div><b>'+s[1]+'</b><p>'+s[2]+'</p>'+(s[5]?'<img src="'+s[5]+'" alt="">':'')+'<span class="who'+(s[3]?' e':'')+'">'+(s[3]?'Cuisinier avéré conseillé':'Délégable à un novice')+'</span>'+(s[4]?'<p class="lol"><b>Le mot du chef</b>'+s[4]+'</p>':'')+'</div></li>'}).join('');}
+$('ck').innerHTML=D.checks.map((c,i)=>'<li><label><input type="checkbox" data-i="'+i+'"'+(st.c[i]?' checked':'')+'><span>'+c+'</span></label></li>').join('');
+$('shop').innerHTML=D.shop.map((c,i)=>'<li><label><input type="checkbox" data-i="'+i+'"'+(st.b[i]?' checked':'')+'><span>'+c[0]+' — <b>'+c[1]+'</b><small>'+c[2]+'</small></span></label></li>').join('');
+$('nc').innerHTML=D.nc.map(n=>'<details><summary><span>'+n[0]+'</span><span class="g '+n[1]+'">'+n[2]+'</span></summary><p>'+n[3]+'</p></details>').join('');
+$('tl').addEventListener('click',e=>{const li=e.target.closest('.st');if(!li)return;const i=+li.dataset.i;st.s[i]=!st.s[i];save();draw();});
+$('ck').addEventListener('change',e=>{st.c[+e.target.dataset.i]=e.target.checked;save();});
+$('shop').addEventListener('change',e=>{st.b[+e.target.dataset.i]=e.target.checked;save();});
+$('at').addEventListener('change',()=>{if($('at').value){st.at=$('at').value;save();draw();}});
+$('rs').addEventListener('click',()=>{st.s=[];st.c=[];st.b=[];save();draw();document.querySelectorAll('.ck input').forEach(x=>x.checked=false);});
+draw();
+}
+</script></body></html>
