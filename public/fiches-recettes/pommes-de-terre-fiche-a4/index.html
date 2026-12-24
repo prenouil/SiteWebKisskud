@@ -1,0 +1,184 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOP-CUIS-017 — Pommes de terre rôties au four</title>
+<meta name="claude:search" content="Fiche mode opératoire A4 imprimable pour des pommes de terre rôties au four, ail et persil, en accompagnement. Cartouche, matières premières vers produit fini, logigramme, déroulement chronométré, points de contrôle et tableau des non-conformités. Textes modifiables au clic.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page { size:A4; margin:0; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:'Source Sans 3',sans-serif; color:#0B4A66; font-size:9.5pt; line-height:1.3; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.sheet { width:210mm; min-height:296mm; padding:11mm 14mm 9mm; display:flex; flex-direction:column; }
+.head { display:grid; grid-template-columns:28mm 1fr auto; align-items:center; gap:5mm; background:#F1E8D9; border-radius:5px; padding:3mm 6mm; border-bottom:3px solid #0B4A66; }
+.head img { width:28mm; display:block; }
+.name { font-size:18pt; font-weight:700; letter-spacing:.8px; line-height:1.1; }
+.tag { font-size:8.5pt; color:#045B62; max-width:62mm; }
+.head h1 { font-size:14pt; line-height:1.15; margin:0; text-align:right; }
+.acc { color:#FD5203; }
+.cart { display:grid; grid-template-columns:1fr 1fr 1fr; gap:1.5mm 5mm; margin:3mm 0 1mm; font-size:9pt; border-bottom:1px solid #F1E8D9; padding-bottom:2.5mm; }
+b.l, .cart b { display:block; color:#045B62; font-size:7.6pt; text-transform:uppercase; letter-spacing:.6px; }
+.ptitle { display:flex; align-items:center; gap:4mm; border-bottom:3px solid #FD5203; padding-bottom:1.2mm; margin-top:3mm; }
+.ref { background:#0B4A66; color:#fff; font-weight:700; font-size:9pt; padding:1mm 3mm; border-radius:3px; white-space:nowrap; }
+h2 { font-size:14pt; margin:0; flex:1; }
+.pfacts { display:flex; gap:1mm 6mm; margin-top:1.5mm; font-size:8.8pt; flex-wrap:wrap; } .pfacts b.l { display:inline; margin-right:1.5mm; }
+.meta { display:grid; grid-template-columns:1fr 1fr 1fr 1.1fr; gap:2.5mm; margin-top:2mm; font-size:8.3pt; line-height:1.25; }
+.meta div, .kpi { background:#F1E8D9; padding:1.6mm 3mm; border-radius:3px; }
+h3 { font-size:8.6pt; text-transform:uppercase; letter-spacing:.8px; color:#045B62; margin:3mm 0 1.2mm; padding-bottom:.6mm; border-bottom:1px solid #F1E8D9; }
+table { width:100%; border-collapse:collapse; font-size:9pt; }
+th { background:#045B62; color:#fff; text-align:left; padding:1mm 2.5mm; font-weight:600; }
+td { padding:.8mm 2.5mm; border-bottom:1px solid #e3d9c6; height:5.6mm; }
+tbody tr:nth-child(even) td { background:#faf6ef; }
+.two { display:grid; grid-template-columns:62mm 1fr; gap:6mm; }
+.band { display:flex; align-items:stretch; gap:1.5mm; }
+.grp { background:#fbf8f2; border:1px solid #e3d9c6; border-radius:4px; padding:1.2mm 1.5mm 1.5mm; }
+.g1 { flex:4.3; } .g2 { flex:1.25; border-color:#045B6255; } .g3 { flex:1.25; border:1.5px solid #FD5203; background:#fff7f2; }
+.gt { font-size:7.2pt; font-weight:700; text-transform:uppercase; letter-spacing:.5px; color:#045B62; margin-bottom:.8mm; }
+.g3 .gt { color:#FD5203; } .gt span { text-transform:none; font-weight:400; letter-spacing:0; }
+.band .row { display:flex; gap:1.5mm; }
+.it { flex:1; text-align:center; font-size:7pt; line-height:1.15; min-width:0; }
+.pic { height:13mm; border:1.2px dashed #045B6288; border-radius:3px; display:flex; align-items:center; justify-content:center; font-size:6.5pt; color:#045B62; cursor:pointer; background:#fff; overflow:hidden; }
+.pic img { max-width:100%; max-height:100%; }
+.pic.has { border:none; background:none; }
+.nm { font-weight:700; font-size:7.4pt; margin-top:.5mm; } .qt { color:#045B62; font-weight:600; } .cr { color:#4d6470; font-style:italic; }
+.arrow { align-self:center; color:#FD5203; font-size:12pt; font-weight:700; }
+.lv { display:inline-block; width:3.8mm; height:3.8mm; vertical-align:-0.8mm; cursor:pointer; }
+.lv svg { width:100%; height:100%; display:block; }
+.lv.E .n, .lv.N .e { display:none; }
+.fbox { position:relative; }
+.lv.fl { position:absolute; top:-1.8mm; right:-1.8mm; }
+.leg { font-size:8.5pt; margin-top:3mm; background:#F1E8D9; border-radius:3px; padding:1.6mm 3mm; display:flex; gap:.5mm 5mm; align-items:center; flex-wrap:wrap; }
+.leg b { color:#045B62; font-size:7.6pt; text-transform:uppercase; letter-spacing:.6px; }
+.leg .lv { cursor:default; }
+.flow { display:flex; flex-direction:column; align-items:center; position:relative; padding-right:14mm; }
+.pill { background:#0B4A66; color:#fff; border-radius:20px; padding:1.1mm 4mm; font-weight:600; text-align:center; width:44mm; }
+.pill.end { background:#FD5203; }
+.fbox { border:1.4px solid #045B62; border-radius:3px; padding:.7mm 2mm; width:42mm; text-align:center; font-size:8.2pt; }
+.arr { width:0; height:2.6mm; border-left:1.5px solid #0B4A66; position:relative; }
+.arr::after { content:""; position:absolute; left:-4px; bottom:-1px; border:3.5px solid transparent; border-top:5px solid #0B4A66; }
+.dia { width:12.5mm; height:12.5mm; transform:rotate(45deg); background:#F1E8D9; border:1.6px solid #FD5203; display:flex; align-items:center; justify-content:center; margin:2.8mm 0 3mm; }
+.dia > span { transform:rotate(-45deg); font-weight:700; font-size:7.2pt; line-height:1.05; text-align:center; width:16mm; display:block; }
+.lab { font-size:8pt; font-weight:700; color:#045B62; align-self:center; margin-left:8mm; line-height:1; }
+.ko { position:absolute; right:-4mm; bottom:10mm; width:22mm; border:1.4px dashed #FD5203; color:#FD5203; border-radius:3px; padding:1.2mm; font-size:7.8pt; font-weight:600; text-align:center; background:#fff; }
+.ko::before { content:"Non →"; display:block; font-size:7.5pt; }
+ol.steps { margin:0; padding:0; list-style:none; counter-reset:s; }
+ol.steps li { counter-increment:s; position:relative; padding:0 0 1.2mm 8mm; min-height:6mm; }
+ol.steps li::before { content:counter(s); position:absolute; left:0; top:0; width:5.5mm; height:5.5mm; border-radius:50%; background:#045B62; color:#fff; font-weight:700; font-size:8.5pt; text-align:center; line-height:5.5mm; }
+ul.checks { list-style:none; margin:0; padding:0; }
+ul.checks li { padding:.6mm 0; display:flex; gap:3mm; align-items:center; }
+.box { width:3.6mm; height:3.6mm; border:1.5px solid #FD5203; flex:none; }
+.badge { font-size:8pt; font-weight:700; padding:.3mm 2mm; border-radius:8px; white-space:nowrap; }
+.g-min { background:#d9ecec; color:#045B62; } .g-rec { background:#F1E8D9; border:1px solid #0B4A66; } .g-maj { background:#FD5203; color:#fff; }
+.foot { margin-top:auto; padding-top:2mm; display:grid; grid-template-columns:1fr 1fr; gap:5mm; }
+.foot > div { background:#F1E8D9; border-left:3px solid #045B62; border-radius:3px; padding:1.8mm 4mm; }
+.qr { display:flex; gap:3mm; align-items:center; border-left-color:#0B4A66!important; }
+.qrph { width:15mm; height:15mm; flex:none; border:1.5px dashed #045B62; display:flex; align-items:center; justify-content:center; text-align:center; font-size:7pt; color:#045B62; background:#fff; }
+.sig { display:flex; justify-content:space-between; font-size:8pt; color:#0B4A66; margin-top:2mm; }
+.tb { position:sticky; top:0; z-index:10; background:#0B4A66; color:#fff; font-size:13px; padding:8px 14px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+.tb button { background:#FD5203; color:#fff; border:0; border-radius:4px; padding:5px 10px; font:600 12px 'Source Sans 3',sans-serif; cursor:pointer; }
+.tb .s { opacity:.85; }
+.ph { outline:none; border-radius:2px; }
+.ph:hover { background:rgba(253,82,3,.08); }
+.ph:focus { background:rgba(253,82,3,.12); }
+.ph:empty::before { content:"…"; color:#9bb; }
+@media screen { body { background:#e9e4da; } .sheet { background:#fff; margin:18px auto; box-shadow:0 2px 12px rgba(0,0,0,.15); } }
+@media screen and (max-width:800px) { .sheet { width:100%; margin:0; padding:5mm; } .two,.meta,.cart { grid-template-columns:1fr; } .band { flex-direction:column; } .arrow { transform:rotate(90deg); } }
+@media print { .sheet { display:block; } .two { break-before:page; padding-top:11mm; } .foot { margin-top:4mm; } .tb { display:none; } .ph:hover,.ph:focus { background:none; } }
+</style></head><body>
+
+<div class="tb"><b>Mode opératoire – Pommes de terre rôties au four</b><span class="s">Cliquez sur un texte pour le modifier. Vos saisies restent enregistrées dans ce navigateur.</span><button id="rst">Revenir à la version d'origine</button></div>
+<div class="sheet">
+<div class="head"><img src="logo_aquarelle.png" alt="Logo Lumenescit"><div><div class="name">Lumenescit</div><div class="tag">Accompagnement en performance humaine et organisationnelle · Mise en action</div></div>
+<h1><span class="ph" contenteditable="true">Modes opératoires</span><br><span class="acc"><span class="ph" contenteditable="true">Cuisine du quotidien</span></span></h1></div>
+<div class="cart">
+ <div><b>Procédure de rattachement</b><span class="ph" contenteditable="true">Repas familial · préparation d'un accompagnement</span></div>
+ <div><b>Pilote</b><span class="ph" contenteditable="true">Karine</span></div>
+ <div><b>Rédaction et validation</b><span class="ph" contenteditable="true">Claude · Karine</span></div>
+ <div><b>Version</b><span class="ph" contenteditable="true">1.0 – 24/12/2026 (recette séparée de MOP-CUIS-011, Tournedos)</span></div>
+ <div><b>Prochaine revue</b><span class="ph" contenteditable="true">Après le premier essai</span></div>
+ <div><b>Hors périmètre</b><span class="ph" contenteditable="true">Plat principal, sauce</span></div>
+</div>
+<div class="ptitle"><span class="ref"><span class="ph" contenteditable="true">MOP-CUIS-017</span></span><h2><span class="ph" contenteditable="true">Pommes de terre rôties au four, ail et persil</span></h2></div>
+<div class="pfacts"><span><b class="l">Pour</b><span class="ph" contenteditable="true">4 personnes, en accompagnement</span></span><span><b class="l">Préparation</b><span class="ph" contenteditable="true">20 min (pendant le préchauffage)</span></span><span><b class="l">Cuisson</b><span class="ph" contenteditable="true">40 min au four à 210 °C chaleur tournante, en deux fois 20 min</span></span></div>
+<div class="meta">
+ <div><b class="l">Objet</b><span class="ph" contenteditable="true">Servir des pommes de terre dorées et croustillantes dehors, fondantes dedans</span></div>
+ <div><b class="l">Fait générateur</b><span class="ph" contenteditable="true">Repas familial, 4 couverts</span></div>
+ <div><b class="l">Ressources matérielles</b><span class="ph" contenteditable="true">Four chaleur tournante, plaque du four, papier cuisson, saladier, planche, couteau, économe, torchon propre, spatule plate, maniques, dessous-de-plat</span></div>
+ <div><b class="l">Indicateur</b><span class="ph" contenteditable="true">Cubes dorés et fondants · cible 100 %</span><b class="l" style="margin-top:1mm">Enregistrement</b><span class="ph" contenteditable="true">Photo de la plaque à la sortie du four</span></div>
+</div>
+<h3>Ressources matières et repères visuels</h3>
+<div class="band">
+ <div class="grp g1"><div class="gt">1 · Matières premières <span>(à l'achat)</span></div><div class="row">
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Pommes de terre à chair ferme</span></div><div class="qt"><span class="ph" contenteditable="true">1 kg</span></div><div class="cr"><span class="ph" contenteditable="true">Charlotte ou Amandine, sans germe ni zone verte</span></div></div>
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Huile d'olive</span></div><div class="qt"><span class="ph" contenteditable="true">3 c. à s.</span></div><div class="cr"><span class="ph" contenteditable="true">Seule matière grasse utilisée</span></div></div>
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Ail, persil frais</span></div><div class="qt"><span class="ph" contenteditable="true">2 gousses · ½ botte</span></div><div class="cr"><span class="ph" contenteditable="true">Persil non flétri</span></div></div>
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Sel fin</span></div><div class="qt"><span class="ph" contenteditable="true">1 c. à c. rase</span></div><div class="cr"><span class="ph" contenteditable="true">Mélangé à l'huile, avant cuisson</span></div></div>
+ </div></div><div class="arrow">➜</div>
+ <div class="grp g2"><div class="gt">2 · Produit intermédiaire</div><div class="row">
+  <div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Cubes enrobés</span></div><div class="qt"><span class="ph" contenteditable="true">Cubes de 2 cm</span></div><div class="cr"><span class="ph" contenteditable="true">Brillants, sans eau, en une seule couche</span></div></div>
+ </div></div><div class="arrow">➜</div>
+ <div class="grp g3"><div class="gt">3 · Produit fini</div><div class="row"><div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Pommes de terre rôties</span></div><div class="qt"><span class="ph" contenteditable="true">4 portions</span></div><div class="cr"><span class="ph" contenteditable="true">Dorées, fondantes, persillées</span></div></div></div></div>
+</div>
+<div class="leg"><b>Surqualité évitée</b><span class="ph" contenteditable="true">Pas de graisse de canard, l'huile d'olive suffit : au four, le croustillant vient du séchage des cubes et de leur espacement sur la plaque du four, pas de la matière grasse.</span></div>
+<input type="file" id="fpick" accept="image/*" style="display:none">
+<div class="two">
+ <div><h3>Logigramme</h3><div class="flow">
+  <div class="pill"><span class="ph" contenteditable="true">Repas – 4 couverts</span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Préchauffer le four à 210 °C</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Éplucher, couper, rincer</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Sécher, enrober, étaler</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Cuire 20 min au four</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Retourner les cubes</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Cuire 20 min au four, hacher l'ail et le persil</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="dia"><span class="ph" contenteditable="true">Dorés ?</span></div>
+  <div class="lab">Oui</div><div class="arr"></div>
+  <div class="fbox"><span class="ph" contenteditable="true">Parsemer l'ail et le persil</span><span class="lv N fl"></span></div><div class="arr"></div>
+  <div class="pill end"><span class="ph" contenteditable="true">Servir chaud</span></div>
+  <div class="ko" style="bottom:auto;top:65mm"><span class="ph" contenteditable="true">+5 min au four, recontrôler</span></div>
+ </div></div>
+ <div><h3>Déroulement</h3><ol class="steps">
+  <li><span class="ph" contenteditable="true"><b>T-62 min</b> — Placer la grille à mi-hauteur, puis préchauffer le four à 210 °C chaleur tournante.</span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-60 min</b> — Éplucher 1 kg de pommes de terre, les couper en cubes réguliers de 2 cm, puis rincer les cubes à l'eau froide. <i style="color:#4d6470">La pomme de terre a traversé un océan, vaincu la famine et conquis l'Europe. Elle finit en petits dés sur une planche. L'Histoire est ingrate, et l'économe n'a pas de mémoire.</i></span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-48 min</b> — Sécher soigneusement les cubes dans un torchon propre. Les mettre dans un saladier, ajouter 3 c. à s. d'huile d'olive et 1 c. à c. rase de sel fin, puis mélanger pour les enrober.</span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-43 min</b> — Poser une feuille de papier cuisson sur la plaque du four, puis étaler les cubes dessus en une seule couche, espacés.</span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-40 min</b> — <b>Au four, sur la plaque du four.</b> Enfourner à mi-hauteur et laisser cuire 20 min.</span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-20 min</b> — Sortir la plaque du four avec des maniques et la poser sur un dessous-de-plat. Retourner les cubes à la spatule, puis remettre au four et laisser cuire 20 min. <i style="color:#4d6470">Le cuisinier retourne le premier cube avec la délicatesse d'un horloger. Au dernier, il secoue la plaque comme un prunier et soutient que c'est la méthode.</i></span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T-15 min</b> — Pendant la cuisson, peler 2 gousses d'ail, laver ½ botte de persil, puis hacher le tout au couteau.</span> <span class="lv N"></span></li>
+  <li><span class="ph" contenteditable="true"><b>T0</b> — Ouvrir le four : les cubes doivent être dorés et fondants à la pointe du couteau. Sinon, laisser cuire encore 5 min. Sortir la plaque du four avec des maniques, parsemer l'ail et le persil sur les cubes, mélanger (la chaleur suffit à les cuire) et servir chaud. <i style="color:#4d6470">Le cuisinier goûte un cube, pour contrôle. Puis un autre, pour confirmation. La science exige des échantillons, et le plat arrive à table étrangement plus léger.</i></span> <span class="lv E"></span></li>
+ </ol>
+  <h3>Points de contrôle</h3><ul class="checks">
+  <li><span class='box'></span><span class="ph" contenteditable="true">Cubes bien secs avant d'ajouter l'huile</span></li>
+  <li><span class='box'></span><span class="ph" contenteditable="true">Cubes en une seule couche, espacés, sur la plaque du four</span></li>
+  <li><span class='box'></span><span class="ph" contenteditable="true">Cubes dorés et fondants à la pointe du couteau à la sortie du four</span></li>
+  </ul>
+  <div class="leg"><b>Qui peut le faire ?</b><span><span class="lv E"></span> Cuisinier avéré conseillé</span><span><span class="lv N"></span> Délégable à un novice</span></div>
+ </div>
+</div>
+<h3>Traitement des non-conformités</h3>
+<table><thead><tr><th>Non-conformité</th><th style="width:26mm">Gravité</th><th>Action corrective</th></tr></thead><tbody>
+<tr><td><span class="ph" contenteditable="true">Cubes collés à la plaque du four</span></td><td><span class="badge g-min">Mineure</span></td><td><span class="ph" contenteditable="true">Décoller à la spatule plate. Prochaine fois : papier cuisson et 3 c. à s. d'huile</span></td></tr>
+<tr><td><span class="ph" contenteditable="true">Cubes mous, pas dorés</span></td><td><span class="badge g-rec">Récurrente</span></td><td><span class="ph" contenteditable="true">Laisser cuire encore 5 min et recontrôler. Prochaine fois : mieux sécher les cubes et les répartir sur 2 plaques (plaque trop chargée)</span></td></tr>
+<tr><td><span class="ph" contenteditable="true">Cubes noircis dehors, encore durs dedans</span></td><td><span class="badge g-maj">Majeure</span></td><td><span class="ph" contenteditable="true">Retirer les morceaux noircis. Cause : cubes trop gros ou irréguliers. Prochaine fois : respecter 2 cm</span></td></tr></tbody></table>
+<div class="foot">
+ <div><b class="l">Domaine d'application</b><span class="ph" contenteditable="true">Cuisine familiale, 4 couverts ; au-delà, répartir les cubes sur 2 plaques</span></div>
+ <div class="qr"><div class="qrph">QR code<br>à insérer</div><div><b class="l">Version numérique</b><span class="ph" contenteditable="true">Recueil des modes opératoires cuisine Lumenescit</span></div></div>
+</div>
+<div class="sig"><span>Lumenescit · Faire émerger la clarté de la complexité</span><span><span class="ph" contenteditable="true">2 pages</span></span></div>
+</div>
+<script>
+{
+const SVG='<svg viewBox="0 0 20 20"><g class="e"><circle cx="10" cy="10" r="9" fill="#FD5203"/><polygon points="10.00,3.60 11.69,7.67 16.09,8.02 12.74,10.89 13.76,15.18 10.00,12.88 6.24,15.18 7.26,10.89 3.91,8.02 8.31,7.67" fill="#fff"/></g><g class="n"><circle cx="10" cy="10" r="8.2" fill="#fff" stroke="#045B62" stroke-width="1.8"/><circle cx="10" cy="10" r="3.2" fill="#045B62"/></g></svg>';
+document.querySelectorAll('.lv').forEach(function(b){b.innerHTML=SVG;if(!b.closest('.leg'))b.title="Cliquer : cuisinier avéré / novice";});
+var K="lumenescit-mop-pdt-roties-v10";var els=[].slice.call(document.querySelectorAll('[contenteditable]'));
+try{var d=JSON.parse(localStorage.getItem(K)||"null");if(d&&d.length===els.length)els.forEach(function(e,i){e.innerHTML=d[i];});}catch(e){}
+function save(){try{localStorage.setItem(K,JSON.stringify(els.map(function(e){return e.innerHTML;})));}catch(e){}}
+els.forEach(function(e){e.addEventListener('input',save);});
+document.getElementById('rst').addEventListener('click',function(){try{localStorage.removeItem(K);localStorage.removeItem(K+"-lv");localStorage.removeItem(K+"-img");}catch(e){}location.reload();});
+var lvs=[].slice.call(document.querySelectorAll('.lv')).filter(function(b){return !b.closest('.leg');});
+try{var L=JSON.parse(localStorage.getItem(K+"-lv")||"null");if(L&&L.length===lvs.length)lvs.forEach(function(b,i){b.classList.remove("E","N");b.classList.add(L[i]);});}catch(e){}
+lvs.forEach(function(b){b.addEventListener('click',function(){var e=b.classList.contains("E");b.classList.toggle("E",!e);b.classList.toggle("N",e);try{localStorage.setItem(K+"-lv",JSON.stringify(lvs.map(function(x){return x.classList.contains("E")?"E":"N";})));}catch(err){}});});
+var pics=[].slice.call(document.querySelectorAll('.pic')),fp=document.getElementById('fpick'),cur=null;
+function setImg(p,src){p.innerHTML='<img alt="">';p.firstChild.src=src;p.classList.add('has');}
+try{var I=JSON.parse(localStorage.getItem(K+"-img")||"null");if(I)pics.forEach(function(p,i){if(I[i])setImg(p,I[i]);});}catch(e){}
+pics.forEach(function(p){p.addEventListener('click',function(){cur=p;fp.value="";fp.click();});});
+fp.addEventListener('change',function(){var f=fp.files&&fp.files[0];if(!f||!cur)return;var r=new FileReader();r.onload=function(){setImg(cur,r.result);try{localStorage.setItem(K+"-img",JSON.stringify(pics.map(function(p){var im=p.querySelector('img');return im?im.src:null;})));}catch(e){}};r.readAsDataURL(f);});
+}
+</script>
+</body></html>
