@@ -3,8 +3,9 @@
  * Questionnaire BD de prise de contact (décision du 04/12/2026).
  * Le bouton « Prendre un rendez-vous » mène ici : 3 scènes de la vie d'un dirigeant,
  * 9 personnages par scène, 1er choix + 2e choix facultatif (Oui / Non).
- * Le profil calculé n'est PAS montré au visiteur : il est transmis à Karine seulement.
- * Détail des scènes, du calcul et du code de référence :
+ * Transparence (décision du 25/12/2026) : l'accueil annonce que les choix donnent une première idée
+ * de la façon de décider, communiquée sur simple demande ; le mail pré-rempli l'écrit en clair.
+ * Détail des scènes et du calcul :
  * doc Claude « Questionnaire BD – profil à la prise de contact ».
  */
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -19,7 +20,7 @@ const privacy = url('/confidentialite');
 
 <BaseLayout
   title="Prendre un rendez-vous"
-  description={`Prendre un premier rendez-vous avec ${site.name} : une minute pour adapter notre premier échange.`}
+  description={`Prendre un premier rendez-vous avec ${site.name} : une minute pour préparer notre premier échange.`}
 >
   <section class="qz">
     <div class="qz-wrap">
@@ -96,8 +97,18 @@ const privacy = url('/confidentialite');
       },
     ];
 
-    /* Code de référence (mail) : une lettre par type, table dans le doc Claude. */
-    var LETTRE = { 1: 'R', 2: 'A', 3: 'P', 4: 'U', 5: 'O', 6: 'L', 7: 'E', 8: 'T', 9: 'M' };
+    /* Style de décision écrit en clair dans le message (plus de code). */
+    var STYLE = {
+      1: 'exigeant sur la qualité',
+      2: 'attentif aux personnes',
+      3: 'orienté résultats',
+      4: 'en quête de sens',
+      5: "analyser avant d'agir",
+      6: 'anticiper les risques',
+      7: 'ouvrir de nouvelles pistes',
+      8: 'direct et décidé',
+      9: "chercher l'accord",
+    };
 
     /* ---------- Personnages : 9 visages neutres, tirés au hasard (sans lien avec le type) ---------- */
     var TRAIT = '#0b4a66';
@@ -249,13 +260,10 @@ const privacy = url('/confidentialite');
         choix: etat.choix
           .map(function (c, i) { return 'Scène ' + (i + 1) + ' : ' + c.p + (c.s ? ' puis ' + c.s : ' (seul : « Non » au 2e choix)'); })
           .join(' | '),
-        code:
-          exaequo.map(function (t) { return LETTRE[t]; }).join('') +
-          confiance +
-          '-' +
-          types.map(function (t) { return LETTRE[t] + pts[t]; }).join('') +
-          '-' +
-          etat.choix.map(function (c) { return LETTRE[c.p] + (c.s ? LETTRE[c.s] : '0'); }).join('.'),
+        style: exaequo.map(function (t) { return STYLE[t]; }).join(' ou '),
+        choixClair: etat.choix
+          .map(function (c, i) { return 'scène ' + (i + 1) + ' : ' + STYLE[c.p] + (c.s ? ', puis ' + STYLE[c.s] : ''); })
+          .join(' ; '),
       };
     }
 
@@ -264,8 +272,9 @@ const privacy = url('/confidentialite');
       etat = { etape: 'accueil', passe: false, choix: [], ordre: [] };
       el(
         '<h2>Prendre un rendez-vous</h2><hr class="qz-accent">' +
-          '<p class="qz-lead">Avant de choisir un créneau : <strong>1 minute pour adapter notre premier échange.</strong></p>' +
+          '<p class="qz-lead">Avant de choisir un créneau : <strong>1 minute pour préparer notre premier échange.</strong></p>' +
           '<p>Trois petites scènes de la vie d’un dirigeant. À chaque fois, cliquez sur le personnage qui vous ressemble le plus. Il n’y a ni bonne ni mauvaise réponse.</p>' +
+          '<p>Vos choix me donnent une première idée de votre façon de décider : une piste, pas un diagnostic. Je vous la partage sur simple demande.</p>' +
           '<div class="qz-actions"><button class="btn btn-accent" data-go="commencer">Commencer</button>' +
           '<button class="qz-lien" data-go="passer">Passer cette étape</button></div>',
       );
@@ -340,7 +349,7 @@ const privacy = url('/confidentialite');
           '<label>E-mail<input name="email" type="email" autocomplete="email" required></label>' +
           '<label>Téléphone <span>(facultatif)</span><input name="telephone" type="tel" autocomplete="tel"></label>' +
           '<label>En quelques mots, votre situation <span>(facultatif)</span><textarea name="message" rows="4"></textarea></label>' +
-          '<p class="qz-note">Vos réponses servent uniquement à préparer notre échange. Voir la <a href="' + privacy + '">politique de confidentialité</a>.</p>' +
+          '<p class="qz-note">Vos réponses servent uniquement à préparer notre échange, y compris la première idée de votre façon de décider que j’en tire. Voir la <a href="' + privacy + '">politique de confidentialité</a>.</p>' +
           '<p class="qz-erreur" id="qz-erreur" role="alert"></p>' +
           '<div class="qz-actions"><button class="btn btn-accent" type="submit">Envoyer</button></div>' +
           '</form>',
@@ -372,7 +381,7 @@ const privacy = url('/confidentialite');
           confiance: r.passe ? '' : r.confiance,
           scores: r.passe ? '' : r.scores,
           choix: r.passe ? '' : r.choix,
-          reference: r.passe ? 'PASSE' : r.code,
+          style: r.passe ? '' : r.style,
         });
         fetch(endpoint, {
           method: 'POST',
@@ -390,7 +399,10 @@ const privacy = url('/confidentialite');
         var corps =
           'Bonjour,\n\nJe souhaite un premier échange.\n\n' +
           'Nom : ' + d.nom + '\nEntreprise : ' + d.entreprise + '\nE-mail : ' + d.email + '\nTéléphone : ' + d.telephone +
-          '\n\n' + d.message + '\n\nRéf. : ' + (r.passe ? 'PASSE' : r.code);
+          '\n\n' + d.message + '\n\n' +
+          (r.passe
+            ? 'Questionnaire : étape passée.'
+            : 'Première piste sur ma façon de décider (à vérifier ensemble) : ' + r.style + '.\nMes choix – ' + r.choixClair + '.');
         window.location.href =
           'mailto:' + email + '?subject=' + encodeURIComponent('Prise de contact – ' + d.nom) + '&body=' + encodeURIComponent(corps);
         merci(true);

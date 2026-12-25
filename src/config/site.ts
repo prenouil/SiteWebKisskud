@@ -31,7 +31,7 @@ export const site = {
   /**
    * Questionnaire BD de prise de contact (page /questionnaire, décision du 04/12/2026).
    * endpoint : adresse Formspree (ou équivalent) qui reçoit les réponses par e-mail.
-   * Tant qu'il est vide, le questionnaire ouvre un e-mail pré-rempli avec un code de référence.
+   * Tant qu'il est vide, le questionnaire ouvre un e-mail pré-rempli, avec le résultat écrit en clair.
    */
   questionnaire: {
     endpoint: '' as string,
