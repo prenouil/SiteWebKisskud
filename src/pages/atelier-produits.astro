@@ -11,7 +11,8 @@ import { url } from '../utils/url';
 
 // genre : 'Mode opératoire' (comment faire, pas à pas) ou 'Process' (process générique de la thématique).
 // lien absent = produit pas encore en doc Claude (il est dans les fichiers du projet « Produits de mon activité »).
-type Modele = { nom: string; fichier: string };
+// type : nature du fichier affichée devant son nom ; absent = 'Modèle' (fichier vierge à remplir).
+type Modele = { nom: string; fichier: string; type?: 'Procédure' | 'Mode opératoire' };
 type Produit = { titre: string; genre: 'Mode opératoire' | 'Process'; lien?: string; modeles?: Modele[] };
 type Theme = { nom: string; produits: Produit[] };
 
@@ -27,7 +28,7 @@ const themes: Theme[] = [
         genre: 'Process',
         lien: doc('7ZUrr17CDGVjNAjZb44YQE'),
         modeles: [
-          { nom: 'Procédure, version 0.3 (Word)', fichier: modele('schema-directeur/procedure-construire-un-schema-directeur.docx') },
+          { type: 'Procédure', nom: 'Construire un schéma directeur, version 0.3 (Word)', fichier: modele('schema-directeur/procedure-construire-un-schema-directeur.docx') },
           { nom: 'Trame générique du schéma directeur (Word)', fichier: modele('schema-directeur/trame-schema-directeur-vierge.docx') },
           { nom: 'Fichier de pilotage : qui fait quoi, plan de collecte, indicateurs et Gantt (Excel)', fichier: modele('schema-directeur/fichier-pilotage-schema-directeur-vierge.xlsx') },
         ],
@@ -38,7 +39,7 @@ const themes: Theme[] = [
         genre: 'Process',
         lien: doc('9PNygxEUywnJ5fx6z3ydew'),
         modeles: [
-          { nom: 'Procédure de mise en place d’un kick-off (Word)', fichier: modele('kick-off/procedure-mise-en-place-kick-off.docx') },
+          { type: 'Procédure', nom: 'Mettre en place un kick-off de projet (Word)', fichier: modele('kick-off/procedure-mise-en-place-kick-off.docx') },
           { nom: 'Modèle de kick-off – socle tout projet (PowerPoint)', fichier: modele('kick-off/modele-kick-off-socle.pptx') },
           { nom: 'Modèle de kick-off – chantier Lean (PowerPoint)', fichier: modele('kick-off/modele-kick-off-chantier-lean.pptx') },
           { nom: 'Modèle de kick-off – schéma directeur (PowerPoint)', fichier: modele('kick-off/modele-kick-off-schema-directeur.pptx') },
@@ -67,7 +68,7 @@ const themes: Theme[] = [
         genre: 'Process',
         lien: doc('HE4fgSNYnSW8VjKn4VM4TV'),
         modeles: [
-          { nom: 'Procédure, version 0.1 (Word)', fichier: modele('cadrage-reunions/procedure-cadrer-une-reunion-rituelle.docx') },
+          { type: 'Procédure', nom: 'Cadrer une réunion rituelle, version 0.1 (Word)', fichier: modele('cadrage-reunions/procedure-cadrer-une-reunion-rituelle.docx') },
           { nom: 'Carte d’identité de la réunion (Word)', fichier: modele('cadrage-reunions/carte-identite-de-la-reunion.docx') },
           { nom: 'Base d’animation de l’atelier de cadrage, 1 h (Word)', fichier: modele('cadrage-reunions/base-animation-atelier-de-cadrage.docx') },
           { nom: 'Support d’animation de l’atelier de cadrage (PowerPoint)', fichier: modele('cadrage-reunions/support-animation-atelier-de-cadrage.pptx') },
@@ -84,14 +85,14 @@ const themes: Theme[] = [
         titre: 'Mise à jour de la cartographie des acteurs par rôle',
         genre: 'Process',
         lien: doc('Lx7cmhN3zyrL6QGn3aaTWY'),
-        modeles: [{ nom: 'Procédure (Word)', fichier: modele('cartographie-acteurs/procedure-cartographie-acteurs-par-role.docx') }],
+        modeles: [{ type: 'Procédure', nom: 'Mettre à jour la cartographie des acteurs par rôle (Word)', fichier: modele('cartographie-acteurs/procedure-cartographie-acteurs-par-role.docx') }],
       },
       {
         titre: 'Construire une matrice RASCI',
         genre: 'Mode opératoire',
         lien: doc('BujRWqFa2W5pmJPsv6ywEU'),
         modeles: [
-          { nom: 'Mode opératoire MOP-ORGA-001 (Word)', fichier: modele('rasci/mode-operatoire-construire-une-matrice-rasci.docx') },
+          { type: 'Mode opératoire', nom: 'MOP-ORGA-001 (Word)', fichier: modele('rasci/mode-operatoire-construire-une-matrice-rasci.docx') },
           { nom: 'Matrice RASCI avec mode d’emploi et contrôles automatiques (Excel)', fichier: modele('rasci/MOP-ORGA-001_Modele_RASCI.xlsx') },
         ],
       },
@@ -106,8 +107,8 @@ const themes: Theme[] = [
         genre: 'Process',
         lien: doc('P2zpGfrVT7CUEoBya3gnPT'),
         modeles: [
-          { nom: 'Procédure PRO-RETEX-01, version 0.2 (Word)', fichier: modele('retex/procedure-mettre-en-place-un-retex.docx') },
-          { nom: 'Modèle de rétex : collecte, atelier, décision et suivi (Excel)', fichier: modele('retex/modele-retex.xlsx') },
+          { type: 'Procédure', nom: 'PRO-RETEX-01, version 0.2 (Word)', fichier: modele('retex/procedure-mettre-en-place-un-retex.docx') },
+          { nom: 'Rétex : collecte, atelier, décision et suivi (Excel)', fichier: modele('retex/modele-retex.xlsx') },
         ],
       },
       { titre: 'Ishikawa adapté aux services', genre: 'Mode opératoire' },
@@ -162,7 +163,7 @@ const themes: Theme[] = [
     <h1 class="text-4xl text-primary">Modes opératoires et process</h1>
     <p class="mt-4">
       Liens vers mes docs Claude privés : ils ne s’ouvrent que connectée à mon compte.
-      Sans lien = pas encore en doc Claude. Les modèles de livrables sont des versions génériques, téléchargeables.
+      Sans lien = pas encore en doc Claude. Les fichiers téléchargeables (procédures, modes opératoires, modèles) sont des versions génériques.
     </p>
     {
       themes.map((t) => (
@@ -181,7 +182,7 @@ const themes: Theme[] = [
                   <ul class="mt-1 w-full space-y-1 pl-6 text-sm">
                     {p.modeles.map((m) => (
                       <li>
-                        <span class="opacity-70">Modèle :</span>{' '}
+                        <span class="opacity-70">{m.type ?? 'Modèle'} :</span>{' '}
                         <a href={m.fichier} class="text-accent underline" download>{m.nom}</a>
                       </li>
                     ))}
