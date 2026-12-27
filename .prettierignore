@@ -8,3 +8,6 @@ src/pages/questionnaire.astro
 
 # Recettes : copies conformes des artefacts Claude (ne pas reformater)
 public/fiches-recettes/
+
+# Fiches pratiques : copies conformes des artefacts Claude (ne pas reformater)
+public/fiches-pratiques/
