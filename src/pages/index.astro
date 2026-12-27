@@ -328,6 +328,11 @@ const competences = [
           Formation) depuis 2020, je remets de la clarté dans les processus, avec les personnes qui les font vivre.
         </p>
       </div>
+      <p class="visions">
+        J'ai été ingénieure d'études : je faisais bien mon travail, mais je ne voyais qu'un morceau de l'entreprise.
+        Vous, vous voyez l'ensemble, mais pas toujours ce qui coince sur le terrain.{' '}
+        <strong>Mon métier, c'est de relier les deux.</strong>
+      </p>
       <ol class="frise">
         {parcours.map((p) => (
           <li>
@@ -801,6 +806,13 @@ const competences = [
     object-fit: cover;
     border: 3px solid var(--color-accent);
     flex: none;
+  }
+  .visions {
+    max-width: 46rem;
+    margin: 0 0 2rem;
+    padding-left: 1.2rem;
+    border-left: 4px solid var(--color-accent);
+    font-size: 1.15rem;
   }
   .frise {
     list-style: none;
