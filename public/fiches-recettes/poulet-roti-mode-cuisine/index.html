@@ -6,7 +6,7 @@
 /* VOICE: calme, pratique, lisible mains occupées. IDEA: la fiche plastifiée accrochée à la hotte.
    PICTURE: la ligne de temps avec les heures réelles. COLOUR: bleu pétrole Lumenescit, sable, orange accent.
    TYPE: Source Sans 3. LAYOUT: une colonne, grosses cibles tactiles. */
-:root{color-scheme:light dark;--bg:light-dark(#F1E8D9,#0d2431);--card:light-dark(#fff,#123447);--ink:light-dark(#0B4A66,#eaf2f5);--sub:light-dark(#045B62,#8cc9cc);--acc:#FD5203;--line:light-dark(#e3d9c6,#21495e)}
+:root{color-scheme:light dark;--bg:light-dark(#F1E8D9,#0d2431);--card:light-dark(#fff,#123447);--ink:light-dark(#0B4A66,#eaf2f5);--sub:light-dark(#045B62,#8cc9cc);--acc:#FD5203;--key:light-dark(#c23c00,#ff8a50);--on:light-dark(#fff,#0d2431);--ok:light-dark(#1d7a3a,#6fd08c);--line:light-dark(#e3d9c6,#21495e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
@@ -21,21 +21,23 @@ h2{font-size:20px;margin:28px 0 10px}
 .top{font-size:14px;color:var(--sub);font-weight:600}
 .facts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
 .facts span{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px;white-space:nowrap}
+.keyb{border:3px solid var(--key);margin-bottom:12px}.keyb p{margin:0}.keyb p+p{margin-top:8px}.k{color:var(--key)}
 .serve{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .serve label{font-weight:700}
 .serve input{font:600 20px 'Source Sans 3',sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--acc);border-radius:8px;padding:6px 10px;min-height:44px}
 .serve small{color:var(--sub);font-size:14px;flex-basis:100%}
 </style>
-<div class="top">Lumenescit · MOP-CUIS-010 · v1.3</div>
+<div class="top">Lumenescit · MOP-CUIS-010 · v1.4</div>
 <h1>Poulet rôti au four, plat en verre</h1>
 <div class="facts"><span>4 personnes</span><span>Poulet 1,25 kg</span><span>≈ 1 h 55 (dont 30 min de mise à température)</span><span>Four 180 °C chaleur tournante, 75 min</span></div>
+<div class="card keyb"><p><b>Niveau :</b> novice, sauf « Contrôler la cuisson » et « Découper » (cuisinier avéré conseillé).</p><p><b class="k">Étape clé : contrôler la cuisson.</b> C'est elle qui décide si le poulet peut être servi. <small>(à confirmer à l'usage)</small></p></div>
 <div class="card serve"><label for="at">Servir à</label><input type="time" id="at"><small>Les heures de chaque étape se recalculent.</small></div>
 
 <style>
 .ing{list-style:none;margin:0;padding:0}
 .ing li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
 .ing li:last-child{border:0}
-.ing span:last-child{font-weight:700;text-align:right}
+.ing span:last-child{white-space:nowrap;font-weight:700;text-align:right}
 .mat{margin:0;padding-left:20px}
 .mat li{padding:3px 0}
 .sq{margin-top:12px;border-left:4px solid var(--acc);padding:10px 14px}
@@ -69,7 +71,10 @@ h2{font-size:20px;margin:28px 0 10px}
 .st b{display:block;font-size:18px}
 .st p{margin:4px 0 0}
 .who{display:inline-block;font-size:13px;font-weight:700;border-radius:10px;padding:1px 8px;margin-top:6px;background:var(--bg);color:var(--sub)}
-.who.e{background:var(--acc);color:#fff}
+.hd{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}.hd .who{margin:0}.who.e{background:var(--sub);color:var(--on)}
+.n{font-size:13px;font-weight:700;border-radius:6px;padding:0 8px;border:1px solid var(--sub);color:var(--sub)}.n.m{border-style:dashed}.n.c{border-color:var(--ok);color:var(--ok)}.n.k{background:var(--key);border-color:var(--key);color:var(--on)}
+.st.key{border:3px solid var(--key);border-radius:12px;padding:14px 10px;margin:8px -10px}
+.pre,.att{background:var(--bg);border-radius:8px;padding:8px 12px;margin-top:8px!important}.pre{border:2px solid var(--key)}.st .pre b,.st .att b{display:inline;font-size:inherit}
 .st .lol{font-size:15px;font-style:italic;color:var(--ink);background:var(--bg);border-left:3px solid var(--acc);border-radius:6px;padding:6px 10px;margin-top:8px}
 .st .lol b{display:inline;font-size:13px;font-style:normal;color:var(--acc);margin-right:4px}
 .st.done{opacity:.45}.st.done b{text-decoration:line-through}
@@ -98,6 +103,8 @@ details p{margin:0;padding:0 16px 14px}
 .foot{margin-top:24px;font-size:14px;color:var(--sub);text-align:center}
 .foot button{font:600 15px 'Source Sans 3',sans-serif;background:none;border:1px solid var(--sub);color:var(--sub);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer}
 </style>
+<h2>À ne pas oublier avant de quitter la cuisine</h2>
+<div class="card"><ul class="ck" id="fin"></ul></div>
 <h2>Si ça ne va pas</h2>
 <div id="nc"></div>
 <div class="foot"><button id="rs">Tout décocher</button><p>Lumenescit · Faire émerger la clarté de la complexité</p></div>
@@ -106,37 +113,41 @@ details p{margin:0;padding:0 16px 14px}
 <script>
 {
 const S=[
- [-115,"Tempérer le poulet","Sortir le poulet de 1,25 kg du réfrigérateur et le laisser 30 min à température ambiante. Sortir aussi 30 g de beurre pour qu'il ramollisse. Laisser le plat en verre à température ambiante.",0,"Le poulet sort du réfrigérateur. Il a froid, mais il ne se plaint pas : c'est un poulet de caractère. Le cuisinier, lui, ouvre le placard pour la quatrième fois sans savoir ce qu'il y cherche. L'Histoire ne retiendra pas ce moment."],
- [-100,"Préchauffer le four","Placer la grille à mi-hauteur, puis préchauffer le four à 180 °C chaleur tournante (190 °C en chaleur traditionnelle). Ne pas préchauffer le plat en verre vide.",0],
+ [-115,"Tempérer le poulet","Sortir le poulet de 1,25 kg du réfrigérateur et le laisser 30 min à température ambiante. Sortir aussi 30 g de beurre pour qu'il ramollisse. Laisser le plat en verre à température ambiante.",0,"Le poulet sort du réfrigérateur. Il a froid, mais il ne se plaint pas : c'est un poulet de caractère. Le cuisinier, lui, ouvre le placard pour la quatrième fois sans savoir ce qu'il y cherche. L'Histoire ne retiendra pas ce moment.","m"],
+ [-100,"Préchauffer le four","Placer la grille à mi-hauteur, puis préchauffer le four à 180 °C chaleur tournante (190 °C en chaleur traditionnelle).",0,"","m","Ne pas préchauffer le plat en verre vide."],
  [-90,"Préparer le poulet","Éponger le poulet au papier absorbant, dessus, dessous et à l'intérieur. Saler et poivrer l'intérieur, puis y glisser 2 branches de thym et 2 gousses d'ail écrasées. Mélanger 30 g de beurre mou et 1 c. à s. d'huile d'olive, puis en badigeonner toute la peau. Saler (≈ 1 c. à c. rase de sel fin au total) et poivrer l'extérieur.",0],
  [-87,"Mettre dans le plat","Poser le poulet sur le dos dans le plat en verre. Glisser 2 gousses d'ail en chemise dans les espaces libres. Verser 10 cl d'eau à température ambiante au fond du plat.",0],
  [-85,"Enfourner","<b>Au four, dans le plat en verre.</b> Poser le plat sur la grille à mi-hauteur, cuisses vers le fond du four, pour 75 min au total. Laisser cuire 25 min jusqu'au premier arrosage.",0],
- [-60,"Premier arrosage","Ouvrir le four, arroser le poulet à la cuillère avec le jus du plat. Refermer vite, puis laisser cuire 25 min.",0,"Newton a découvert la gravitation en recevant une pomme sur la tête. Le cuisinier découvre la chaleur en ouvrant le four sans maniques. La science avance, chacun à son rythme."],
- [-35,"Second arrosage","Arroser de nouveau. Si le fond du plat est sec ou noircit, ajouter 5 cl d'eau chaude du robinet (jamais froide : le verre chaud peut éclater). Refermer, puis laisser cuire 20 min.",0,"Le verre chaud et l'eau froide ne se sont jamais entendus. Leurs rencontres finissent toujours mal, et c'est le dîner qui paie les pots cassés."],
- [-15,"Contrôler la cuisson","Le poulet reste dans le four. Piquer la sonde au plus épais de la cuisse, sans toucher l'os : 74 °C minimum. Sans sonde : piquer la cuisse, le jus doit couler clair, sans rose. Si c'est cuit, laisser cuire encore 5 min. Sinon, prolonger de 10 min et recontrôler. Peau pâle : finir 5 min à 200 °C.",1],
- [-10,"Sortir et laisser reposer","Sortir le plat du four avec des maniques et le poser sur une planche en bois ou un dessous-de-plat sec (jamais sur un plan froid ou mouillé, ni sur la plaque vitrocéramique). Couvrir le poulet d'une feuille d'aluminium, laisser reposer 10 min.",0,"Le poulet repose. Le cuisinier aussi, adossé au plan de travail, une fourchette à la main, l'air parfaitement innocent. Personne n'est dupe. Surtout pas le poulet."],
+ [-60,"Arroser une première fois","Ouvrir le four, arroser le poulet à la cuillère avec le jus du plat. Refermer vite, puis laisser cuire 25 min.",0,"Newton a découvert la gravitation en recevant une pomme sur la tête. Le cuisinier découvre la chaleur en ouvrant le four sans maniques. La science avance, chacun à son rythme."],
+ [-35,"Arroser une seconde fois","Arroser de nouveau. Si le fond du plat est sec ou noircit, ajouter 5 cl d'eau chaude du robinet. Refermer, puis laisser cuire 20 min.",0,"Le verre chaud et l'eau froide ne se sont jamais entendus. Leurs rencontres finissent toujours mal, et c'est le dîner qui paie les pots cassés.","g","Jamais d'eau froide : le verre chaud peut éclater."],
+ [-15,"Contrôler la cuisson","Le poulet reste dans le four. Piquer la sonde au plus épais de la cuisse, sans toucher l'os : 74 °C minimum. Sans sonde : piquer la cuisse, le jus doit couler clair, sans rose. Si c'est cuit, laisser cuire encore 5 min. Sinon, prolonger de 10 min et recontrôler. Peau pâle : finir 5 min à 200 °C.",1,"","k","",[["La sonde touche l'os","La température affichée est fausse : ressortir la pointe et repiquer dans la chair."],["Jus rosé ou moins de 74 °C","Ce n'est pas cuit : ne pas servir, remettre 10 min et recontrôler."]]],
+ [-10,"Sortir et laisser reposer","Sortir le plat du four avec des maniques et le poser sur une planche en bois ou un dessous-de-plat sec. Couvrir le poulet d'une feuille d'aluminium, laisser reposer 10 min.",0,"Le poulet repose. Le cuisinier aussi, adossé au plan de travail, une fourchette à la main, l'air parfaitement innocent. Personne n'est dupe. Surtout pas le poulet.","g","Jamais sur un plan froid ou mouillé, ni sur la plaque vitrocéramique : le verre peut éclater."],
  [-3,"Découper","Poser le poulet sur la planche. Découper les cuisses, puis les ailes, puis les blancs en tranches. Verser le jus du plat dans une saucière et retirer un peu de gras en surface si besoin.",1],
  [0,"Servir","Servir aussitôt, avec le jus chaud à part.",0]];
 const C=["Plat en verre à température ambiante avant d'enfourner","Peau épongée, puis beurrée sur toute la surface","Jamais de liquide froid sur le verre chaud","Cuisse à 74 °C minimum ou jus clair","Plat posé sur un support sec ; repos de 10 min respecté"];
+const E=["Four éteint","Jus servi en saucière","Restes au réfrigérateur dans les 2 h"];
 const N=[["Peau molle, pas dorée","g1","Mineure","Finir 5 min à 200 °C chaleur tournante. Prochaine fois : mieux éponger la peau (le plat juste à la taille du poulet retient un peu de vapeur)."],
  ["Fond du plat qui noircit","g1","Mineure","Ajouter 5 cl d'eau chaude (jamais froide) et gratter les sucs à la cuillère en bois."],
  ["Blanc sec","g2","Récurrente","Servir avec le jus. Prochaine fois : faire les 2 arrosages, respecter le repos sous aluminium, contrôler 5 min plus tôt."],
  ["Cuisse rosée ou sous 74 °C","g3","Majeure","Remettre 10 min au four à 180 °C et recontrôler. Ne jamais servir une volaille qui n'est pas cuite à cœur."],
  ["Plat en verre fêlé ou éclaté","g3","Majeure","Jeter tout le contenu (risque d'éclats de verre). Cause : choc thermique (liquide froid, support froid ou mouillé)."]];
-const K="mop-poulet-mobile-v13";let st={};try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+const K="mop-poulet-mobile-v14";let st={};try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
 const at=document.getElementById('at'),tl=document.getElementById('tl'),ck=document.getElementById('ck');
+const NAT={m:"Mise en place",g:"Geste",k:"Étape clé",c:"Contrôle"};
 const p2=n=>String(n).padStart(2,'0');
 if(!st.at){const d=new Date(Date.now()+115*60000);let m=Math.ceil(d.getMinutes()/5)*5,h=d.getHours();if(m===60){m=0;h=(h+1)%24}st.at=p2(h)+':'+p2(m)}
-at.value=st.at;st.s=st.s||[];st.c=st.c||[];
+at.value=st.at;st.s=st.s||[];st.c=st.c||[];st.f=st.f||[];
 function draw(){const[h,m]=at.value.split(':').map(Number);
- tl.innerHTML=S.map((s,i)=>{let t=((h*60+m+s[0])%1440+1440)%1440;return '<li class="st'+(st.s[i]?' done':'')+'" data-i="'+i+'"><div class="hr">'+p2(Math.floor(t/60))+'h'+p2(t%60)+'<small>'+(s[0]?'T'+s[0]:'T0')+'</small></div><div><b>'+s[1]+'</b><p>'+s[2]+'</p><span class="who'+(s[3]?' e':'')+'">'+(s[3]?'Cuisinier avéré conseillé':'Délégable à un novice')+'</span>'+(s[4]?'<p class="lol"><b>Le mot du chef</b>'+s[4]+'</p>':'')+'</div></li>'}).join('');}
+ tl.innerHTML=S.map((s,i)=>{let t=((h*60+m+s[0])%1440+1440)%1440;return '<li class="st'+(s[5]==='k'?' key':'')+(st.s[i]?' done':'')+'" data-i="'+i+'"><div class="hr">'+p2(Math.floor(t/60))+'h'+p2(t%60)+'<small>'+(s[0]?'T'+s[0]:'T0')+'</small></div><div><div class="hd"><span class="who'+(s[3]?' e':'')+'">'+(s[3]?'Cuisinier avéré conseillé':'Délégable à un novice')+'</span><span class="n '+(s[5]||'g')+'">'+NAT[s[5]||'g']+'</span></div><b>'+s[1]+'</b>'+(s[6]?'<p class="pre"><b>Précaution :</b> '+s[6]+'</p>':'')+'<p>'+s[2]+'</p>'+(s[7]?'<div class="att"><b>À quoi s\'attendre</b>'+s[7].map(x=>'<p><b>'+x[0]+'.</b> '+x[1]+'</p>').join('')+'</div>':'')+(s[4]?'<p class="lol"><b>Le mot du chef</b>'+s[4]+'</p>':'')+'</div></li>'}).join('');}
 ck.innerHTML=C.map((c,i)=>'<li><label><input type="checkbox" data-i="'+i+'"'+(st.c[i]?' checked':'')+'><span>'+c+'</span></label></li>').join('');
+const fin=document.getElementById('fin');fin.innerHTML=E.map((c,i)=>'<li><label><input type="checkbox" data-i="'+i+'"'+(st.f[i]?' checked':'')+'><span>'+c+'</span></label></li>').join('');
+fin.addEventListener('change',e=>{st.f[+e.target.dataset.i]=e.target.checked;save();});
 document.getElementById('nc').innerHTML=N.map(n=>'<details><summary><span>'+n[0]+'</span><span class="g '+n[1]+'">'+n[2]+'</span></summary><p>'+n[3]+'</p></details>').join('');
 tl.addEventListener('click',e=>{const li=e.target.closest('.st');if(!li)return;const i=+li.dataset.i;st.s[i]=!st.s[i];save();draw();});
 ck.addEventListener('change',e=>{st.c[+e.target.dataset.i]=e.target.checked;save();});
 at.addEventListener('change',()=>{if(at.value){st.at=at.value;save();draw();}});
-document.getElementById('rs').addEventListener('click',()=>{st.s=[];st.c=[];save();draw();ck.querySelectorAll('input').forEach(x=>x.checked=false);});
+document.getElementById('rs').addEventListener('click',()=>{st.s=[];st.c=[];st.f=[];save();draw();document.querySelectorAll('.ck input').forEach(x=>x.checked=false);});
 draw();
 }
 </script>
