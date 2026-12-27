@@ -2,7 +2,7 @@
 /**
  * Questionnaire BD de prise de contact (décision du 04/12/2026).
  * Le bouton « Prendre un rendez-vous » mène ici : 3 scènes de la vie d'un dirigeant,
- * 9 personnages par scène, 1er choix + 2e choix facultatif (Oui / Non).
+ * 9 personnages réunis dans une seule grande image par scène (décision du 27/12/2026), 1er choix + 2e choix facultatif (Oui / Non).
  * Transparence (décision du 25/12/2026) : l'accueil annonce que les choix donnent une première idée
  * de la façon de décider, communiquée sur simple demande ; le mail pré-rempli l'écrit en clair.
  * Détail des scènes et du calcul :
@@ -165,44 +165,274 @@ const privacy = url('/confidentialite');
       return '';
     }
 
-    function avatar(p) {
-      var s = 'stroke="' + TRAIT + '" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"';
-      var o = '<svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">';
-      o += '<circle cx="60" cy="60" r="57" fill="#fbf6ee"/>';
+    /* ---------- Dessin d'un personnage en pied (repère local : tête centrée en 60,58) ---------- */
+    var S = 'stroke="' + TRAIT + '" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"';
+    var PANTALONS = ['#3d5666', '#6b5a4c', '#2f4858', '#7b6a58'];
+
+    function membre(d, couleur, large) {
+      var f = '<path d="' + d + '" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="';
+      return f + TRAIT + '" stroke-width="' + (large + 5) + '"/>' + f + couleur + '" stroke-width="' + large + '"/>';
+    }
+    function visage(p, h) {
+      var clair = p.barbe ? '#fff' : TRAIT;
+      var m = 'fill="none" stroke="' + clair + '" stroke-width="2.5" stroke-linecap="round"';
+      var o = '';
+      if (h === 'dort') o += '<path d="M48 58c2 3 6 3 8 0M64 58c2 3 6 3 8 0" fill="none" ' + S + '/>';
+      else {
+        var dy = h === 'reveur' ? -2 : h === 'lit' ? 2 : 0;
+        o += '<circle cx="52" cy="' + (58 + dy) + '" r="2.5" fill="' + TRAIT + '"/><circle cx="68" cy="' + (58 + dy) + '" r="2.5" fill="' + TRAIT + '"/>';
+      }
+      if (h === 'ferme') o += '<path d="M46 49l9 3M74 49l-9 3" ' + S + '/><path d="M53 71h14" ' + m + '/>';
+      else if (h === 'inquiet') o += '<path d="M46 51l8-4M74 51l-8-4" ' + S + '/><path d="M53 72c3-4 11-4 14 0" ' + m + '/>';
+      else if (h === 'ravi') o += '<path d="M46 48q4-4 8 0M66 48q4-4 8 0" fill="none" ' + S + '/><path d="M52 67h16c-1 9-15 9-16 0z" fill="#fff" ' + S + '/>';
+      else if (h === 'reveur') o += '<path d="M56 71c3 1 6 0 9-1" ' + m + '/>';
+      else if (h === 'lit') o += '<path d="M55 71h10" ' + m + '/>';
+      else o += '<path d="M53 69c4 4 10 4 14 0" ' + m + '/>';
+      return o;
+    }
+    /* c : { x, y (haut de la tête), s, flip, bras: [gauche, droite], jambes, humeur, objet, derriere } */
+    function personnage(p, c, k) {
+      var s = c.s || 1.1;
+      var o = '<g transform="translate(' + c.x + ' ' + c.y + ') scale(' + (c.flip ? -s : s) + ' ' + s + ') translate(-60 -28)">';
+      var j = c.jambes || ['L48 230L47 276', 'L72 230L73 276'];
+      var pant = PANTALONS[k % PANTALONS.length];
+      if (c.derriere) o += c.derriere;
+      if (!c.buste) {
+        j.forEach(function (d, i) {
+          var fin = d.split('L').pop().split(' ').map(Number);
+          o += membre('M' + (i ? 70 : 50) + ' 176' + d, pant, 17);
+          o += '<path d="M' + (fin[0] - 9) + ' ' + (fin[1] + 11) + 'c0-12 14-12 24-2 2 3 0 5-3 5h-18z" fill="' + TRAIT + '"/>';
+        });
+      }
       if (p.cheveux === 'long') o += cheveuxSvg(p);
-      o += '<path d="M20 116c2-22 18-34 40-34s38 12 40 34z" fill="' + p.haut + '" ' + s + '/>';
-      o += '<path d="M52 80v8c0 4 16 4 16 0v-8" fill="' + p.peau + '" ' + s + '/>';
-      if (p.cravate) o += '<path d="M60 90l-4 6 4 16 4-16z" fill="' + TRAIT + '"/>';
-      if (p.foulard) o += '<path d="M48 88c8 6 16 6 24 0l-4 10c-6 3-10 3-16 0z" fill="#f1e8d9" ' + s + '/>';
-      o += '<ellipse cx="60" cy="58" rx="21" ry="24" fill="' + p.peau + '" ' + s + '/>';
-      if (p.barbe) o += '<path d="M40 62c2 14 10 20 20 20s18-6 20-20c-6 6-12 8-20 8s-14-2-20-8z" fill="' + p.couleur + '" ' + s + '/>';
+      o += '<path d="M33 108c2-14 14-20 27-20s25 6 27 20l-3 78H36z" fill="' + p.haut + '" ' + S + '/>';
+      o += '<path d="M52 78v10c0 5 16 5 16 0V78" fill="' + p.peau + '" ' + S + '/>';
+      if (p.cravate) o += '<path d="M60 93l-5 7 5 36 5-36z" fill="' + TRAIT + '"/>';
+      if (p.foulard) o += '<path d="M47 88c8 7 18 7 26 0l-4 12c-6 3-12 3-18 0z" fill="#f1e8d9" ' + S + '/>';
+      o += '<ellipse cx="60" cy="58" rx="21" ry="24" fill="' + p.peau + '" ' + S + '/>';
+      if (p.barbe) o += '<path d="M40 62c2 14 10 20 20 20s18-6 20-20c-6 6-12 5-20 5s-14 1-20-5z" fill="' + p.couleur + '" ' + S + '/>';
       if (p.cheveux !== 'long') o += cheveuxSvg(p);
-      o += '<circle cx="52" cy="58" r="2.4" fill="' + TRAIT + '"/><circle cx="68" cy="58" r="2.4" fill="' + TRAIT + '"/>';
-      o += '<path d="M53 69c4 3 10 3 14 0" fill="none" ' + s + '/>';
-      if (p.lunettes)
-        o += '<circle cx="52" cy="58" r="6.5" fill="none" ' + s + '/><circle cx="68" cy="58" r="6.5" fill="none" ' + s + '/><path d="M58.5 58h3" ' + s + '/>';
-      if (p.boucles) o += '<circle cx="39" cy="68" r="2.5" fill="#f5862b"/><circle cx="81" cy="68" r="2.5" fill="#f5862b"/>';
-      return o + '</svg>';
+      o += visage(p, c.humeur);
+      if (p.lunettes) o += '<g fill="none" ' + S + '><circle cx="52" cy="58" r="7"/><circle cx="68" cy="58" r="7"/><path d="M59 58h2"/></g>';
+      if (p.boucles) o += '<circle cx="39" cy="68" r="2.8" fill="#f5862b"/><circle cx="81" cy="68" r="2.8" fill="#f5862b"/>';
+      if (c.objetDessous) o += c.objetDessous;
+      c.bras.forEach(function (d, i) {
+        var fin = d.split('L').pop().split(' ').map(Number);
+        o += '<circle cx="' + fin[0] + '" cy="' + fin[1] + '" r="8.5" fill="' + p.peau + '" ' + S + '/>';
+        o += membre('M' + (i ? 79 : 41) + ' 108' + d.replace(/L(\S+) (\S+)$/, function (_, a, b) {
+          var pr = d.split('L')[1].split(' ').map(Number);
+          return 'L' + (pr[0] + (a - pr[0]) * 0.72).toFixed(1) + ' ' + (pr[1] + (b - pr[1]) * 0.72).toFixed(1);
+        }), p.haut, 14);
+      });
+      if (c.objet) o += c.objet;
+      return o + '</g>';
     }
 
-    /* ---------- Décors des scènes ---------- */
-    function decor(nom) {
-      var s = 'fill="none" stroke="' + TRAIT + '" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"';
-      var o = '<svg viewBox="0 0 240 90" aria-hidden="true" focusable="false">';
-      if (nom === 'codir') {
-        o += '<circle cx="40" cy="40" r="24" fill="#fbf6ee" ' + s + '/><path d="M40 40V24M40 40l-10 6" ' + s + '/>';
-        o += '<path d="M90 64h120M100 64v18M200 64v18" ' + s + '/><rect x="110" y="40" width="34" height="24" rx="3" fill="#fbf6ee" ' + s + '/>';
-        o += '<path d="M118 50h18M118 56h12" ' + s + '/><path d="M160 64c0-8 6-12 12-12s12 4 12 12" fill="#2a8c8c" ' + s + '/>';
-      } else if (nom === 'client') {
-        o += '<rect x="96" y="10" width="44" height="74" rx="8" fill="#fbf6ee" ' + s + '/><path d="M110 18h16" ' + s + '/>';
-        o += '<path d="M118 32v22" stroke="#f5862b" stroke-width="6" stroke-linecap="round"/><circle cx="118" cy="66" r="3.5" fill="#f5862b"/>';
-        o += '<path d="M70 30l-12-8M66 46H50M70 62l-12 8M166 30l12-8M170 46h16M166 62l12 8" ' + s + '/>';
+    /* ---------- Bulles : parole (pointe) ou pensée (ronds) ---------- */
+    var CORPS = 33;
+    function lignes(t, max) {
+      var l = [''];
+      ('« ' + t + ' »').replace(/« /, '«\u00a0').replace(/ ([»?!:])/g, '\u00a0$1').split(' ').forEach(function (m) {
+        var d = l[l.length - 1];
+        if (d && (d + ' ' + m).length > max) l.push(m);
+        else l[l.length - 1] = d ? d + ' ' + m : m;
+      });
+      return l;
+    }
+    /* b : { x, y, w, bas (y = bas de la bulle), vers: [x, y], pense } */
+    function bulle(b, texte, partie) {
+      var l = lignes(texte, Math.floor((b.w - 22) / (CORPS * 0.5)));
+      var h = l.length * 37 + 26;
+      var y = b.bas ? b.y - h : b.y;
+      var cx = b.x + b.w / 2;
+      var enHaut = b.vers[1] < y;
+      var bord = enHaut ? y : y + h;
+      var px = Math.max(b.x + 40, Math.min(b.x + b.w - 40, b.vers[0]));
+      var o = '';
+      var pointe = '';
+      if (b.pense) {
+        [0.25, 0.6, 0.95].forEach(function (f, i) {
+          pointe += '<circle class="qz-fond" cx="' + (px + (b.vers[0] - px) * f) + '" cy="' + (bord + (b.vers[1] - bord) * f) + '" r="' + (10 - i * 3) + '"/>';
+        });
+        o += '<rect class="qz-fond" x="' + b.x + '" y="' + y + '" width="' + b.w + '" height="' + h + '" rx="42"/>';
       } else {
-        o += '<path d="M200 18a16 16 0 1 0 14 24 13 13 0 0 1-14-24z" fill="#f5862b" ' + s + '/>';
-        o += '<path d="M60 72h120l8 10H52z" fill="#fbf6ee" ' + s + '/><path d="M74 72l6-34h80l6 34" fill="#e9dcc5" ' + s + '/>';
-        o += '<circle cx="30" cy="22" r="2" fill="' + TRAIT + '"/><circle cx="150" cy="14" r="2" fill="' + TRAIT + '"/><circle cx="226" cy="64" r="2" fill="' + TRAIT + '"/>';
+        o += '<rect class="qz-fond" x="' + b.x + '" y="' + y + '" width="' + b.w + '" height="' + h + '" rx="20"/>';
+        var r = enHaut ? 2 : -2;
+        pointe = '<path class="qz-fond" d="M' + (px - 13) + ' ' + (bord + r) + 'L' + b.vers[0] + ' ' + b.vers[1] + 'L' + (px + 13) + ' ' + (bord + r) + '"/>';
       }
-      return o + '</svg>';
+      if (partie === 'pointe') return enHaut ? pointe : '';
+      if (!enHaut) o += pointe;
+      else if (!b.pense) o += '<path class="qz-fond" style="stroke:none" d="M' + (px - 11) + ' ' + (y - 3) + 'h22v8h-22z"/>';
+      o += '<text class="qz-texte" x="' + cx + '" text-anchor="middle">';
+      l.forEach(function (t, i) {
+        o += '<tspan x="' + cx + '" y="' + (y + 45 + i * 37) + '">' + esc(t) + '</tspan>';
+      });
+      o += '</text><g class="qz-pastille"><rect x="' + (b.x + b.w - 134) + '" y="' + (y - 22) + '" width="132" height="44" rx="22"/>';
+      return o + '<text class="qz-badge" x="' + (b.x + b.w - 68) + '" y="' + (y + 9) + '" text-anchor="middle"></text></g>';
+    }
+
+    /* ---------- Objets (repère local du personnage) ---------- */
+    var OR = '#f5862b';
+    function feuille(x, y, a) {
+      return '<g transform="translate(' + x + ' ' + y + ') rotate(' + (a || 0) + ')"><path d="M-17-23h34v46h-34z" fill="#fff" ' + S + '/><path d="M-10-12h20M-10-3h20M-10 6h13" ' + S + '/></g>';
+    }
+    function tasse(x, y) {
+      return '<path d="M' + (x + 9) + ' ' + (y - 6) + 'c10-2 10 12 0 11" fill="none" ' + S + '/><path d="M' + (x - 10) + ' ' + (y - 11) + 'h20v18q0 5-5 5h-10q-5 0-5-5z" fill="' + OR + '" ' + S + '/><path d="M' + (x - 4) + ' ' + (y - 17) + 'q-4-5 0-10M' + (x + 4) + ' ' + (y - 17) + 'q-4-5 0-10" fill="none" ' + S + '/>';
+    }
+    function dossier(x, y) {
+      return '<path d="M' + (x - 24) + ' ' + (y - 18) + 'h16l5 6h27v32h-48z" fill="' + OR + '" ' + S + '/>';
+    }
+    function tel(x, y) {
+      return '<rect x="' + (x - 6) + '" y="' + (y - 14) + '" width="12" height="26" rx="3" fill="' + TRAIT + '"/>';
+    }
+    function portable(x, y) {
+      return '<path d="M' + (x - 34) + ' ' + (y - 44) + 'h68v42h-68z" fill="#cfdcdc" ' + S + '/><circle cx="' + x + '" cy="' + (y - 23) + '" r="4" fill="' + OR + '"/><path d="M' + (x - 44) + ' ' + y + 'h88" stroke="' + TRAIT + '" stroke-width="6" stroke-linecap="round"/>';
+    }
+    function ampoule(x, y) {
+      return '<g transform="translate(' + x + ' ' + y + ')"><path d="M-7 13c0-6-8-9-8-19a15 15 0 0 1 30 0c0 10-8 13-8 19z" fill="#ffd27a" ' + S + '/><path d="M-6 19h12" ' + S + '/><path d="M-24-20l-7-5M0-29v-9M24-20l7-5M-26-3h-8M26-3h8" stroke="' + OR + '" stroke-width="3" stroke-linecap="round"/></g>';
+    }
+    function plante(x, y, s) {
+      return '<g transform="translate(' + x + ' ' + y + ') scale(' + (s || 1) + ')"><path d="M0-40C-40-50-46-84-38-104-14-96 0-70 0-40zM0-40C40-50 46-84 38-104 14-96 0-70 0-40zM0-40c-16-26-14-66 0-86 14 20 16 60 0 86z" fill="#2a8c8c" ' + S + '/><path d="M-26-42h52l-7 42h-38z" fill="' + OR + '" ' + S + '/></g>';
+    }
+    function chaise(couleur) {
+      return '<path d="M26 118q0-12 12-12h44q12 0 12 12v78H26z" fill="' + couleur + '" ' + S + '/>';
+    }
+
+    /* ---------- Décors complets (900 de large, texte de 33 : environ 14 px sur un téléphone de 375 px) ---------- */
+    function salle(mur, sol, y) {
+      return '<rect y="-100" width="900" height="1700" fill="' + mur + '"/><path d="M0 ' + y + 'h900v' + (1700 - y) + 'H0z" fill="' + sol + '"/><path d="M0 ' + y + 'h900" ' + S + '/>';
+    }
+    function table(y, h, couleur) {
+      return '<path d="M70 ' + y + 'h760l60 ' + h + 'H10z" fill="' + couleur + '" ' + S + '/><path d="M10 ' + (y + h) + 'h880v22H10z" fill="#b98d5f" ' + S + '/><path d="M60 ' + (y + h + 22) + 'v170M840 ' + (y + h + 22) + 'v170" stroke="' + TRAIT + '" stroke-width="16"/>';
+    }
+    var DECORS = {
+      codir: {
+        h: 1600,
+        fond: function () {
+          var o = salle('#e6efec', '#dcc7a6', 560);
+          /* fenêtre sur la ville */
+          o += '<rect x="26" y="150" width="250" height="330" rx="6" fill="#ffe2bd" ' + S + '/><circle cx="215" cy="265" r="34" fill="' + OR + '"/><path d="M26 480V360h45v-50h55v80h40v-55h50v70h60v75z" fill="#a9c8c6" ' + S + '/><path d="M151 150v330M26 315h250" ' + S + '/>';
+          /* tableau */
+          o += '<rect x="318" y="170" width="300" height="270" rx="6" fill="#fff" ' + S + '/><path d="M345 410h110M345 410V300" ' + S + '/><path d="M355 395l28-30 24 14 40-48" fill="none" stroke="' + OR + '" stroke-width="5" stroke-linecap="round"/>';
+          /* horloge 8 h */
+          o += '<circle cx="842" cy="300" r="40" fill="#fff" ' + S + '/><path d="M842 300v-28M842 300l-15 9" stroke="' + TRAIT + '" stroke-width="4" stroke-linecap="round"/>';
+          return o;
+        },
+        milieu: function () {
+          return table(850, 100, '#d9b182') + feuille(330, 905, 68) + '<g transform="translate(590 895)">' + tasse(0, 0) + '</g>' + feuille(700, 910, 100);
+        },
+      },
+      client: {
+        h: 1600,
+        fond: function () {
+          var o = salle('#f3e6d2', '#c9d6d2', 560);
+          /* écran d'alerte */
+          o += '<rect x="250" y="190" width="400" height="260" rx="10" fill="#0b4a66" ' + S + '/><path d="M280 250l70 20 60-14 70 60 60 10 80 90" fill="none" stroke="' + OR + '" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M620 416l-4-26M620 416l-26-4" stroke="' + OR + '" stroke-width="7" stroke-linecap="round"/>';
+          /* porte ouverte + étagère */
+          o += '<rect x="20" y="200" width="150" height="360" fill="#ffe2bd" ' + S + '/><path d="M170 200l-46 30v330h46z" fill="#2a8c8c" ' + S + '/>';
+          o += '<path d="M720 300h170M720 400h170M720 500h170" stroke="' + TRAIT + '" stroke-width="7"/>';
+          for (var i = 0; i < 9; i++) o += '<rect x="' + (730 + (i % 3) * 52) + '" y="' + (242 + Math.floor(i / 3) * 100) + '" width="' + (i % 2 ? 22 : 34) + '" height="55" fill="' + [OR, '#2a8c8c', '#fff', '#46607a'][i % 4] + '" ' + S + '/>';
+          return o;
+        },
+        milieu: function () {
+          var o = '<path d="M20 860h860v36H20z" fill="#e9cfa8" ' + S + '/><path d="M45 896h810v170H45z" fill="#d9b182" ' + S + '/><path d="M45 980h810M320 896v170M590 896v170" ' + S + '/>';
+          /* téléphone qui sonne */
+          o += '<path d="M280 858l10-34h70l10 34z" fill="' + OR + '" ' + S + '/><path d="M272 822c0-22 106-22 106 0l-18 6-8-10h-54l-8 10z" fill="' + TRAIT + '"/><path d="M262 800l-14-10M325 790v-18M388 800l14-10" stroke="' + OR + '" stroke-width="5" stroke-linecap="round"/>';
+          return o;
+        },
+      },
+      soir: {
+        h: 1670,
+        libre: true,
+        fond: function () {
+          var o = '<rect width="900" height="1670" fill="#12384c"/>';
+          [[60, 26], [200, 14], [340, 30], [500, 14], [650, 28]].forEach(function (e) { o += '<circle cx="' + e[0] + '" cy="' + e[1] + '" r="3.5" fill="#ffe2bd"/>'; });
+          o += '<path d="M815 4a24 24 0 1 0 25 35 21 21 0 0 1-25-35z" fill="' + OR + '"/>';
+          /* immeuble en coupe */
+          o += '<path d="M14 50h872v20H14z" fill="#b98d5f" ' + S + '/><path d="M28 70h844v1062H28z" fill="#ffe9c9" ' + S + '/>';
+          o += '<path d="M28 70h290v504H28z" fill="#e6efec"/><path d="M590 70h282v504H590z" fill="#fbdcb8"/><path d="M28 594h284v538H28z" fill="#fbdcb8"/><path d="M596 594h276v538H596z" fill="#e6efec"/>';
+          o += '<path d="M28 574h844v20H28zM14 1132h872v20H14z" fill="#b98d5f" ' + S + '/>';
+          o += '<path d="M318 70v504M590 70v504M312 594v538M596 594v538" stroke="' + TRAIT + '" stroke-width="9"/>';
+          /* rue */
+          o += '<path d="M28 1152h844v258H28z" fill="#2a6f78" ' + S + '/><rect x="345" y="1172" width="210" height="238" fill="#ffe2bd" ' + S + '/><path d="M450 1172v238" ' + S + '/>';
+          o += '<path d="M0 1410h900v260H0z" fill="#46607a"/><path d="M0 1410h900" ' + S + '/>';
+          [300, 600].forEach(function (x) { o += '<path d="M' + x + ' 1428V1200" stroke="' + TRAIT + '" stroke-width="8"/><circle cx="' + x + '" cy="1194" r="19" fill="#ffd27a" ' + S + '/>'; });
+          return o + plante(545, 572, 0.75) + plante(558, 1130, 0.8);
+        },
+        milieu: function () {
+          function bureau(x, y, w) { return '<path d="M' + x + ' ' + y + 'h' + w + 'v14h-' + w + 'z" fill="#d9b182" ' + S + '/><path d="M' + (x + 12) + ' ' + (y + 14) + 'V' + (y + 88) + 'M' + (x + w - 12) + ' ' + (y + 14) + 'V' + (y + 88) + '" stroke="' + TRAIT + '" stroke-width="8"/>'; }
+          return bureau(50, 482, 235) + bureau(622, 482, 225) + bureau(52, 1040, 235) + feuille(98, 472, 75) + portable(792, 480) + portable(236, 1038);
+        },
+      },
+    };
+
+    /* ---------- Mise en scène : une attitude par bulle ---------- */
+    var PLACES = {
+      codir: {
+        1: { c: { x: 450, y: 335, humeur: 'ferme', bras: ['L22 142L52 156', 'L104 128L122 96'], objet: '<path d="M122 98l10-18" stroke="' + OR + '" stroke-width="6" stroke-linecap="round"/>' }, b: { x: 304, y: 311, bas: 1, w: 292, vers: [450, 335] } },
+        4: { c: { x: 150, y: 347, flip: 1, humeur: 'reveur', bras: ['L20 140L50 150', 'L88 142L74 86'] }, b: { x: 6, y: 311, bas: 1, w: 292, vers: [160, 341], pense: 1 } },
+        7: { c: { x: 745, y: 347, humeur: 'ravi', bras: ['L16 96L14 60', 'L104 96L108 58'], objet: ampoule(112, 26) }, b: { x: 602, y: 301, bas: 1, w: 292, vers: [735, 341] } },
+        8: { c: { x: 150, y: 822, buste: 1, humeur: 'ferme', bras: ['L14 140L22 172', 'L106 140L98 172'], derriere: chaise('#2a8c8c') }, b: { x: 6, y: 783, bas: 1, w: 292, vers: [150, 816] } },
+        5: { c: { x: 450, y: 836, buste: 1, humeur: 'lit', bras: ['L24 142L42 146', 'L96 142L78 146'], objetDessous: feuille(60, 138), derriere: chaise('#46607a') }, b: { x: 304, y: 799, bas: 1, w: 292, vers: [455, 828], pense: 1 } },
+        3: { c: { x: 755, y: 822, buste: 1, humeur: 'neutre', bras: ['L22 142L52 134', 'L102 140L62 122'], objet: '<circle cx="50" cy="126" r="7" fill="#fff" ' + S + '/>', derriere: chaise('#2a8c8c') }, b: { x: 602, y: 783, bas: 1, w: 292, vers: [755, 816] } },
+        9: { c: { x: 135, y: 1045, humeur: 'sourire', bras: ['L22 142L48 138', 'L98 142L72 138'], objet: tasse(60, 132) }, b: { x: 6, y: 1290, w: 292, vers: [102, 1130], pense: 1 } },
+        2: { c: { x: 450, y: 1040, flip: 1, humeur: 'ravi', bras: ['L24 140L38 150', 'L100 140L92 150'], jambes: ['L40 228L24 270', 'L82 228L96 272'], objet: '<path d="M22 156h86" stroke="' + TRAIT + '" stroke-width="7" stroke-linecap="round"/>' + tasse(44, 141) + tasse(82, 141) }, b: { x: 304, y: 1290, w: 292, vers: [414, 1130] } },
+        6: { c: { x: 760, y: 1045, humeur: 'inquiet', bras: ['L22 140L50 142', 'L98 140L70 146'], objetDessous: dossier(60, 138) }, b: { x: 602, y: 1290, w: 292, vers: [800, 1130] } },
+      },
+      client: {
+        8: { c: { x: 135, y: 347, humeur: 'ferme', bras: ['L14 130L28 164', 'L104 134L112 100'], objet: dossier(112, 90) }, b: { x: 6, y: 301, bas: 1, w: 292, vers: [135, 341] } },
+        3: { c: { x: 460, y: 347, flip: 1, humeur: 'ferme', bras: ['L16 134L36 164', 'L108 112L136 92'] }, b: { x: 304, y: 311, bas: 1, w: 292, vers: [460, 341] } },
+        5: { c: { x: 765, y: 347, humeur: 'reveur', bras: ['L22 142L70 134', 'L96 142L70 92'] }, b: { x: 602, y: 301, bas: 1, w: 292, vers: [760, 341], pense: 1 } },
+        9: { c: { x: 135, y: 836, buste: 1, humeur: 'sourire', bras: ['L10 134L-2 110', 'L110 134L122 110'] }, b: { x: 6, y: 791, bas: 1, w: 292, vers: [135, 828] } },
+        2: { c: { x: 455, y: 830, buste: 1, humeur: 'inquiet', bras: ['L24 142L46 160', 'L106 124L88 70'], objet: tel(88, 64) }, b: { x: 304, y: 791, bas: 1, w: 292, vers: [450, 822] } },
+        1: { c: { x: 765, y: 830, buste: 1, humeur: 'ferme', bras: ['L18 140L34 142', 'L100 140L88 128'], objetDessous: feuille(40, 134, -8), objet: '<circle cx="78" cy="112" r="12" fill="#d8ecec" ' + S + '/><path d="M84 121l6 9" stroke="' + TRAIT + '" stroke-width="5" stroke-linecap="round"/>' }, b: { x: 602, y: 791, bas: 1, w: 292, vers: [765, 822] } },
+        7: { c: { x: 135, y: 1045, humeur: 'ravi', bras: ['L12 98L8 60', 'L106 98L112 62'], jambes: ['L34 222L14 252', 'L88 222L98 262'], objet: ampoule(114, 28) }, b: { x: 6, y: 1290, w: 292, vers: [102, 1130] } },
+        4: { c: { x: 450, y: 1070, humeur: 'reveur', bras: ['L26 146L56 158', 'L92 146L74 86'], jambes: ['L34 196L34 256', 'L94 196L94 256'], derriere: '<path d="M22 188h80v74H22z" fill="#e9cfa8" ' + S + '/><path d="M22 206h80" ' + S + '/>' }, b: { x: 304, y: 1290, w: 292, vers: [414, 1130], pense: 1 } },
+        6: { c: { x: 765, y: 1045, flip: 1, humeur: 'inquiet', bras: ['L20 140L44 138', 'L96 136L76 80'], objetDessous: feuille(40, 128, -6) }, b: { x: 602, y: 1290, w: 292, vers: [800, 1130] } },
+      },
+      soir: {
+        1: { c: { x: 165, y: 350, s: 0.95, buste: 1, humeur: 'ferme', bras: ['L20 142L30 152', 'L100 142L84 154'], derriere: chaise('#46607a'), objet: '<path d="M84 154l-8-16" stroke="' + OR + '" stroke-width="5" stroke-linecap="round"/>' }, b: { x: 32, y: 78, w: 280, vers: [165, 346] } },
+        8: { c: { x: 445, y: 338, s: 0.86, humeur: 'ferme', bras: ['L12 138L38 166', 'L108 138L82 166'] }, b: { x: 324, y: 78, w: 260, vers: [448, 334] } },
+        3: { c: { x: 700, y: 350, s: 0.95, buste: 1, humeur: 'ravi', bras: ['L24 142L46 150', 'L106 112L102 78'], derriere: chaise('#2a8c8c') }, b: { x: 596, y: 78, w: 272, vers: [705, 346] } },
+        6: { c: { x: 135, y: 916, s: 0.9, buste: 1, humeur: 'inquiet', bras: ['L22 142L44 142', 'L98 142L78 142'], objetDessous: feuille(60, 134), derriere: chaise('#2a8c8c') }, b: { x: 32, y: 602, w: 274, vers: [135, 912], pense: 1 } },
+        4: { c: { x: 430, y: 894, s: 0.86, humeur: 'reveur', bras: ['L20 142L48 156', 'L92 144L74 86'] }, b: { x: 318, y: 602, w: 272, vers: [435, 890], pense: 1 } },
+        7: { c: { x: 730, y: 894, s: 0.86, humeur: 'ravi', bras: ['L12 112L2 82', 'L108 112L118 80'], objet: '<path d="M104 210h50v44h-50zM118 210v-10h22v10" fill="' + OR + '" ' + S + '/>' + ampoule(-2, 50) }, b: { x: 602, y: 602, w: 266, vers: [735, 890] } },
+        9: { c: { x: 140, y: 1168, s: 1, humeur: 'dort', bras: ['L18 140L40 172', 'L102 140L80 172'], jambes: ['L42 200L38 262', 'L78 200L82 262'], derriere: '<path d="M-40 130h200v14H-40zM-40 154h200v14H-40z" fill="#d9b182" ' + S + '/><path d="M-46 190h212v14H-46zM-28 204v56M148 204v56" fill="#d9b182" stroke="' + TRAIT + '" stroke-width="5"/>' }, b: { x: 6, y: 1450, w: 292, vers: [95, 1250], pense: 1 } },
+        2: { c: { x: 450, y: 1165, s: 1, humeur: 'inquiet', bras: ['L20 142L58 128', 'L104 140L112 172'], objet: '<path d="M94 178h40v36H94zM104 178v-8h20v8" fill="#b98d5f" ' + S + '/>' }, b: { x: 304, y: 1440, w: 292, vers: [405, 1245], pense: 1 } },
+        5: { c: { x: 750, y: 1165, s: 1, humeur: 'sourire', bras: ['L24 142L44 142', 'L96 142L76 142'], objetDessous: '<path d="M60 124c-8-6-20-6-28-2v32c8-4 20-4 28 2 8-6 20-6 28-2v-32c-8-4-20-4-28 2zM60 124v32" fill="#fff" ' + S + '/>' }, b: { x: 602, y: 1450, w: 292, vers: [798, 1245], pense: 1 } },
+      },
+    };
+
+    function grandeScene(sc, visages) {
+      var pl = PLACES[sc.decor];
+      var d = DECORS[sc.decor];
+      var ordre = Object.keys(pl).sort(function (a, b) { return pl[a].b.y - pl[b].b.y; });
+      var texte = {};
+      sc.bulles.forEach(function (b) { texte[b[0]] = b[1]; });
+      var rang = {};
+      Object.keys(pl).sort(function (a, b) { return pl[a].c.y - pl[b].c.y; }).forEach(function (t, i) { rang[t] = i; });
+      function groupe(t) {
+        var q = pl[t];
+        return (
+          '<g class="qz-carte" role="button" tabindex="0" aria-pressed="false" aria-label="' + esc(texte[t]) + '" data-type="' + t + '">' +
+          personnage(visages[rang[t]], q.c, rang[t]) + '</g>'
+        );
+      }
+      var arriere = '', avant = '', bulles = '';
+      Object.keys(pl).sort(function (a, b) { return pl[a].c.y - pl[b].c.y; }).forEach(function (t) {
+        if (pl[t].c.y < 1000) arriere += groupe(t);
+        else avant += groupe(t);
+      });
+      var pointes = '';
+      ordre.forEach(function (t) {
+        pointes += '<g class="qz-carte" aria-hidden="true" data-type="' + t + '">' + bulle(pl[t].b, texte[t], 'pointe') + '</g>';
+        bulles += '<g class="qz-carte" aria-hidden="true" data-type="' + t + '">' + bulle(pl[t].b, texte[t]) + '</g>';
+      });
+      return (
+        '<svg class="qz-scene" viewBox="0 0 900 ' + d.h + '" role="group" aria-label="' + esc(sc.titre) + '">' +
+        '<g' + (d.libre ? '' : ' transform="translate(0 85)"') + '>' + d.fond() + '</g>' + arriere +
+        '<g' + (d.libre ? '' : ' transform="translate(0 120)"') + '>' + d.milieu() + '</g>' + pointes + avant + bulles + '</svg>'
+      );
     }
 
     /* ---------- État ---------- */
@@ -282,26 +512,13 @@ const privacy = url('/confidentialite');
 
     function scene(i) {
       var sc = scenes[i];
-      var ordre = melange(sc.bulles);
-      var visages = melange(persos);
       etat.etape = 'scene';
       etat.courante = { i: i, p: null, s: null, attente2: false };
-      var cartes = ordre
-        .map(function (b, k) {
-          return (
-            '<button class="qz-carte" data-type="' + b[0] + '">' +
-            '<span class="qz-bulle">« ' + esc(b[1]) + ' »</span>' +
-            '<span class="qz-visage">' + avatar(visages[k]) + '</span>' +
-            '<span class="qz-badge" aria-hidden="true"></span></button>'
-          );
-        })
-        .join('');
       el(
         '<p class="qz-etape">Scène ' + (i + 1) + ' sur 3</p>' +
           '<h2>' + esc(sc.titre) + '</h2>' +
-          '<div class="qz-decor">' + decor(sc.decor) + '</div>' +
-          '<p class="qz-consigne" id="qz-consigne">Lequel vous ressemble le plus ?</p>' +
-          '<div class="qz-grille">' + cartes + '</div>' +
+          '<p class="qz-consigne" id="qz-consigne">Touchez le personnage qui vous ressemble le plus.</p>' +
+          grandeScene(sc, melange(persos)) +
           '<div class="qz-suite" id="qz-suite" hidden></div>',
       );
     }
@@ -313,8 +530,8 @@ const privacy = url('/confidentialite');
         var badge = b.querySelector('.qz-badge');
         b.classList.toggle('qz-1', t === c.p);
         b.classList.toggle('qz-2', t === c.s);
-        b.setAttribute('aria-pressed', String(t === c.p || t === c.s));
-        badge.textContent = t === c.p ? '1er choix' : t === c.s ? '2e choix' : '';
+        if (!badge) b.setAttribute('aria-pressed', String(t === c.p || t === c.s));
+        if (badge) badge.textContent = t === c.p ? '1er choix' : t === c.s ? '2e choix' : '';
       });
       var consigne = document.getElementById('qz-consigne');
       var suite = document.getElementById('qz-suite');
@@ -324,10 +541,12 @@ const privacy = url('/confidentialite');
         suite.innerHTML =
           '<p><strong>Un autre personnage vous ressemble aussi ?</strong></p>' +
           '<div class="qz-actions"><button class="btn" data-go="oui">Oui</button><button class="btn" data-go="non">Non</button></div>';
+        suite.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       } else if (c.attente2) {
         consigne.textContent = 'Cliquez sur le personnage qui vous ressemble ensuite.';
         suite.hidden = false;
         suite.innerHTML = '<button class="qz-lien" data-go="non">Finalement, aucun autre</button>';
+        consigne.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     }
 
@@ -454,6 +673,13 @@ const privacy = url('/confidentialite');
       }
     });
 
+    app.addEventListener('keydown', function (e) {
+      if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('g.qz-carte')) {
+        e.preventDefault();
+        e.target.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+      }
+    });
+
     accueil();
   })();
 </script>
@@ -495,102 +721,69 @@ const privacy = url('/confidentialite');
     text-transform: uppercase;
     color: var(--color-primary-light);
   }
-  .qz-decor svg {
-    width: 220px;
-    max-width: 60%;
-    height: auto;
-    display: block;
-    margin: 0.5rem 0 1rem;
-  }
   .qz-consigne {
+    scroll-margin-top: 90px;
     font-weight: 600;
   }
-  .qz-grille {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1rem;
-  }
-  .qz-carte {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.6rem;
-    padding: 0.9rem 0.8rem 0.8rem;
-    background: #fff;
-    border: 2px solid rgba(11, 74, 102, 0.12);
-    border-radius: 14px;
-    cursor: pointer;
-    font: inherit;
-    color: var(--color-ink);
-    text-align: center;
-    transition:
-      border-color 0.15s,
-      transform 0.15s;
-  }
-  .qz-carte:hover {
-    border-color: var(--color-secondary);
-    transform: translateY(-2px);
-  }
-  .qz-carte:focus-visible {
-    outline: 3px solid var(--color-accent);
-    outline-offset: 2px;
-  }
-  .qz-bulle {
-    position: relative;
+  .qz-scene {
     display: block;
     width: 100%;
-    padding: 0.7rem 0.8rem;
-    background: #fbf6ee;
+    max-width: 680px;
+    height: auto;
     border: 2px solid var(--color-primary);
-    border-radius: 16px;
-    font-size: 0.98rem;
-    line-height: 1.35;
+    border-radius: 14px;
+    user-select: none;
   }
-  .qz-bulle::after {
-    content: '';
-    position: absolute;
-    left: 50%;
-    bottom: -11px;
-    width: 18px;
-    height: 18px;
-    background: #fbf6ee;
-    border-right: 2px solid var(--color-primary);
-    border-bottom: 2px solid var(--color-primary);
-    transform: translateX(-50%) rotate(45deg);
+  .qz-carte {
+    cursor: pointer;
+    outline: none;
   }
-  .qz-visage svg {
-    width: 92px;
-    height: 92px;
-    display: block;
+  .qz-fond {
+    fill: #fff;
+    stroke: var(--color-primary);
+    stroke-width: 3;
+    stroke-linejoin: round;
+    transition: fill 0.15s;
   }
-  .qz-badge:empty {
+  .qz-texte {
+    font-size: 33px;
+    font-weight: 500;
+    fill: var(--color-ink);
+  }
+  .qz-carte:hover .qz-fond {
+    fill: #e2f1ef;
+  }
+  .qz-carte:focus-visible {
+    outline: 5px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+  .qz-carte.qz-1 .qz-fond {
+    fill: #ffd9b3;
+    stroke-width: 5;
+  }
+  .qz-carte.qz-2 .qz-fond {
+    fill: #cfe9e6;
+    stroke-width: 5;
+  }
+  .qz-pastille {
     display: none;
   }
+  .qz-1 .qz-pastille,
+  .qz-2 .qz-pastille {
+    display: block;
+  }
   .qz-badge {
-    position: absolute;
-    top: -10px;
-    right: -6px;
-    padding: 0.15rem 0.6rem;
-    border-radius: 999px;
-    font-family: var(--font-heading);
-    font-size: 0.8rem;
-    font-weight: 600;
+    font: 600 25px var(--font-heading);
+    fill: var(--color-accent-ink);
   }
-  .qz-carte.qz-1 {
-    border-color: var(--color-accent);
-    box-shadow: 0 0 0 3px rgba(245, 134, 43, 0.25);
+  .qz-pastille rect {
+    fill: var(--color-accent);
   }
-  .qz-carte.qz-1 .qz-badge {
-    background: var(--color-accent);
-    color: var(--color-accent-ink);
+  .qz-2 .qz-pastille rect {
+    fill: var(--color-primary);
   }
-  .qz-carte.qz-2 {
-    border-color: var(--color-secondary);
-  }
-  .qz-carte.qz-2 .qz-badge {
-    background: var(--color-secondary);
-    color: #fff;
+  .qz-2 .qz-badge {
+    fill: #fff;
   }
   .qz-suite {
     margin-top: 1.5rem;
@@ -672,17 +865,14 @@ const privacy = url('/confidentialite');
   .qz-erreur:empty {
     display: none;
   }
+  /* Téléphone : l'image occupe toute la largeur de l'écran */
   @media (max-width: 720px) {
-    .qz-grille {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.7rem;
-    }
-    .qz-bulle {
-      font-size: 0.9rem;
-    }
-    .qz-visage svg {
-      width: 72px;
-      height: 72px;
+    .qz-scene {
+      width: calc(100% + 2.5rem);
+      max-width: none;
+      margin: 0 -1.25rem;
+      border-width: 2px 0;
+      border-radius: 0;
     }
   }
 </style>
