@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Présentoir mural à boucles</title>
+<meta name="claude:search" content="Mode opératoire MOP-BRIC-001 pour fabriquer un présentoir mural à boucles d'oreilles en bois. On y coche les achats et les 12 gestes, on lit le plan coté, le logigramme et le geste clé détaillé. Page aubergine et bois clair, pensée pour le téléphone. Autres noms : tutoriel, fiche bricolage, porte-bijoux mural.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b111d);--ink:light-dark(#2a1730,#f3eaf4);--soft:light-dark(#6a5570,#bfaec4);--line:light-dark(#dccfe0,#4a3550);--tint:light-dark(#f5eef7,#2a1b2e);--wall:#4b2550;--wood:#e0b272;--wood2:#8a5a33;--acc:light-dark(#0b7a75,#5fd3c8);--key:light-dark(#d8f1ee,#173f3e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0}h2{font-size:30px;margin-bottom:16px}h3{margin:26px 0 8px;font-size:19px}p{margin:0 0 12px;max-width:68ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1080px;margin:auto}.tint{background:var(--tint)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 44px}
+svg{display:block;width:100%;height:auto}svg text{fill:var(--ink);font:600 13px Figtree,sans-serif}
+table{border-collapse:collapse;width:100%;font-size:16px}td,th{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-size:14px}
+.ck{display:flex;gap:12px;padding:10px 0;min-height:44px;border-bottom:1px solid var(--line);cursor:pointer}
+input[type=checkbox]{flex:none;width:24px;height:24px;margin:1px 0;accent-color:var(--acc)}input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ck:has(:checked) span{color:var(--soft);text-decoration:line-through}
+.ck em{display:block;font-style:normal;font-weight:600;font-size:15px;color:var(--acc)}
+small{font-size:14px;color:var(--soft)}
+nav{display:flex;gap:6px;overflow-x:auto;background:var(--wall);padding:0 max(5vw,16px)}nav a{flex:none;color:#fff;padding:12px 10px;text-decoration:none;font-weight:600;font-size:15px}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td:first-child{font-weight:700}.stack td:not(:first-child)::before{content:attr(data-l) " : ";color:var(--soft)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--wall);color:#fff}header h1{font-size:clamp(34px,6vw,52px);margin-bottom:14px}header .two{align-items:center}
+header dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:18px 0 0}dt{color:#e3c9e8}dd{margin:0;font-weight:600}header svg{max-width:440px;margin:auto}
+</style>
+<header class="band"><div class="in two"><div>
+<h1>Fabriquer un présentoir mural à boucles d'oreilles</h1>
+<p>Un cadre en bois de 30 × 38,4 cm : 4 barres pour environ 22 paires pendantes et des puces, 1 barre pour les colliers.</p>
+<dl><dt>Niveau</dt><dd>Novice, sauf le geste 6 (confirmé conseillé, ou novice après un essai réussi)</dd>
+<dt>Durée</dt><dd>Environ 2 h 30 de travail, puis 24 h de séchage (estimation)</dd>
+<dt>Geste clé</dt><dd>Scier les 23 encoches : c'est le plus long, et le bois fin s'y fend facilement</dd></dl>
+</div><svg id="hero" viewBox="0 0 400 440" role="img" aria-label="Le présentoir terminé, suspendu et garni"></svg></div></header>
+<nav aria-label="Parties"><a href="#memento">Mémento</a><a href="#avant">Avant</a><a href="#gestes">Gestes</a><a href="#cle">Geste clé</a><a href="#fin">À la fin</a><a href="#annexes">Annexes</a></nav>
+
+<section class="band" id="memento"><div class="in"><h2>Mémento</h2><div class="two"><div>
+<h3>Tout se joue avant le collage : l'essai, puis les encoches</h3><svg id="flow" viewBox="0 0 360 900" role="img" aria-label="Logigramme : 12 gestes et 2 contrôles" style="max-width:440px"></svg></div>
+<div><h3>À retenir</h3><ul style="padding-left:20px;margin:0"><li>Essayer sur la chute avec ses propres boucles.</li><li>Travailler les 4 barres en un seul paquet.</li><li>Mesurer les diagonales pendant que la colle est fraîche.</li></ul>
+<h3>Si quelque chose cloche</h3><table class="stack" id="ecarts"></table>
+<p style="margin-top:12px"><small>Mineure : écart ponctuel, sans effet sur le résultat. Récurrente : il revient, il faut chercher la cause. Majeure : le présentoir n'est pas conforme.</small></p></div></div></div></section>
+
+<section class="band tint" id="avant"><div class="in"><h2>Avant de commencer</h2>
+<div class="two"><div><h3>À acheter</h3><div id="buy"></div></div><div><h3>À sortir, ou à acheter si besoin</h3><div id="tools"></div></div></div>
+<p style="margin-top:14px"><small>Noms de rayons du site Leroy Merlin, sans numéro d'allée : il varie selon le magasin. * Rayon probable, à confirmer sur place.</small></p>
+<h3>Les barres se posent devant les montants, la dernière au ras du bas</h3>
+<div class="two" style="align-items:start"><svg id="plan" viewBox="0 0 400 480" role="img" aria-label="Plan coté : barres à 3, 10,9, 18,8, 26,7 et 34,6 cm du haut"></svg>
+<div><p><b>Détail d'une barre à boucles</b></p><svg id="detail" viewBox="0 0 320 210" role="img" aria-label="Encoches de 8 mm, trous de 2 mm à 15 mm du haut, tous les 1 cm" style="max-width:400px"></svg>
+<p>Trous de 2 mm, un sous chaque encoche.</p><p><b>Barre du bas</b> : 12 encoches larges de 5 mm, tous les 2 cm, sans trou.</p></div></div>
+<h3>Précautions</h3><table class="stack" id="prec"></table>
+<p style="margin-top:12px"><small>Hors de cette fiche : le présentoir de table et la version en barres de 40 cm (environ 32 paires).</small></p></div></section>
+
+<style>.st{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:16px 0;border-bottom:1px solid var(--line);cursor:pointer}.st b{font-size:18px}.st input{width:28px;height:28px}.st p{margin:4px 0 0}.st.k{background:var(--key);padding:16px;border-radius:10px;border:0;margin:10px 0}.st:has(:checked) b{color:var(--soft);text-decoration:line-through}
+#bar{height:10px;background:var(--line);border-radius:5px;overflow:hidden;margin:6px 0 4px}#bar i{display:block;height:100%;width:0;background:var(--acc)}
+button{font:600 16px Figtree,sans-serif;min-height:44px;padding:0 16px;border:1.5px solid var(--acc);border-radius:8px;background:none;color:var(--acc);cursor:pointer}</style>
+<section class="band" id="gestes"><div class="in"><h2>Pendant l'exécution</h2>
+<div id="bar"><i></i></div><p id="cnt" aria-live="polite">0 geste fait sur 12</p>
+<div id="steps"></div>
+<p style="margin-top:16px"><b>Précaution, geste 11</b> : si la notice de la colle indique un serrage plus long que 1 h, c'est la notice qui s'applique.</p>
+<button id="reset" type="button">Tout décocher</button> <small>Les coches sont gardées sur cet appareil.</small></div></section>
+
+<section class="band" id="cle" style="background:var(--key)"><div class="in"><h2>Geste clé 6 : scier les 23 encoches</h2>
+<p><b>Niveau</b> : confirmé conseillé ; un novice peut le faire si son essai du geste 3 est réussi.</p>
+<p><b>Pourquoi il est clé</b> : une encoche fendue condamne la barre et oblige à en recouper une dans la chute.</p>
+<p><b>Précaution</b> : porter les lunettes et serrer le paquet à la table avec 2 serre-joints. Les doigts restent hors de la ligne de coupe.</p>
+<table class="stack" id="sub"></table><h3>Les difficultés à prévoir</h3><table class="stack" id="dif"></table>
+<p style="margin-top:14px"><b>Conseil</b> : un bout de ruban sur la lame, à 8 mm des dents, donne la profondeur sans mesurer.</p></div></section>
+
+<section class="band" id="fin"><div class="in"><h2>À la fin</h2><p>Résultat attendu : un présentoir droit au mur, des barres solides, des boucles accrochées sans se chevaucher.</p>
+<div class="two"><div><h3>Vérifier</h3><div id="ctl"></div></div><div><h3>À ne pas oublier</h3><div id="out"></div></div></div>
+<p style="margin-top:16px"><b>Indicateur</b> : nombre de barres recoupées, cible 0.<br><b>Enregistrement</b> : durée réelle et photos, à ajouter dans la fiche de référence.</p></div></section>
+
+<section class="band tint" id="annexes"><div class="in"><h2>Annexes</h2><div class="two"><div><h3>Lexique</h3><table id="lex"></table></div>
+<div><h3>Faire mieux (facultatif)</h3><p><b>Teinter les montants en noyer</b>, avant le geste 9. Masquer au ruban les zones de collage, passer la teinte au chiffon, laisser sécher selon la notice. On obtient le contraste bois clair et bois foncé.</p><p><b>Vernir l'ensemble</b>, 24 h après le collage. Passer une couche fine de vernis mat au pinceau, laisser sécher selon la notice. Le bois se salit moins.</p>
+<h3>Références</h3><p>MOP-BRIC-001, version 1.0 du 30/12/2026, projet à éprouver au premier montage. Pilote : Karine, validation à faire. Prochaine revue : après le premier montage.</p>
+</div></div></div></section>
+<script>{
+const $=i=>document.getElementById(i),R=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const tb=(id,h,r)=>$(id).innerHTML=`<thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${r.map(a=>`<tr>${a.map((c,i)=>`<td data-l="${h[i]}">${c}</td>`).join('')}</tr>`).join('')}</tbody>`;
+const ck=(id,l)=>$(id).innerHTML=l.map((t,i)=>`<label class="ck"><input type="checkbox" id="${id}-${i}"><span>${t}</span></label>`).join('');
+const T=[3,10.9,18.8,26.7,34.6];
+// présentoir garni
+{const k=8.6,x=71,y=92,c=['#5fd3c8','#fff','#f28a9b','#f3cf5b'];
+const drop=(px,py,t,f)=>`<path d="M${px} ${py-5}v14" stroke="#f3e3b0" stroke-width="1.6"/>`+[`<circle cx="${px}" cy="${py+19}" r="9" fill="none" stroke="${f}" stroke-width="4"/>`,`<path d="M${px} ${py+8}l8 14-8 18-8-18z" fill="${f}"/>`,`<path d="M${px} ${py+8}c13 18 9 27 0 27s-13-9 0-27z" fill="${f}"/>`][t];
+$('hero').innerHTML=`<path d="M${x+13} ${y+9}L200 22L${x+245} ${y+9}" fill="none" stroke="#d9c3a0" stroke-width="4"/><circle cx="200" cy="20" r="6" fill="#f3e3b0"/>`
++[x,x+232].map(a=>`<rect x="${a+6}" y="${y+8}" width="26" height="${k*38.4}" fill="#341738"/><rect x="${a}" y="${y}" width="26" height="${k*38.4}" fill="#8a5a33"/><circle cx="${a+13}" cy="${y+9}" r="4" fill="#d9c3a0"/>`).join('')
++T.map((t,b)=>{const by=y+k*t;return `<rect x="${x+5}" y="${by+7}" width="258" height="33" fill="#341738"/><rect x="${x}" y="${by}" width="258" height="33" fill="#e0b272"/><rect x="${x}" y="${by}" width="258" height="3" fill="#f2d09c"/>`+R(b<4?23:12,i=>{const px=x+k*(4+i*(b<4?1:2));return `<path d="M${px} ${by}v7" stroke="#5e3a1e" stroke-width="${b<4?1.3:4}"/>`+(b<4?`<circle cx="${px}" cy="${by+13}" r="1.1" fill="#5e3a1e"/>`:'')})}).join('')
++T.slice(0,4).map((t,b)=>[5,10,15.5,21].map((s,i)=>(b*3+i*5)%7==3?'':[0,2.6].map(d=>drop(x+k*(s+d),y+k*t+6,(b+i)%3,c[(b*2+i)%4])).join('')).join('')).join('')
++[[6,12,46],[16,24,34]].map(([a,b,h])=>{const p=x+k*a,q=x+k*b,s=y+k*34.6+6;return `<path d="M${p} ${s}Q${(p+q)/2} ${s+h*1.3} ${q} ${s}" fill="none" stroke="#f3e3b0" stroke-width="2"/>`}).join('')}
+// logigramme
+{const n=['Bois et outils réunis','1 · Couper les 7 pièces','2 · Poncer les pièces','3 · Essayer sur la chute','?Boucles bien|accrochées ?|Ajuster la|profondeur','4 · Scotcher et tracer','5 · Percer les 23 trous','6 · Scier les 23 encoches','7 · Faire la barre à colliers','8 · Percer les montants','9 · Coller les 5 barres','?10 · Diagonales|égales ?|Réaligner|tout de suite','11 · Serrer, sécher 1 h','12 · Suspendre après 24 h','Présentoir au mur'];
+let y=20,s='<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--soft)"/></marker></defs>',prev=0;const tx=(x,y,t,e='')=>`<text x="${x}" y="${y}" text-anchor="middle" ${e}>${t}</text>`,ln=d=>`<path d="${d}" fill="none" stroke="var(--soft)" stroke-width="1.4" marker-end="url(#a)"/>`;
+n.forEach((t,i)=>{const q=t[0]=='?',h=q?66:38;if(i)s+=ln(`M120 ${prev}V${y}`);
+if(q){const [a,b,c,d]=t.slice(1).split('|'),m=y+33;s+=`<path d="M10 ${m}L120 ${y}L230 ${m}L120 ${y+66}z" fill="none" stroke="var(--ink)" stroke-width="1.4"/>`+tx(120,m-3,a)+tx(120,m+14,b)+`<rect x="260" y="${m-25}" width="94" height="50" rx="8" fill="none" stroke="var(--acc)" stroke-width="1.6"/>`+tx(307,m-3,c)+tx(307,m+14,d)+ln(`M230 ${m}H260`)+ln(`M307 ${m-25}V${y-41}H230`)+tx(243,m-8,'Non')+tx(138,y+82,'Oui')}
+else{const k=i==7,e=i==0||i==14;s+=`<rect x="10" y="${y}" width="220" height="${h}" rx="${e?19:8}" fill="${k?'var(--key)':e?'var(--tint)':'none'}" stroke="${k?'var(--acc)':'var(--soft)'}" stroke-width="${k?3:1.4}"/>`+tx(120,y+24,t)+(k?tx(290,y+24,'Geste clé'):'')}
+prev=y+h;y=prev+22});$('flow').setAttribute('viewBox',`0 0 360 ${prev+12}`);$('flow').innerHTML=s}
+// plan coté
+{const k=10,x=70,y=20,w='fill="var(--wood)" stroke="#5e3a1e"';$('plan').innerHTML=[x,x+270].map(a=>`<rect x="${a}" y="${y}" width="30" height="384" fill="#8a5a33"/><circle cx="${a+15}" cy="${y+10}" r="3.5" fill="var(--tint)"/>`).join('')+T.map((t,b)=>{const p=y+k*t;return `<rect x="${x}" y="${p}" width="300" height="38" ${w}/><text x="62" y="${p+5}" text-anchor="end">${String(t).replace('.',',')} cm</text>`+R(b<4?23:12,i=>{const q=x+k*(4+i*(b<4?1:2));return `<path d="M${q} ${p}v8" stroke="#3d2412" stroke-width="${b<4?1.3:5}"/>`+(b<4?`<circle cx="${q}" cy="${p+15}" r="1.2" fill="#3d2412"/>`:'')})}).join('')+`<path d="M70 420H370M70 414v12M370 414v12M386 20V404M380 20h12M380 404h12" stroke="var(--soft)" fill="none"/><text x="220" y="440" text-anchor="middle">30 cm</text><text x="386" y="440" text-anchor="end">Hauteur 38,4 cm</text><text x="70" y="466">Cotes mesurées depuis le haut des montants</text>`}
+$('detail').innerHTML=`<rect x="20" y="40" width="200" height="152" fill="var(--wood)"/>`+[60,100,140,180].map(q=>`<path d="M${q} 40v32" stroke="#3d2412" stroke-width="4"/><circle cx="${q}" cy="100" r="4" fill="#3d2412"/>`).join('')+`<path d="M100 32h40M100 27v10M140 27v10M224 72h12M224 100h12M224 192h12" stroke="var(--soft)" fill="none"/><text x="120" y="20" text-anchor="middle">1 cm</text><text x="242" y="76">8 mm</text><text x="242" y="104">15 mm</text><text x="242" y="196">38 mm</text>`;
+tb('ecarts',['Je vois','Je fais','Gravité'],[["Le bord d'une encoche s'effiloche",'Je ponce avec le papier plié en deux','Mineure'],["Les crochets glissent hors de l'encoche","J'approfondis l'encoche de 2 mm",'Mineure'],['Le bois se fend à chaque encoche',"J'arrête, je resserre le paquet et je change de lame",'Récurrente'],['Une barre est fendue sur toute sa hauteur','Je recoupe une barre dans la chute de 1 m et je reprends au geste 4','Majeure'],['Une barre se décolle après 24 h',"Je décharge, je ponce l'ancienne colle et je recolle",'Majeure']]);
+ck('buy',['<b>Champlat sapin sans nœud 4 × 38 mm</b>, 1 baguette de 2,50 m (Leroy Merlin, réf. 70178234). Posé au sol, il reste à plat ; même largeur aux deux bouts.<em>Rayon Menuiserie, moulures et baguettes</em>',"<b>Tasseau raboté d'environ 10 × 30 mm</b>, 2,40 m. Droit, sans nœud sur 80 cm.<em>Rayon Menuiserie, tasseaux</em>",'<b>Colle à bois</b>, 1 petit flacon<em>Rayon Droguerie, colles</em>','<b>Corde de 4 mm</b>, 80 cm<em>Rayon Quincaillerie, cordes</em>','<b>Papier de verre grain 180</b>, 1 feuille<em>Rayon Outillage ou Peinture, abrasifs*</em>','<b>Ruban de masquage</b>, 1 rouleau<em>Rayon Peinture, protection*</em>','<b>Clou ou crochet mural</b>, 1, adapté à ton mur<em>Rayon Quincaillerie, fixations</em>']);
+ck('tools',["<b>Scie à métaux</b>, lame neuve à dents fines, trait d'environ 1 mm<em>Rayon Outillage, outillage à main</em>",'<b>Perceuse</b>, forets à bois de 2 et 5 mm<em>Rayon Outillage, forets</em>','<b>2 serre-joints</b> au minimum, et des livres lourds pour le collage<em>Rayon Outillage, outillage à main</em>',"<b>Lime ronde</b> d'environ 5 mm<em>Rayon Outillage, outillage à main</em>",'<b>Réglet ou équerre</b>, crayon fin<em>Rayon Outillage, mesure et traçage</em>','<b>Lunettes de protection</b>, pour percer et scier<em>Rayon Outillage, protection*</em>']);
+tb('prec',['Situation','Je fais',"J'évite"],[['Je perce','Je serre une chute sous le paquet','De percer dans le vide : le bois éclate à la sortie'],['Je scie','Je serre le paquet à la table','De tenir le paquet à la main'],["J'accroche une boucle longue",'Au-delà de 8 cm, je laisse libre la place juste en dessous','De couvrir les encoches de la barre du dessous']]);
+const S=[['Geste','Couper 5 barres et 2 montants','Barres de 30 cm dans le champlat, montants de 38,4 cm dans le tasseau.','les barres superposées ont la même longueur, à 1 mm près ; il reste 1 m de champlat.'],['Geste','Poncer les bouts et les arêtes','Au grain 180.','le doigt glisse sans accrocher.'],['Contrôle','Essayer sur la chute','Scier 3 encoches, percer 3 trous, puis y accrocher ses propres boucles.',"les crochets tiennent dans l'encoche ; la tige des puces passe dans le trou."],['Mise en place','Scotcher 4 barres en paquet et tracer','Aligner les chants du haut, scotcher aux deux bouts et au milieu. Tracer un trait à chaque centimètre, de 4 à 26 cm.','23 traits sur le chant du haut ; une ligne à 8 mm et une à 15 mm sur la face.'],['Geste','Percer les 23 trous de 2 mm','Sur la ligne des 15 mm, à travers tout le paquet.','le foret atteint la chute ; les trous sont nets sur la dernière barre.'],['Geste clé','Scier les 23 encoches','Sur 8 mm de profondeur. <a href="#cle" style="color:var(--acc)">Voir le détail</a>','23 encoches alignées sur les 4 barres.'],['Geste','Faire la barre à colliers','Scier 12 encoches de 8 mm dans la 5e barre, tous les 2 cm de 4 à 26 cm, puis les élargir à la lime ronde.','une chaîne se pose au fond sans se coincer.'],['Geste','Percer un trou de 5 mm dans chaque montant','À 1 cm du haut, au milieu de la largeur.','la corde passe.'],['Geste','Coller les 5 barres','Encoller les bouts et les poser devant les montants, encoches vers le haut, aux cotes du plan. Option : teinter avant (annexes).','les bouts affleurent le bord extérieur des montants.'],['Contrôle','Mesurer les deux diagonales','Dans les 5 min, tant que la colle est fraîche.','écart de 2 mm au maximum.'],['Geste','Serrer et laisser sécher 1 h','Essuyer au chiffon humide la colle qui perle.','les barres sont plaquées, sans jour.'],['Geste','Nouer la corde, laisser sécher 24 h, suspendre','Garnir seulement après les 24 h.','le cadre pend droit et les barres restent fixes sous la main.']];
+$('steps').innerHTML=S.map(([n,t,d,r],i)=>`<label class="st ${i==5?'k':''}"><input type="checkbox" id="step-${i+1}"><span><small>${i==5?'Confirmé conseillé':'Novice'} · ${n}</small><br><b>${i+1}. ${t}</b><p>${d}</p><p><small>Réussi quand :</small> ${r}</p></span></label>`).join('');
+tb('sub',['Sous-geste','Comment faire','Réussi quand'],[['6.1 Fixer',"Serrer le paquet debout, chant du haut vers soi, en le laissant dépasser de 2 cm au-dessus de l'appui",'Le paquet reste immobile quand on pousse dessus'],['6.2 Amorcer','Tirer la lame 2 ou 3 fois vers soi, sans appuyer','Un sillon net suit le trait de crayon'],['6.3 Scier',"Rester à plat jusqu'à la ligne des 8 mm, en laissant le poids de la scie travailler",'La lame touche la ligne des deux côtés du paquet'],['6.4 Recommencer','Faire les 22 autres traits, en resserrant le paquet à mi-parcours','Les 23 encoches ont la même profondeur'],['6.5 Poncer',"Passer le papier plié en deux dans l'encoche, puis retirer le ruban doucement",'Un crochet entre et sort sans accrocher']]);
+tb('dif',['Difficulté','Ce qui aide',"Quand s'arrêter"],[['La lame saute hors du trait au départ',"Poser une cale contre la lame pour l'amorce",'Deux départs ratés de suite : reprendre sur la chute'],["L'encoche part de travers",'Regarder le trait des deux côtés toutes les 5 passes',"L'écart dépasse 2 mm : laisser cette encoche et passer à la suivante"],["Le bois se fend entre l'encoche et le trou",'Resserrer le paquet, appuyer moins','Deux fentes : changer de lame avant de continuer']]);
+ck('ctl',['Les 5 barres restent fixes quand on tire dessus à la main','Les crochets et les puces entrent et sortent sans accrocher','Le cadre pend droit, une fois garni']);
+ck('out',['Débrancher la perceuse ou retirer sa batterie','Refermer la colle','Garder la chute de champlat pour une barre de rechange','Prendre la photo du résultat']);
+tb('lex',['Terme','Définition'],[['Champlat','Baguette de bois plate et mince, au rayon moulures'],['Tasseau','Baguette plus épaisse, carrée ou rectangulaire'],['Montant','Pièce verticale du cadre'],['Chant',"Côté étroit d'une planche"],['Chute','Morceau restant après la coupe'],['Affleurer','Être au même niveau : le doigt ne sent aucun ressaut'],['Équerrage','Vérifier les angles droits : les deux diagonales sont égales']]);
+const K='mop-bric-001',B=[...document.querySelectorAll('input[type=checkbox]')];
+let sv={};try{sv=JSON.parse(localStorage.getItem(K))||{}}catch{}
+const up=()=>{const n=S.filter((_,i)=>$('step-'+(i+1)).checked).length;$('cnt').textContent=`${n} geste${n>1?'s':''} fait${n>1?'s':''} sur 12`;document.querySelector('#bar i').style.width=n/12*100+'%';try{localStorage.setItem(K,JSON.stringify(Object.fromEntries(B.filter(b=>b.checked).map(b=>[b.id,1]))))}catch{}};
+B.forEach(b=>{b.checked=!!sv[b.id];b.addEventListener('change',up)});up();
+$('reset').addEventListener('click',()=>{B.forEach(b=>b.checked=false);up()});
+}</script></body></html>
