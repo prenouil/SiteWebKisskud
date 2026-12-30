@@ -3,7 +3,7 @@
 <title>MOP-CUIS-002 — Entretenir la poêle</title>
 <style>
 @page { size: A4; margin: 14mm 14mm 16mm;
-  @bottom-left { content: "MOP-CUIS-002 · Entretenir la poêle · v1.2"; font: 7.5pt 'Source Sans 3'; color: #6b8794; }
+  @bottom-left { content: "MOP-CUIS-002 · Entretenir la poêle · v1.4"; font: 7.5pt 'Source Sans 3'; color: #6b8794; }
   @bottom-right { content: "Page " counter(page) " / " counter(pages); font: 7.5pt 'Source Sans 3'; color: #6b8794; } }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: 'Source Sans 3', sans-serif; font-size: 9.2pt; line-height: 1.3; color: #0B4A66; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -81,11 +81,18 @@ figcaption { font-size: 7.8pt; color: #6b8794; }
  .cl { width: auto; height: auto; padding: 14px 0; }
  .cl .ch { flex-direction: column; gap: 4px; }
 }
+
+table.g tr.key td { background:#fff1e9; border-top:1.6px solid #FD5203; border-bottom:1.6px solid #FD5203; }
+.cle { border:1.6px solid #FD5203; background:#fff7f2; border-radius:3px; padding:2mm 3mm; margin:2mm 0; break-inside:avoid; }
+.cle h3 { margin-top:0; color:#c23c00; } .cle p { margin:0 0 1mm; text-align:left; } .cle table { margin:1mm 0; background:#fff; }
+.memento .niv { margin:0 0 1.5mm; text-align:left; } .memento .niv b.o { color:#c23c00; }
+td.nat { font-size:7.6pt; font-weight:600; color:#045B62; } td.nat.nk { color:#c23c00; font-weight:700; }
+figure figcaption { font-weight:600; color:#045B62; margin-bottom:1mm; }
 </style></head><body>
 <div class="head">
   <div class="brand">Lumenescit · Mode opératoire qualité cuisine</div>
   <h1>Entretenir une poêle en acier carbone après usage (induction)</h1>
-  <div class="sub">MOP-CUIS-002 · version 1.2 du 06/12/2026 · à valider</div>
+  <div class="sub">MOP-CUIS-002 · version 1.4 du 30/12/2026 · à valider</div>
 </div>
 
 <p>Le mode opératoire décrit comment nettoyer la poêle et protéger son culottage après chaque cuisson, en 2 à 3 minutes. Tous les gestes sont délégables à un membre du foyer.</p>
@@ -96,6 +103,7 @@ figcaption { font-size: 7.8pt; color: #6b8794; }
 <table>
 <tr><td class="k">Référence</td><td>MOP-CUIS-002</td></tr>
 <tr><td class="k">Procédure de rattachement</td><td>Sans objet (usage domestique)</td></tr>
+<tr><td class="k">Source fabricant</td><td>« Notice d'entretien et d'utilisation », collection Mineral B (étui de la poêle)</td></tr>
 <tr><td class="k">Rédaction · validation</td><td>Claude · Karine Renouil</td></tr>
 <tr><td class="k">Pilote</td><td>Karine Renouil (valideuse, faute de procédure de rattachement)</td></tr>
 <tr><td class="k">Prochaine revue</td><td>Après un mois d'usage par le foyer</td></tr>
@@ -109,6 +117,8 @@ figcaption { font-size: 7.8pt; color: #6b8794; }
 <tr><td>1.0</td><td>22/11/2026</td><td>Création</td><td>Karine Renouil</td></tr>
 <tr><td>1.1</td><td>24/11/2026</td><td>Mise au format du modèle générique ; ajout des précautions de chauffe et des foyers de la plaque Bosch PUJ611BB5E</td><td>Karine Renouil</td></tr>
 <tr><td>1.2</td><td>06/12/2026</td><td>Gestes écrits dans l'ordre d'exécution, plaque à induction et foyer nommés, liste « À réunir » dans le mémento, blagues, création de la version mobile « mode cuisine »</td><td>À valider</td></tr>
+<tr><td>1.3</td><td>28/12/2026</td><td>Niveau et nature en tête de chaque étape, étape clé à confirmer, titres au-dessus des visuels, checklist de fin</td><td>À valider</td></tr>
+<tr><td>1.4</td><td>30/12/2026</td><td>Notice Mineral B intégrée : trempage court admis sur résidu collé, voile d'huile à l'intérieur et à l'extérieur, aliments acides, four, brûlures</td><td>À valider</td></tr>
 </table>
 <h3>Sommaire</h3>
 <ul>
@@ -132,14 +142,15 @@ figcaption { font-size: 7.8pt; color: #6b8794; }
 
 <section class="memento">
 <h2>Mémento (page à imprimer)</h2>
-<p><b>MOP-CUIS-002 · version 1.2 · à valider par Karine Renouil</b> — Nettoyer la poêle et protéger son culottage après chaque cuisson. Le mémento s'imprime seul ; le détail suit l'ordre de l'exécution (avant, pendant, à la fin), à consulter au besoin. Culottage initial : MOP-CUIS-001.</p>
+<p><b>MOP-CUIS-002 · version 1.4 · à valider par Karine Renouil</b> — Nettoyer la poêle et protéger son culottage après chaque cuisson. Le mémento s'imprime seul ; le détail suit l'ordre de l'exécution (avant, pendant, à la fin), à consulter au besoin. Culottage initial : MOP-CUIS-001.</p>
 <div class="facts">
   <div><b>Volume</b>1 poêle</div>
   <div><b>Durée</b>2 à 3 min, dont 1 à 2 min de séchage sur la plaque</div>
 </div>
-<p><b>À réunir avant le premier geste</b> : la poêle vidée, de l'eau chaude du robinet, l'huile neutre (2 ou 3 gouttes), l'éponge douce (face jaune), la spatule en bois, 1 feuille de papier absorbant, un gant ou une manique.</p>
-<figure><svg xmlns="http://www.w3.org/2000/svg" class="logi" font-family="Source Sans 3, DejaVu Sans, Arial, sans-serif" viewBox="90 52 650 668" role="img" aria-label="Entretien de la poêle en 5 gestes" font-size="13"><defs><marker id="annexe-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6b75"/></marker></defs><g fill="none" stroke="#5b6b75" stroke-width="1.25"><path d="M260 104V132" marker-end="url(#annexe-arrow)"/><path d="M260 188V208" marker-end="url(#annexe-arrow)"/><path d="M260 288V312" marker-end="url(#annexe-arrow)"/><path d="M350 248H490" marker-end="url(#annexe-arrow)"/><path d="M610 276V328H420" marker-end="url(#annexe-arrow)"/><path d="M260 368V388" marker-end="url(#annexe-arrow)"/><path d="M260 444V464" marker-end="url(#annexe-arrow)"/><path d="M260 520V540" marker-end="url(#annexe-arrow)"/><path d="M260 620V652" marker-end="url(#annexe-arrow)"/><path d="M370 580H490" marker-end="url(#annexe-arrow)"/><path d="M610 552V352H420" marker-end="url(#annexe-arrow)"/></g><g><rect x="130" y="64" width="260" height="40" rx="20" fill="#faf6ef" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="88" text-anchor="middle" font-weight="600" fill="#1d2a33">Fin de la cuisson</text></g><g><rect x="100.0" y="132.0" width="320" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="156" text-anchor="middle" font-weight="600" fill="#1d2a33">1 · Rincer sans produit</text><text x="260" y="174" text-anchor="middle" font-size="11.5" fill="#5b6b75">Eau chaude, face jaune de l’éponge</text></g><g><polygon points="170,248 260,208 350,248 260,288" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="252" text-anchor="middle" fill="#1d2a33">Résidu collé ?</text></g><g><rect x="490.0" y="220.0" width="240" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="610" y="244" text-anchor="middle" font-weight="600" fill="#1d2a33">2 · Déglacer et racler</text><text x="610" y="262" text-anchor="middle" font-size="11.5" fill="#5b6b75">Fond d’eau 1 min, spatule en bois</text></g><g><rect x="100.0" y="312.0" width="320" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="336" text-anchor="middle" font-weight="600" fill="#1d2a33">3 · Sécher sur la plaque</text><text x="260" y="354" text-anchor="middle" font-size="11.5" fill="#5b6b75">Puissance moyenne, 1 à 2 min</text></g><g><rect x="100.0" y="388.0" width="320" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="412" text-anchor="middle" font-weight="600" fill="#1d2a33">4 · Huiler finement</text><text x="260" y="430" text-anchor="middle" font-size="11.5" fill="#5b6b75">2 ou 3 gouttes, essuyer au papier</text></g><g><rect x="100.0" y="464.0" width="320" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="488" text-anchor="middle" font-weight="600" fill="#1d2a33">5 · Ranger au sec</text><text x="260" y="506" text-anchor="middle" font-size="11.5" fill="#5b6b75">À sa place, rien d’humide dessus</text></g><g><polygon points="150,580 260,540 370,580 260,620" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="584" text-anchor="middle" fill="#1d2a33">Propre, sèche, brillante ?</text></g><g><rect x="100.0" y="652.0" width="320" height="56" rx="8" fill="#045B62" fill-opacity="0.12" stroke="#045B62" stroke-width="2"/><text x="260" y="676" text-anchor="middle" font-weight="600" fill="#1d2a33">Poêle prête</text><text x="260" y="694" text-anchor="middle" font-size="11.5" fill="#1d2a33">Pour la prochaine cuisson</text></g><g><rect x="490.0" y="552.0" width="240" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="610" y="576" text-anchor="middle" font-weight="600" fill="#1d2a33">Voir le tableau ci-dessous</text><text x="610" y="594" text-anchor="middle" font-size="11.5" fill="#5b6b75">Je vois… / Je fais…</text></g><text x="420" y="240" text-anchor="middle" font-size="11.5" fill="#5b6b75">Oui</text><text x="272" y="304" font-size="11.5" fill="#5b6b75">Non</text><text x="430" y="572" text-anchor="middle" font-size="11.5" fill="#5b6b75">Non</text><text x="272" y="640" font-size="11.5" fill="#5b6b75">Oui</text><text x="618" y="470" font-size="11.5" fill="#5b6b75">reprendre</text></svg><figcaption>Logigramme · entretien de la poêle, 5 gestes, 2 contrôles</figcaption></figure>
-<div class="retenir"><p style="margin:0"><b>À retenir</b> : lavage à la main uniquement, séchage toujours sur la plaque. Une poêle brûlante tiédit quelques minutes avant de passer sous l'eau. Une poêle qui noircit, c'est normal : c'est le culottage.</p></div>
+<p><b>À réunir avant le premier geste</b> : la poêle vidée, de l'eau chaude du robinet, l'huile neutre (2 gouttes), l'éponge douce (face jaune), la spatule en bois, 1 feuille de papier absorbant, un gant ou une manique.</p>
+<p class="niv"><b>Niveau</b> : novice, tous les gestes.<br><b class="o">Étape clé (à confirmer à l'usage)</b> : sécher sur la plaque. Le séchage prend l'essentiel des 2 à 3 min, et une poêle mal séchée rouille.</p>
+<figure><figcaption>Logigramme · entretien de la poêle, 5 gestes, 2 contrôles</figcaption><svg xmlns="http://www.w3.org/2000/svg" class="logi" font-family="Source Sans 3, DejaVu Sans, Arial, sans-serif" viewBox="90 52 650 668" role="img" aria-label="Entretien de la poêle en 5 gestes" font-size="13"><defs><marker id="annexe-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6b75"/></marker></defs><g fill="none" stroke="#5b6b75" stroke-width="1.25"><path d="M260 104V132" marker-end="url(#annexe-arrow)"/><path d="M260 188V208" marker-end="url(#annexe-arrow)"/><path d="M260 288V312" marker-end="url(#annexe-arrow)"/><path d="M350 248H490" marker-end="url(#annexe-arrow)"/><path d="M610 276V328H420" marker-end="url(#annexe-arrow)"/><path d="M260 368V388" marker-end="url(#annexe-arrow)"/><path d="M260 444V464" marker-end="url(#annexe-arrow)"/><path d="M260 520V540" marker-end="url(#annexe-arrow)"/><path d="M260 620V652" marker-end="url(#annexe-arrow)"/><path d="M370 580H490" marker-end="url(#annexe-arrow)"/><path d="M610 552V352H420" marker-end="url(#annexe-arrow)"/></g><g><rect x="130" y="64" width="260" height="40" rx="20" fill="#faf6ef" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="88" text-anchor="middle" font-weight="600" fill="#1d2a33">Fin de la cuisson</text></g><g><rect x="100.0" y="132.0" width="320" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="156" text-anchor="middle" font-weight="600" fill="#1d2a33">1 · Rincer sans produit</text><text x="260" y="174" text-anchor="middle" font-size="11.5" fill="#5b6b75">Eau chaude, face jaune de l’éponge</text></g><g><polygon points="170,248 260,208 350,248 260,288" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="252" text-anchor="middle" fill="#1d2a33">Résidu collé ?</text></g><g><rect x="490.0" y="220.0" width="240" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="610" y="244" text-anchor="middle" font-weight="600" fill="#1d2a33">2 · Déglacer et racler</text><text x="610" y="262" text-anchor="middle" font-size="11.5" fill="#5b6b75">Fond d’eau 1 min, spatule en bois</text></g><g><rect x="100.0" y="312.0" width="320" height="56" rx="8" fill="#ffe3d3" stroke="#FD5203" stroke-width="2.5"/><text x="416.0" y="308.0" text-anchor="end" font-size="11" font-weight="700" fill="#c23c00">ÉTAPE CLÉ</text><text x="260" y="336" text-anchor="middle" font-weight="600" fill="#1d2a33">3 · Sécher sur la plaque</text><text x="260" y="354" text-anchor="middle" font-size="11.5" fill="#5b6b75">Puissance moyenne, 1 à 2 min</text></g><g><rect x="100.0" y="388.0" width="320" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="412" text-anchor="middle" font-weight="600" fill="#1d2a33">4 · Huiler finement</text><text x="260" y="430" text-anchor="middle" font-size="11.5" fill="#5b6b75">2 gouttes au papier, intérieur et extérieur</text></g><g><rect x="100.0" y="464.0" width="320" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="488" text-anchor="middle" font-weight="600" fill="#1d2a33">5 · Ranger au sec</text><text x="260" y="506" text-anchor="middle" font-size="11.5" fill="#5b6b75">À sa place, rien d’humide dessus</text></g><g><polygon points="150,580 260,540 370,580 260,620" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="260" y="584" text-anchor="middle" fill="#1d2a33">Propre, sèche, brillante ?</text></g><g><rect x="100.0" y="652.0" width="320" height="56" rx="8" fill="#045B62" fill-opacity="0.12" stroke="#045B62" stroke-width="2"/><text x="260" y="676" text-anchor="middle" font-weight="600" fill="#1d2a33">Poêle prête</text><text x="260" y="694" text-anchor="middle" font-size="11.5" fill="#1d2a33">Pour la prochaine cuisson</text></g><g><rect x="490.0" y="552.0" width="240" height="56" rx="8" fill="none" stroke="#5b6b75" stroke-width="1.25"/><text x="610" y="576" text-anchor="middle" font-weight="600" fill="#1d2a33">Voir le tableau ci-dessous</text><text x="610" y="594" text-anchor="middle" font-size="11.5" fill="#5b6b75">Je vois… / Je fais…</text></g><text x="420" y="240" text-anchor="middle" font-size="11.5" fill="#5b6b75">Oui</text><text x="272" y="304" font-size="11.5" fill="#5b6b75">Non</text><text x="430" y="572" text-anchor="middle" font-size="11.5" fill="#5b6b75">Non</text><text x="272" y="640" font-size="11.5" fill="#5b6b75">Oui</text><text x="618" y="470" font-size="11.5" fill="#5b6b75">reprendre</text></svg></figure>
+<div class="retenir"><p style="margin:0"><b>À retenir</b> : lavage à la main uniquement, séchage toujours sur la plaque. Une poêle brûlante tiédit quelques minutes avant de passer sous l'eau. Une poêle qui bleuit ou noircit et un papier qui brunit, c'est normal : c'est le culottage, inutile de relaver. Pas de tomate, de vin blanc ni de citron dans la poêle.</p></div>
 <table>
 <tr><th style="width:32%">Je vois…</th><th>Je fais…</th><th class="c" style="width:13%">Gravité</th></tr>
 <tr><td>Petite tache orangée</td><td>Frotter au gros sel, rincer, reprendre au geste 3</td><td class="c">Mineure</td></tr>
@@ -179,17 +190,36 @@ figcaption { font-size: 7.8pt; color: #6b8794; }
 </table>
 <p>Le booster sert à faire bouillir de l'eau dans une casserole, jamais à chauffer la poêle.</p>
 
-<h2>2 · Pendant l'exécution</h2>
-<p>Chaque geste se nomme par un verbe d'action concret et porte un repère qui permet de savoir qu'il est réussi. Tous les gestes sont délégables à un novice (<span class="lv n">●</span>). Le lave-vaisselle, le trempage et le séchage à l'air libre font rouiller la poêle.</p>
+<h3>Précautions du fabricant (notice Mineral B)</h3>
 <table>
-<thead><tr><th class="c" style="width:4%">#</th><th style="width:46%">Geste</th><th>Repère de réussite</th><th class="c" style="width:7%">Niveau</th><th style="width:10%">Visuel</th></tr></thead>
-<tr><td class="c">1</td><td>Si la poêle est brûlante, la laisser tiédir quelques minutes hors du feu. Puis rincer la poêle tiède à l'eau chaude du robinet, sans produit, en frottant avec la face jaune de l'éponge douce</td><td>Plus aucun résidu visible</td><td class="lv n">●</td><td class="v">[Image à insérer]</td></tr>
-<tr><td class="c">2</td><td>Pour un résidu collé : verser un fond d'eau dans la poêle, poser la poêle sur la plaque à induction, puissance moyenne, chauffer 1 min, puis racler le résidu à la spatule en bois et vider l'eau</td><td>Résidu décollé</td><td class="lv n">●</td><td class="v">[Image à insérer]</td></tr>
-<tr><td class="c">3</td><td>Poser la poêle sur la plaque à induction, sur le foyer adapté à son fond (14,5 cm arrière droit ou 28 cm gauche), régler à puissance moyenne et laisser sécher 1 à 2 min</td><td>Plus aucune goutte d'eau</td><td class="lv n">●</td><td class="v">[Image à insérer]</td></tr>
-<tr><td class="c">4</td><td>Éteindre la plaque à induction. Tenir la queue avec le gant ou la manique, verser 2 ou 3 gouttes d'huile neutre dans la poêle, puis les étaler avec 1 feuille de papier absorbant</td><td>Surface légèrement brillante, sans flaque</td><td class="lv n">●</td><td class="v">[Image à insérer]</td></tr>
-<tr><td class="c">5</td><td>Ranger la poêle à sa place, au sec</td><td>Poêle rangée, rien d'humide posé dessus</td><td class="lv n">●</td><td class="v">[Image à insérer]</td></tr>
+<tr><th style="width:30%">Sujet</th><th>Consigne</th></tr>
+<tr><td>Feux</td><td>Tous types de feux ; taille du feu adaptée au diamètre du fond</td></tr>
+<tr><td>Induction</td><td>Monter en température progressivement ; éviter le booster ; ne pas surchauffer à vide</td></tr>
+<tr><td>Four</td><td>Poêle à anse inox : passe au four. Autres modèles : four traditionnel, 200 °C (thermostat 7) et 10 min au maximum, jamais de gril</td></tr>
+<tr><td>Risque de brûlure</td><td>Manipuler avec précaution après une cuisson longue ou un passage au four</td></tr>
+<tr><td>Aliments acides</td><td>Ne pas cuire de tomate, vin blanc, citron, etc.</td></tr>
+<tr><td>Aliments cuits</td><td>Ne pas les laisser séjourner dans la poêle</td></tr>
+<tr><td>Lavage</td><td>Éponge et eau chaude ; pas de lave-vaisselle ; résidus attachés : déglacer, ou tremper quelques minutes, puis gratter</td></tr>
+<tr><td>Rangement</td><td>Jamais dans un endroit humide ; un voile d'huile, à l'intérieur comme à l'extérieur, protège de l'oxydation</td></tr>
+<tr><td>Couleur</td><td>L'acier bleuit puis noircit, le papier absorbant brunit : c'est normal, inutile de relaver</td></tr>
 </table>
-<p class="note"><i>Le mot du chef : une poêle en acier, c'est comme une réputation, ça se culotte en une heure et ça se ruine en un trempage.</i></p>
+
+<h2 style="break-before:page">2 · Pendant l'exécution</h2>
+<p>Chaque geste se nomme par un verbe d'action concret et porte un repère qui permet de savoir qu'il est réussi. Tous les gestes sont délégables à un novice (<span class="lv n">●</span>). Le lave-vaisselle, le trempage prolongé et le séchage à l'air libre font rouiller la poêle.</p>
+<table class="g">
+<thead><tr><th class="c" style="width:4%">#</th><th class="c" style="width:7%">Niveau</th><th style="width:10%">Nature</th><th style="width:38%">Geste</th><th>Repère de réussite</th><th style="width:10%">Visuel</th></tr></thead>
+<tr><td class="c">1</td><td class="lv n">●</td><td class="nat ng">Geste</td><td>Si la poêle est brûlante, la laisser tiédir quelques minutes hors du feu. Puis rincer la poêle tiède à l'eau chaude du robinet, sans produit, en frottant avec la face jaune de l'éponge douce</td><td>Plus aucun résidu visible</td><td class="v">[Image à insérer]</td></tr>
+<tr><td class="c">2</td><td class="lv n">●</td><td class="nat ng">Geste</td><td>Pour un résidu collé : verser un fond d'eau dans la poêle, poser la poêle sur la plaque à induction, puissance moyenne, chauffer 1 min, puis racler le résidu à la spatule en bois et vider l'eau. S'il résiste : remettre un fond d'eau chaude, laisser tremper 5 min, pas plus, puis racler et vider</td><td>Résidu décollé</td><td class="v">[Image à insérer]</td></tr>
+<tr class="key"><td class="c">3</td><td class="lv n">●</td><td class="nat nk">ÉTAPE CLÉ</td><td>Poser la poêle sur la plaque à induction, sur le foyer adapté à son fond (14,5 cm arrière droit ou 28 cm gauche), régler à puissance moyenne et laisser sécher 1 à 2 min</td><td>Plus aucune goutte d'eau</td><td class="v">[Image à insérer]</td></tr>
+<tr><td class="c">4</td><td class="lv n">●</td><td class="nat ng">Geste</td><td>Éteindre la plaque à induction. Tenir la queue avec le gant ou la manique, verser 2 gouttes d'huile neutre sur 1 feuille de papier absorbant, puis frotter doucement l'intérieur et l'extérieur de la poêle</td><td>Surface légèrement brillante, sans flaque ; papier bruni : normal</td><td class="v">[Image à insérer]</td></tr>
+<tr><td class="c">5</td><td class="lv n">●</td><td class="nat ng">Geste</td><td>Ranger la poêle à sa place, au sec</td><td>Poêle rangée, rien d'humide posé dessus</td><td class="v">[Image à insérer]</td></tr>
+</table>
+<div class="cle"><h3>Étape clé · geste 3 : sécher sur la plaque (à confirmer)</h3>
+<p><b>Pourquoi elle est clé</b> : le séchage prend l'essentiel des 2 à 3 min, et une poêle mal séchée rouille.</p>
+<table><tr><th style="width:42%">À quoi s'attendre</th><th>Ce qui aide</th></tr><tr><td>Petite tache orangée</td><td>Frotter au gros sel, rincer, puis reprendre le séchage.</td></tr></table>
+<p><b>Quand s'arrêter</b> : quand il ne reste plus aucune goutte d'eau, même sur les bords.</p><p><b>Ce qui change la difficulté</b> : le fond de la poêle change le foyer à utiliser (14,5 cm ou 28 cm).</p></div>
+
+<p class="note"><i>Le mot du chef : une poêle en acier, c'est comme une réputation, ça se culotte en une heure et ça se ruine en une nuit de trempage.</i></p>
 
 <h3>Produits intermédiaires (repères en cours de route)</h3>
 <table>
@@ -198,7 +228,7 @@ figcaption { font-size: 7.8pt; color: #6b8794; }
 <tr><td>Poêle sèche</td><td>Après 1 à 2 min sur la plaque</td><td>Plus aucune goutte d'eau, même sur les bords</td><td class="v">[Image à insérer]</td></tr>
 </table>
 
-<h2>3 · À la fin</h2>
+<h2 style="break-before:page">3 · À la fin</h2>
 <h3>Produit fini = résultat attendu</h3>
 <table>
 <tr><th style="width:20%">Produit fini</th><th style="width:10%">Quantité</th><th>Aspect attendu = sortie vérifiable</th><th style="width:16%">Visuel</th></tr>
@@ -214,6 +244,12 @@ figcaption { font-size: 7.8pt; color: #6b8794; }
 <p class="note"><i>Le mot du chef : la poêle noircit ? C'est le culottage, pas la peine d'appeler le service après-vente.</i></p>
 <p>Les écarts et leur traitement figurent dans le tableau du mémento. Gravité : mineure = écart ponctuel corrigé sur place par la personne qui fait l'entretien ; récurrente = écart qui revient et appelle une analyse de cause ; majeure = poêle à remettre en état avant usage.</p>
 
+<h3>Checklist : à ne pas oublier avant de terminer</h3>
+<ul class="chk">
+<li>Plaque à induction éteinte</li>
+<li>Rien d'humide posé sur la poêle</li>
+</ul>
+
 <h3>Indicateur et enregistrement</h3>
 <ul>
 <li><b>Indicateur</b> : nombre de reprises complètes du culottage (MOP-CUIS-001) par an · cible : 0</li>
@@ -226,7 +262,7 @@ figcaption { font-size: 7.8pt; color: #6b8794; }
 <table>
 <tr><th style="width:18%">Terme</th><th style="width:50%">Définition</th><th>Comment faire</th></tr>
 <tr><td>Culottage</td><td>Couche brune formée par l'huile cuite à haute température ; elle protège l'acier de la rouille et rend la poêle antiadhésive</td><td>Création ou reprise complète : MOP-CUIS-001</td></tr>
-<tr><td>Voile d'huile</td><td>Couche d'huile si fine que la surface paraît juste brillante, sans flaque</td><td>Geste 4 : 2 ou 3 gouttes étalées au papier absorbant</td></tr>
+<tr><td>Voile d'huile</td><td>Couche d'huile si fine que la surface paraît juste brillante, sans flaque</td><td>Geste 4 : 2 gouttes étalées au papier absorbant, à l'intérieur et à l'extérieur</td></tr>
 <tr><td>Booster</td><td>Fonction de la plaque qui pousse un foyer au-delà de sa puissance maximale pendant quelques minutes</td><td>—</td></tr>
 </table>
 
@@ -235,7 +271,7 @@ figcaption { font-size: 7.8pt; color: #6b8794; }
 <p>Aucune option de surqualité identifiée à ce jour : le déroulé principal suffit.</p>
 <h3>Règles de rédaction (pour le rédacteur)</h3>
 <p class="note">Ce sont celles de la « Fiche standard de mode opératoire », sans exception.</p>
-<div class="foot">Lumenescit · Discerner dans la complexité</div>
+<div class="foot">Lumenescit · Faire émerger la clarté de la complexité</div>
 </div>
 </section>
 
@@ -255,7 +291,7 @@ figcaption { font-size: 7.8pt; color: #6b8794; }
    <li>Papier absorbant – 1 feuille</li>
    <li>Gant ou manique</li></ul></div>
  </div>
- <div class="bref"><b>En bref</b> : rincer sans produit, sécher sur la plaque, un voile d'huile, ranger au sec. Jamais de lave-vaisselle, de trempage ni de séchage à l'air.</div>
+ <div class="bref"><b>En bref</b> : rincer sans produit, sécher sur la plaque, un voile d'huile, ranger au sec. Jamais de lave-vaisselle, de trempage prolongé ni de séchage à l'air.</div>
  <div class="foot"><img class="qrimg" src="qr.svg" alt="QR code vers le mode opératoire"><div><b>Mode opératoire complet</b> : gestes, mémento et tableau des écarts. Cette check-list reprend la partie « 1 · Avant de commencer ».</div></div>
 </div>
 <div class="cl">
@@ -263,17 +299,19 @@ figcaption { font-size: 7.8pt; color: #6b8794; }
  <div class="cols" style="margin-top:3mm">
   <div><h4>Les 5 gestes</h4><ol class="steps">
    <li><b>Rincer</b> tiède à l'eau chaude, sans produit, face jaune</li>
-   <li><b>Résidu collé ?</b> Fond d'eau dans la poêle, 1 min sur la plaque à induction, racler à la spatule en bois</li>
+   <li><b>Résidu collé ?</b> Fond d'eau dans la poêle, 1 min sur la plaque à induction, racler à la spatule en bois ; s'il résiste, tremper 5 min</li>
    <li><b>Sécher</b> sur la plaque à induction, puissance moyenne, 1 à 2 min</li>
-   <li><b>Éteindre</b>, verser 2 ou 3 gouttes d'huile, étaler au papier</li>
+   <li><b>Éteindre</b>, mettre 2 gouttes d'huile sur le papier, frotter intérieur et extérieur</li>
    <li><b>Ranger</b> au sec, rien d'humide dessus</li></ol></div>
   <div><h4>Jamais</h4><ul class="no">
    <li>Lave-vaisselle</li>
-   <li>Trempage dans l'évier</li>
+   <li>Trempage de plus de 5 min</li>
+   <li>Tomate, vin blanc, citron</li>
+   <li>Aliments laissés dans la poêle</li>
    <li>Séchage à l'air libre</li>
    <li>Poêle brûlante sous l'eau froide</li>
    <li>Booster ou puissance maxi à vide</li></ul>
-   <h4 style="margin-top:2mm">C'est normal</h4><p style="font-size:10pt">La poêle noircit : c'est le culottage.</p></div>
+   <h4 style="margin-top:2mm">C'est normal</h4><p style="font-size:10pt">La poêle noircit, le papier brunit : c'est le culottage.</p></div>
  </div>
  <div class="alert"><b>Je préviens Karine</b> si ça accroche de plus en plus, si la rouille s'étend ou si la poêle bascule sur la plaque.</div>
 </div>
