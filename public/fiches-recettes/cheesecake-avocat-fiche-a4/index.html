@@ -1,0 +1,167 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOP-CUIS-018 — Cheesecake à l'avocat selon Karine</title>
+<meta name="claude:search" content="Fiche mode opératoire A4 imprimable pour un cheesecake à l'avocat et au citron vert, sans cuisson et sans crème. Cartouche, matières premières vers produit fini, liste de courses, logigramme, déroulement chronométré, points de contrôle et non-conformités. Textes modifiables au clic.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page { size:A4; margin:0; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:'Source Sans 3',sans-serif; color:#0B4A66; font-size:9.5pt; line-height:1.3; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.sheet { width:210mm; min-height:296mm; padding:11mm 14mm 9mm; display:flex; flex-direction:column; }
+.head { display:grid; grid-template-columns:28mm 1fr auto; align-items:center; gap:5mm; background:#F1E8D9; border-radius:5px; padding:3mm 6mm; border-bottom:3px solid #0B4A66; }
+.head img { width:28mm; display:block; }
+.name { font-size:18pt; font-weight:700; letter-spacing:.8px; line-height:1.1; }
+.tag { font-size:8.5pt; color:#045B62; max-width:62mm; }
+.head h1 { font-size:14pt; line-height:1.15; margin:0; text-align:right; }
+.acc { color:#FD5203; }
+.cart { display:grid; grid-template-columns:1fr 1fr 1fr; gap:1.5mm 5mm; margin:3mm 0 1mm; font-size:9pt; border-bottom:1px solid #F1E8D9; padding-bottom:2.5mm; }
+b.l, .cart b { display:block; color:#045B62; font-size:7.6pt; text-transform:uppercase; letter-spacing:.6px; }
+.ptitle { display:flex; align-items:center; gap:4mm; border-bottom:3px solid #FD5203; padding-bottom:1.2mm; margin-top:3mm; }
+.ref { background:#0B4A66; color:#fff; font-weight:700; font-size:9pt; padding:1mm 3mm; border-radius:3px; white-space:nowrap; }
+h2 { font-size:14pt; margin:0; flex:1; }
+.pfacts { display:flex; gap:6mm; margin-top:1.5mm; font-size:8.8pt; flex-wrap:wrap; } .pfacts b.l { display:inline; margin-right:1.5mm; }
+.meta { display:grid; grid-template-columns:1fr 1fr 1fr 1.1fr; gap:2.5mm; margin-top:2mm; font-size:8.3pt; line-height:1.25; }
+.meta div, .kpi { background:#F1E8D9; padding:1.6mm 3mm; border-radius:3px; }
+h3 { font-size:8.6pt; text-transform:uppercase; letter-spacing:.8px; color:#045B62; margin:3mm 0 1.2mm; padding-bottom:.6mm; border-bottom:1px solid #F1E8D9; }
+table { width:100%; border-collapse:collapse; font-size:9pt; }
+th { background:#045B62; color:#fff; text-align:left; padding:1mm 2.5mm; font-weight:600; }
+td { padding:.8mm 2.5mm; border-bottom:1px solid #e3d9c6; height:5.6mm; }
+tbody tr:nth-child(even) td { background:#faf6ef; }
+.two { display:grid; grid-template-columns:62mm 1fr; gap:6mm; }
+.band { display:flex; align-items:stretch; gap:1.5mm; }
+.grp { background:#fbf8f2; border:1px solid #e3d9c6; border-radius:4px; padding:1.2mm 1.5mm 1.5mm; }
+.g1 { flex:4.3; } .g2 { flex:1.25; border-color:#045B6255; } .g3 { flex:1.25; border:1.5px solid #FD5203; background:#fff7f2; }
+.gt { font-size:7.2pt; font-weight:700; text-transform:uppercase; letter-spacing:.5px; color:#045B62; margin-bottom:.8mm; }
+.g3 .gt { color:#FD5203; } .gt span { text-transform:none; font-weight:400; letter-spacing:0; }
+.band .row { display:flex; gap:1.5mm; }
+.it { flex:1; text-align:center; font-size:7pt; line-height:1.15; min-width:0; }
+.it { display:flex; flex-direction:column; } .it .nm { order:-1; margin:0 0 .5mm; }
+.pic { height:13mm; border:1.2px dashed #045B6288; border-radius:3px; display:flex; align-items:center; justify-content:center; font-size:6.5pt; color:#045B62; cursor:pointer; background:#fff; overflow:hidden; }
+.pic img { max-width:100%; max-height:100%; }
+.pic.has { border:none; background:none; }
+.nm { font-weight:700; font-size:7.4pt; margin-top:.5mm; } .qt { color:#045B62; font-weight:600; } .cr { color:#4d6470; font-style:italic; }
+.arrow { align-self:center; color:#FD5203; font-size:12pt; font-weight:700; }
+.lv { display:inline-block; width:3.8mm; height:3.8mm; vertical-align:-0.8mm; cursor:pointer; }
+.lv svg { width:100%; height:100%; display:block; }
+.lv.E .n, .lv.N .e { display:none; }
+.fbox { position:relative; }
+.lv.fl { position:absolute; top:-1.8mm; right:-1.8mm; }
+.leg { font-size:8.5pt; margin-top:3mm; background:#F1E8D9; border-radius:3px; padding:1.6mm 3mm; display:flex; gap:5mm; align-items:center; flex-wrap:wrap; }
+.leg b { color:#045B62; font-size:7.6pt; text-transform:uppercase; letter-spacing:.6px; }
+.leg .lv { cursor:default; }
+.flow { display:flex; flex-direction:column; align-items:center; position:relative; padding-right:14mm; }
+.pill { background:#0B4A66; color:#fff; border-radius:20px; padding:1.1mm 4mm; font-weight:600; text-align:center; width:44mm; }
+.pill.end { background:#FD5203; }
+.fbox { border:1.4px solid #045B62; border-radius:3px; padding:.7mm 2mm; width:42mm; text-align:center; font-size:8.2pt; }
+.arr { width:0; height:2.6mm; border-left:1.5px solid #0B4A66; position:relative; }
+.arr::after { content:""; position:absolute; left:-4px; bottom:-1px; border:3.5px solid transparent; border-top:5px solid #0B4A66; }
+.dia { width:12.5mm; height:12.5mm; transform:rotate(45deg); background:#F1E8D9; border:1.6px solid #FD5203; display:flex; align-items:center; justify-content:center; margin:2.8mm 0 3mm; }
+.dia > span { transform:rotate(-45deg); font-weight:700; font-size:7.2pt; line-height:1.05; text-align:center; width:16mm; display:block; }
+.lab { font-size:8pt; font-weight:700; color:#045B62; align-self:center; margin-left:8mm; line-height:1; }
+.ko { position:absolute; right:-4mm; bottom:10mm; width:22mm; border:1.4px dashed #FD5203; color:#FD5203; border-radius:3px; padding:1.2mm; font-size:7.8pt; font-weight:600; text-align:center; background:#fff; }
+.ko::before { content:"Non →"; display:block; font-size:7.5pt; }
+ol.steps { margin:0; padding:0; list-style:none; counter-reset:s; }
+ol.steps li { counter-increment:s; position:relative; padding:0 0 1.2mm 8mm; min-height:6mm; }
+ol.steps li::before { content:counter(s); position:absolute; left:0; top:0; width:5.5mm; height:5.5mm; border-radius:50%; background:#045B62; color:#fff; font-weight:700; font-size:8.5pt; text-align:center; line-height:5.5mm; }
+ol.steps li.key { border:1.6px solid #FD5203; border-radius:3px; background:#fff7f2; padding:1mm 2mm 1mm 8mm; margin:0 0 1.2mm; }
+ol.steps li.key::before { background:#FD5203; left:1mm; top:1mm; }
+ol.steps .lv { margin-right:.6mm; }
+ul.checks { list-style:none; margin:0; padding:0; }
+ul.checks li { padding:.6mm 0; display:flex; gap:3mm; align-items:center; }
+.box { width:3.6mm; height:3.6mm; border:1.5px solid #FD5203; flex:none; }
+.badge { font-size:8pt; font-weight:700; padding:.3mm 2mm; border-radius:8px; white-space:nowrap; }
+.g-min { background:#d9ecec; color:#045B62; } .g-rec { background:#F1E8D9; border:1px solid #0B4A66; } .g-maj { background:#FD5203; color:#fff; }
+.p2 { break-after:page; height:0; margin:5mm 0; }
+@media print { .sheet { display:block; padding:0 14mm; } @page { margin:9mm 0 8mm; } .p2 { margin:0; } }
+.foot { margin-top:3mm; padding-top:2mm; display:grid; grid-template-columns:1fr 1fr; gap:5mm; }
+.foot > div { background:#F1E8D9; border-left:3px solid #045B62; border-radius:3px; padding:1.8mm 4mm; }
+.qr { display:flex; gap:3mm; align-items:center; border-left-color:#0B4A66!important; }
+.qrph { width:15mm; height:15mm; flex:none; border:1.5px dashed #045B62; display:flex; align-items:center; justify-content:center; text-align:center; font-size:7pt; color:#045B62; background:#fff; }
+.sig { display:flex; justify-content:space-between; font-size:8pt; color:#0B4A66; margin-top:2mm; }
+.tb { position:sticky; top:0; z-index:10; background:#0B4A66; color:#fff; font-size:13px; padding:8px 14px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+.tb button { background:#FD5203; color:#fff; border:0; border-radius:4px; padding:5px 10px; font:600 12px 'Source Sans 3',sans-serif; cursor:pointer; }
+.tb .s { opacity:.85; }
+.ph { outline:none; border-radius:2px; }
+.ph:hover { background:rgba(253,82,3,.08); }
+.ph:focus { background:rgba(253,82,3,.12); }
+.ph:empty::before { content:"…"; color:#9bb; }
+@media screen { body { background:#e9e4da; } .sheet { background:#fff; margin:18px auto; box-shadow:0 2px 12px rgba(0,0,0,.15); } }
+@media screen and (max-width:800px) { .sheet { width:100%; margin:0; padding:5mm; } .two,.meta,.cart { grid-template-columns:1fr; } .band { flex-direction:column; } .arrow { transform:rotate(90deg); } }
+@media print { .tb { display:none; } .ph:hover,.ph:focus { background:none; } }
+.cm{display:grid;grid-template-columns:1fr 46mm;gap:6mm}.cm img{width:46mm;display:block;border-radius:3px}@media screen and (max-width:800px){.cm{grid-template-columns:1fr}.cm img{width:100%}}
+.ko{bottom:auto}
+</style></head><body>
+<div class="tb"><b>Mode opératoire – Cheesecake à l'avocat selon Karine</b><span class="s">Cliquez sur un texte pour le modifier. Vos saisies restent enregistrées dans ce navigateur.</span><button id="rst">Revenir à la version d'origine</button></div>
+<div class="sheet">
+<div class="head"><img src="logo_aquarelle.png" alt="Logo Lumenescit"><div><div class="name">Lumenescit</div><div class="tag">Accompagnement en performance humaine et organisationnelle · Mise en action</div></div>
+<h1><span class="ph" contenteditable="true">Modes opératoires</span><br><span class="acc"><span class="ph" contenteditable="true">Cuisine du quotidien</span></span></h1></div>
+<div class="cart">
+<div><b>Procédure de rattachement</b><span class="ph" contenteditable="true">Repas familial · préparation du dessert</span></div>
+<div><b>Pilote</b><span class="ph" contenteditable="true">Karine</span></div>
+<div><b>Rédaction et validation</b><span class="ph" contenteditable="true">Claude · Karine</span></div>
+<div><b>Version</b><span class="ph" contenteditable="true">1.3 – 01/01/2027 (5 feuilles de gélatine, 1 citron vert, moule de 24 cm confirmé)</span></div>
+<div><b>Recette d'origine</b><span class="ph" contenteditable="true">« Cheesecake à l'avocat », fiche Mes recettes Picard, série Hello America !</span></div>
+<div><b>Adaptations de Karine</b><span class="ph" contenteditable="true">3 avocats frais au lieu des surgelés · moule à charnière au lieu du cercle · sans crème liquide ni chantilly · 80 g de beurre au lieu de 120 g · 300 g de Philadelphia dans la purée d'avocat au lieu de 200 g · 5 feuilles de gélatine au lieu de 8</span></div>
+</div>
+<div class="ptitle"><span class="ref"><span class="ph" contenteditable="true">MOP-CUIS-018</span></span><h2><span class="ph" contenteditable="true">Cheesecake à l'avocat selon Karine</span></h2></div>
+<div class="pfacts"><span><b class="l">Niveau</b><span class="ph" contenteditable="true">Novice, sauf l'étape clé « Incorporer la gélatine »</span></span><span><b class="l">Pour</b><span class="ph" contenteditable="true">4 personnes (selon la recette d'origine)</span></span><span><b class="l">Préparation</b><span class="ph" contenteditable="true">25 min</span></span><span><b class="l">Réfrigération</b><span class="ph" contenteditable="true">3 h</span></span><span><b class="l">Cuisson</b><span class="ph" contenteditable="true">Aucune</span></span></div>
+<div class="meta">
+<div><b class="l">Objet</b><span class="ph" contenteditable="true">Servir un cheesecake sans cuisson, lisse, bien pris, au goût franc de citron vert</span></div>
+<div><b class="l">Fait générateur</b><span class="ph" contenteditable="true">Dessert à préparer au moins 3 h 30 avant de servir</span></div>
+<div><b class="l">Ressources matérielles</b><span class="ph" contenteditable="true">Mixeur, moule à charnière de 24 cm, papier sulfurisé, saladier, bol, micro-ondes, râpe fine, presse-agrumes, maryse, couteau, cuillère</span></div>
+<div><b class="l">Indicateur</b><span class="ph" contenteditable="true">Part qui se tient à la découpe · cible 100 %</span></div>
+</div>
+<h3>Ressources matières et repères visuels</h3><div class="band"><div class="grp g1"><div class="gt">1 · Matières premières <span>(à l'achat)</span></div><div class="row"><div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Avocats frais</span></div><div class="qt"><span class="ph" contenteditable="true">3 avocats (600 g)</span></div><div class="cr"><span class="ph" contenteditable="true">Nature, mûrs, souples sous le doigt</span></div></div><div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Biscuits, beurre</span></div><div class="qt"><span class="ph" contenteditable="true">340 g · 80 g</span></div><div class="cr"><span class="ph" contenteditable="true">Petit-beurre au chocolat au lait ; beurre fondu</span></div></div><div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Philadelphia, sucre</span></div><div class="qt"><span class="ph" contenteditable="true">300 g · 40 g</span></div><div class="cr"><span class="ph" contenteditable="true">Sucre de canne complet en poudre</span></div></div><div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Citron vert, gélatine</span></div><div class="qt"><span class="ph" contenteditable="true">1 citron · 5 feuilles</span></div><div class="cr"><span class="ph" contenteditable="true">Citron non traité : zeste et jus</span></div></div></div></div><div class="arrow">➜</div><div class="grp g2"><div class="gt">2 · Produits intermédiaires</div><div class="row"><div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Fond de biscuit + crème à l'avocat</span></div><div class="qt"><span class="ph" contenteditable="true">Fond tassé, au frais</span></div><div class="cr"><span class="ph" contenteditable="true">Crème verte, lisse, sans grumeau</span></div></div></div></div><div class="arrow">➜</div><div class="grp g3"><div class="gt">3 · Produit fini</div><div class="row"><div class="it"><div class="pic" title="Cliquer pour insérer une image"><span>Visuel<br>à insérer</span></div><div class="nm"><span class="ph" contenteditable="true">Cheesecake démoulé</span></div><div class="qt"><span class="ph" contenteditable="true">Ø 24 cm</span></div><div class="cr"><span class="ph" contenteditable="true">Bien pris, zeste dessus</span></div></div></div></div></div>
+<div class="cm"><div><h3>Liste de courses</h3><table><thead><tr><th style="width:34mm">Rayon</th><th>À acheter</th></tr></thead><tbody><tr><td><b><span class="ph" contenteditable="true">Biscuits</span></b></td><td><span class="ph" contenteditable="true">340 g de petit-beurre au chocolat au lait</span></td></tr><tr><td><b><span class="ph" contenteditable="true">Frais</span></b></td><td><span class="ph" contenteditable="true">300 g de Philadelphia · 80 g de beurre</span></td></tr><tr><td><b><span class="ph" contenteditable="true">Fruits et légumes</span></b></td><td><span class="ph" contenteditable="true">3 avocats frais mûrs (600 g) · 1 citron vert non traité</span></td></tr><tr><td><b><span class="ph" contenteditable="true">Épicerie</span></b></td><td><span class="ph" contenteditable="true">5 feuilles de gélatine · 40 g de sucre de canne complet en poudre</span></td></tr></tbody></table></div><div><h3>Moule à utiliser</h3><img src="moule.jpg" alt="Moule rond à charnière, revêtement clair, fermeture métallique sur le côté"><div style="font-size:8pt"><span class="ph" contenteditable="true">Moule à charnière, 24 cm</span></div></div></div>
+<div class="leg"><b>Surqualité évitée</b><span class="ph" contenteditable="true">Pas de crème liquide ni de chantilly à monter : le Philadelphia et la purée d'avocat suffisent, et le batteur électrique reste au placard.</span></div>
+<input type="file" id="fpick" accept="image/*" style="display:none">
+<div class="foot"><div><b class="l">Domaine d'application</b><span class="ph" contenteditable="true">Moule à charnière de 24 cm, avocats frais</span><b class="l" style="margin-top:1mm">À confirmer au premier essai</b><span class="ph" contenteditable="true">Durées non chiffrées par la recette d'origine : 10 min pour ramollir la gélatine, 10 s au micro-ondes pour la fondre</span></div><div class="qr"><div class="qrph">QR code<br>à insérer</div><div><b class="l">Version numérique</b><span class="ph" contenteditable="true">Recueil des modes opératoires cuisine Lumenescit</span></div></div></div>
+<div class="p2"></div>
+<div class="two"><div><h3>Logigramme</h3><div class="flow"><div class="pill"><span class="ph" contenteditable="true">Dessert à servir</span></div><div class="arr"></div>
+<div class="fbox"><span class="ph" contenteditable="true">Mixer les biscuits et le beurre, tasser le fond, mettre au frais</span><span class="lv N fl"></span></div><div class="arr"></div>
+<div class="fbox"><span class="ph" contenteditable="true">Zester et presser le citron vert, ramollir la gélatine</span><span class="lv N fl"></span></div><div class="arr"></div>
+<div class="fbox"><span class="ph" contenteditable="true">Éplucher les avocats, les mixer avec Philadelphia, sucre et jus</span><span class="lv N fl"></span></div><div class="arr"></div>
+<div class="fbox"><span class="ph" contenteditable="true">Incorporer la gélatine fondue</span><span class="lv E fl"></span></div><div class="arr"></div>
+<div class="dia"><span class="ph" contenteditable="true">Crème lisse ?</span></div><div class="lab">Oui</div><div class="arr"></div>
+<div class="fbox"><span class="ph" contenteditable="true">Verser, réfrigérer 3 h</span><span class="lv N fl"></span></div><div class="arr"></div>
+<div class="fbox"><span class="ph" contenteditable="true">Démouler, parsemer de zeste</span><span class="lv N fl"></span></div><div class="arr"></div>
+<div class="pill end"><span class="ph" contenteditable="true">Servir aussitôt</span></div><div class="ko" id="ko"><span class="ph" contenteditable="true">Mixer de nouveau, recontrôler</span></div></div>
+<h3>Points de contrôle</h3><ul class="checks"><li><span class='box'></span><span class="ph" contenteditable="true">Avocats mûrs, souples sous le doigt</span></li><li><span class='box'></span><span class="ph" contenteditable="true">Fond de biscuit bien tassé, puis mis au réfrigérateur</span></li><li><span class='box'></span><span class="ph" contenteditable="true">Crème lisse, sans grumeau, avant de verser</span></li><li><span class='box'></span><span class="ph" contenteditable="true">3 h de réfrigération respectées avant de démouler</span></li></ul><div style="margin-top:1mm"><b>À ne pas oublier :</b> <span class="box" style="display:inline-block;vertical-align:-.6mm"></span> mixeur débranché et lavé · <span class="box" style="display:inline-block;vertical-align:-.6mm"></span> restes au réfrigérateur</div></div>
+<div><h3>Déroulement</h3><div class="leg" style="margin:0 0 1.2mm"><b>Qui peut le faire ?</b><span><span class="lv E"></span> Cuisinier avéré conseillé</span><span><span class="lv N"></span> Délégable à un novice</span></div><ol class="steps">
+<li><span class="lv N"></span> <span class="ph" contenteditable="true"><b>T-3 h 30</b> — Faire fondre 80 g de beurre. Mettre 340 g de biscuits petit-beurre au chocolat au lait dans le bol du mixeur, verser le beurre fondu dessus, puis mixer à pleine puissance. <i style="color:#4d6470">Le petit-beurre a traversé les siècles avec ses dents bien rangées. Il entre dans le mixeur en militaire. Il en ressort en philosophe : tout n'est que poussière.</i></span></li>
+<li><span class="lv N"></span> <span class="ph" contenteditable="true"><b>T-3 h 25</b> — Fermer la charnière du moule de 24 cm, puis poser un disque de papier sulfurisé au fond. Verser les biscuits mixés dans le moule, bien tasser, puis mettre au réfrigérateur. Laver le bol du mixeur.</span></li>
+<li><span class="lv N"></span> <span class="ph" contenteditable="true"><b>T-3 h 20</b> — Laver 1 citron vert. Râper finement le zeste et le réserver pour la fin, puis presser le citron.</span></li>
+<li><span class="lv N"></span> <span class="ph" contenteditable="true"><b>T-3 h 17</b> — Remplir un saladier d'eau froide, puis y plonger 5 feuilles de gélatine. Laisser ramollir 10 min.</span></li>
+<li><span class="lv N"></span> <span class="ph" contenteditable="true"><b>T-3 h 15</b> — Couper 3 avocats frais (600 g) en deux, retirer les noyaux, puis récupérer la chair à la cuillère. La mettre dans le bol du mixeur avec 300 g de Philadelphia et 40 g de sucre de canne complet. Mixer en purée lisse. Ajouter le jus du citron vert, puis mixer de nouveau. <i style="color:#4d6470">L'avocat est convoqué. Il plaide la salade, invoque la jurisprudence de la vinaigrette, réclame un confrère. Le dessert délibère : adopté à l'unanimité.</i></span></li>
+<li class="key"><span class="lv E"></span> <span class="ph" contenteditable="true"><b class="acc">ÉTAPE CLÉ (à confirmer)</b> · <b>T-3 h 07</b> — Égoutter les 5 feuilles en les pressant entre les mains. Les mettre dans un bol, puis les faire fondre 10 s au micro-ondes. Verser aussitôt la gélatine fondue dans la crème à l'avocat, puis mélanger le tout à la maryse. Contrôler avant de verser : la crème est lisse, sans grumeau. <b>Gélatine pas entièrement fondue :</b> Remettre 5 s au micro-ondes, sans la faire bouillir. <b>Grumeaux dans la crème :</b> La gélatine a figé trop vite : mixer de nouveau, puis recontrôler.</span></li>
+<li><span class="lv N"></span> <span class="ph" contenteditable="true"><b>T-3 h 05</b> — Sortir le fond de biscuit du réfrigérateur. Verser la crème à l'avocat dessus, puis remettre au réfrigérateur et laisser prendre 3 h. <i style="color:#4d6470">Le cheesecake se recueille dans le noir. Le cuisinier ouvre la porte « juste pour vérifier ». Puis une autre fois, pour vérifier qu'il avait bien vérifié. Le cheesecake, lui, garde son sang-froid.</i></span></li>
+<li><span class="lv N"></span> <span class="ph" contenteditable="true"><b>T-5 min</b> — <b>Précaution :</b> Ne pas appuyer la lame contre le moule : le revêtement se raye. Glisser la lame d'un couteau entre le cheesecake et le bord du moule, tout autour. Ouvrir la charnière, puis soulever le tour du moule délicatement. Laisser le cheesecake sur le fond du moule, puis parsemer du zeste de citron vert.</span></li>
+<li><span class="lv N"></span> <span class="ph" contenteditable="true"><b>T0</b> — Servir aussitôt.</span></li>
+</ol></div></div>
+<h3>Traitement des non-conformités</h3>
+<table><thead><tr><th>Non-conformité</th><th style="width:26mm">Gravité</th><th>Action corrective</th></tr></thead><tbody><tr><td><span class="ph" contenteditable="true">Fond de biscuit qui s'effrite à la découpe</span></td><td><span class="badge g-min">Mineure</span></td><td><span class="ph" contenteditable="true">Servir quand même. Prochaine fois : tasser davantage et laisser le fond au réfrigérateur jusqu'au moment de verser.</span></td></tr>
+<tr><td><span class="ph" contenteditable="true">Grumeaux de gélatine dans la crème</span></td><td><span class="badge g-rec">Récurrente</span></td><td><span class="ph" contenteditable="true">Mixer de nouveau avant de verser. Prochaine fois : verser la gélatine dès qu'elle est fondue.</span></td></tr>
+<tr><td><span class="ph" contenteditable="true">Cheesecake qui coule au démoulage</span></td><td><span class="badge g-maj">Majeure</span></td><td><span class="ph" contenteditable="true">Refermer la charnière et remettre 1 h au réfrigérateur. S'il ne prend toujours pas, le servir en verrines.</span></td></tr>
+</tbody></table>
+<div class="sig"><span>Lumenescit · Faire émerger la clarté de la complexité</span><span><span class="ph" contenteditable="true">Pages 1 et 2</span></span></div>
+</div>
+<script>
+{
+const SVG='<svg viewBox="0 0 20 20"><g class="e"><circle cx="10" cy="10" r="9" fill="#FD5203"/><polygon points="10.00,3.60 11.69,7.67 16.09,8.02 12.74,10.89 13.76,15.18 10.00,12.88 6.24,15.18 7.26,10.89 3.91,8.02 8.31,7.67" fill="#fff"/></g><g class="n"><circle cx="10" cy="10" r="8.2" fill="#fff" stroke="#045B62" stroke-width="1.8"/><circle cx="10" cy="10" r="3.2" fill="#045B62"/></g></svg>';
+document.querySelectorAll('.lv').forEach(function(b){b.innerHTML=SVG;if(!b.closest('.leg'))b.title="Cliquer : cuisinier avéré / novice";});
+{const f=document.querySelector('.flow'),d=f.querySelector('.dia'),k=document.getElementById('ko');const pos=()=>{k.style.top=(d.offsetTop+d.offsetHeight/2-k.offsetHeight/2)+'px'};pos();document.fonts&&document.fonts.ready.then(pos);addEventListener('beforeprint',pos);addEventListener('resize',pos);}
+var K="lumenescit-mop-cheesecake-avocat-v13";var els=[].slice.call(document.querySelectorAll('[contenteditable]'));
+try{var d=JSON.parse(localStorage.getItem(K)||"null");if(d&&d.length===els.length)els.forEach(function(e,i){e.innerHTML=d[i];});}catch(e){}
+function save(){try{localStorage.setItem(K,JSON.stringify(els.map(function(e){return e.innerHTML;})));}catch(e){}}
+els.forEach(function(e){e.addEventListener('input',save);});
+document.getElementById('rst').addEventListener('click',function(){try{localStorage.removeItem(K);localStorage.removeItem(K+"-lv");localStorage.removeItem(K+"-img");}catch(e){}location.reload();});
+var lvs=[].slice.call(document.querySelectorAll('.lv')).filter(function(b){return !b.closest('.leg');});
+try{var L=JSON.parse(localStorage.getItem(K+"-lv")||"null");if(L&&L.length===lvs.length)lvs.forEach(function(b,i){b.classList.remove("E","N");b.classList.add(L[i]);});}catch(e){}
+lvs.forEach(function(b){b.addEventListener('click',function(){var e=b.classList.contains("E");b.classList.toggle("E",!e);b.classList.toggle("N",e);try{localStorage.setItem(K+"-lv",JSON.stringify(lvs.map(function(x){return x.classList.contains("E")?"E":"N";})));}catch(err){}});});
+var pics=[].slice.call(document.querySelectorAll('.pic')),fp=document.getElementById('fpick'),cur=null;
+function setImg(p,src){p.innerHTML='<img alt="">';p.firstChild.src=src;p.classList.add('has');}
+try{var I=JSON.parse(localStorage.getItem(K+"-img")||"null");if(I)pics.forEach(function(p,i){if(I[i])setImg(p,I[i]);});}catch(e){}
+pics.forEach(function(p){p.addEventListener('click',function(){cur=p;fp.value="";fp.click();});});
+fp.addEventListener('change',function(){var f=fp.files&&fp.files[0];if(!f||!cur)return;var r=new FileReader();r.onload=function(){setImg(cur,r.result);try{localStorage.setItem(K+"-img",JSON.stringify(pics.map(function(p){var im=p.querySelector('img');return im?im.src:null;})));}catch(e){}};r.readAsDataURL(f);});
+}
+</script>
+</body></html>
