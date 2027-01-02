@@ -45,51 +45,64 @@ const pointsDeDepart = [
   },
 ];
 
-const accompagnements = [
+type Accompagnement = { id?: string; titre: string; description: string; details?: string[][] };
+
+/** Accompagnements rangés sous les trois verbes, comme les points de départ (02/01/2027). */
+const themes: { nom: string; offres: Accompagnement[] }[] = [
   {
-    id: 'o-besoin',
-    titre: 'Expression et formalisation du besoin',
-    description:
-      'Clarifier ce dont vous avez vraiment besoin, et vous orienter vers le bon professionnel : expert technique, industriel, psychologue…',
-  },
-  {
-    titre: "Définition d'un processus de service",
-    description:
-      'Votre équipe construit elle-même son futur processus, avec ses rôles et ses prérequis, grâce à des outils visuels et des métaphores.',
-    details: [
-      ['Outils', 'SIPOC, carte de flux, répartition des rôles.'],
-      ['Livrable', 'le processus cible et la liste des prérequis (ressources, formation, procédures).'],
+    nom: 'Rendre visible ce qui bloque',
+    offres: [
+      {
+        id: 'o-besoin',
+        titre: 'Expression et formalisation du besoin',
+        description:
+          'Clarifier ce dont vous avez vraiment besoin, et vous orienter vers le bon professionnel : expert technique, industriel, psychologue…',
+      },
     ],
   },
   {
-    titre: 'Faire de votre stratégie un outil de pilotage concret',
-    description:
-      'Construire avec vos équipes un cap à 3-5 ans, ou clarifier celui que vous avez déjà, puis le suivre dans la durée.',
-    details: [
-      ['Démarche', 'chaque contributeur porte un axe, la restitution se fait par phase pour que la direction compare et arbitre.'],
-      ['Livrables', 'le document de stratégie (état des lieux, axes et objectifs datés, feuille de route, gouvernance, indicateurs) et son fichier de pilotage (plan de collecte, Gantt).'],
+    nom: 'Prioriser les actions',
+    offres: [
+      {
+        titre: 'Faire de votre stratégie un outil de pilotage concret',
+        description:
+          'Construire avec vos équipes un cap à 3-5 ans, ou clarifier celui que vous avez déjà, puis le suivre dans la durée.',
+        details: [
+          ['Démarche', 'chaque contributeur porte un axe, la restitution se fait par phase pour que la direction compare et arbitre.'],
+          ['Livrables', 'le document de stratégie (état des lieux, axes et objectifs datés, feuille de route, gouvernance, indicateurs) et son fichier de pilotage (plan de collecte, Gantt).'],
+        ],
+      },
+      {
+        titre: 'Chantier Lean sur un manque de ressources',
+        description: 'Intervenir dans une équipe qui manque de ressources pour dégager des gains concrets.',
+      },
     ],
   },
   {
-    titre: "Mise en place d'un processus de gestion de projet",
-    description:
-      'Structurer votre gestion de projet : un sujet complexe, qui ne se pilote pas comme une ligne de production.',
+    nom: 'Faire tenir les décisions',
+    offres: [
+      {
+        titre: "Définition d'un processus de service",
+        description:
+          'Votre équipe construit elle-même son futur processus, avec ses rôles et ses prérequis, grâce à des outils visuels et des métaphores.',
+        details: [
+          ['Outils', 'SIPOC, carte de flux, répartition des rôles.'],
+          ['Livrable', 'le processus cible et la liste des prérequis (ressources, formation, procédures).'],
+        ],
+      },
+      {
+        titre: "Mise en place d'un processus de gestion de projet",
+        description:
+          'Structurer votre gestion de projet : un sujet complexe, qui ne se pilote pas comme une ligne de production.',
+      },
+      {
+        titre: 'Accompagnement de plans de transformation',
+        description:
+          'Aider vos équipes à se projeter dans la future organisation, pour que la transformation soit comprise et adoptée.',
+      },
+    ],
   },
-  {
-    titre: 'Accompagnement de plans de transformation',
-    description:
-      'Aider vos équipes à se projeter dans la future organisation, pour que la transformation soit comprise et adoptée.',
-  },
-  {
-    titre: 'Chantier Lean sur un manque de ressources',
-    description: 'Intervenir dans une équipe qui manque de ressources pour dégager des gains concrets.',
-  },
-  {
-    titre: 'Séances courtes en visio',
-    description:
-      'Des interventions à distance sur des formats courts, par exemple une demi-heure pour recadrer une situation.',
-  },
-] as { id?: string; titre: string; description: string; details?: string[][] }[];
+];
 
 /** Parcours (source : profil LinkedIn exporté le 03/12/2026). */
 const parcours = [
@@ -250,28 +263,39 @@ const competences = [
       <p class="depart">Quel que soit votre point de départ, on commence par faire le point.</p>
 
       <h3 class="groupe">Les accompagnements</h3>
-      <div class="liste">
-        {accompagnements.map((a) => (
-          <details class="offre" id={a.id}>
-            <summary>{a.titre}</summary>
-            <div class="corps">
-              <p>{a.description}</p>
-              {a.details && (
-                <ul>
-                  {a.details.map(([k, v]) => (
-                    <li>
-                      <strong>{k} :</strong> {v}
-                    </li>
-                  ))}
-                </ul>
-              )}
-              <a class="lien" href="#contact" data-m={mailR} data-s={a.titre}>
-                En parler →
-              </a>
-            </div>
-          </details>
-        ))}
-      </div>
+      {themes.map((t) => (
+        <div class="theme">
+          <h4 class="etiquette">{t.nom}</h4>
+          <div class="liste">
+            {t.offres.map((a) => (
+              <details class="offre" id={a.id}>
+                <summary>{a.titre}</summary>
+                <div class="corps">
+                  <p>{a.description}</p>
+                  {a.details && (
+                    <ul>
+                      {a.details.map(([k, v]) => (
+                        <li>
+                          <strong>{k} :</strong> {v}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  <a class="lien" href="#contact" data-m={mailR} data-s={a.titre}>
+                    En parler →
+                  </a>
+                </div>
+              </details>
+            ))}
+          </div>
+        </div>
+      ))}
+
+      <p class="format">
+        <strong>Possible aussi en séances courtes, en visio :</strong> par exemple une demi-heure pour recadrer une
+        situation.{' '}
+        <a href="#contact" data-m={mailR} data-s="Séance courte en visio">En parler →</a>
+      </p>
 
       <p class="note">
         Vous ne savez pas quelle offre choisir ? <a href="#contact">Écrivez-moi</a> : on en parle ensemble.
@@ -762,6 +786,21 @@ const competences = [
     padding-left: 1.1rem;
     list-style: disc;
     font-size: 1rem;
+  }
+  .theme {
+    margin-top: 1.5rem;
+  }
+  .theme .etiquette {
+    display: inline-block;
+    margin: 0 0 0.75rem;
+  }
+  .format {
+    margin: 1.75rem 0 0;
+    font-size: 1rem;
+  }
+  .format a {
+    font-weight: 600;
+    text-decoration: underline;
   }
   .liste {
     display: flex;
