@@ -11,38 +11,38 @@ const mailR = site.contact.email.split('').reverse().join('');
 
 /** Besoins cliquables : chaque phrase renvoie vers l'offre correspondante. */
 const besoins = [
-  { cible: 'o-audit', texte: "J'ai besoin d'un état des lieux de mon service" },
-  { cible: 'o-diagnostic', texte: 'Je ne sais plus par où commencer' },
-  { cible: 'o-controle', texte: 'Je passe mon temps à gérer les urgences' },
+  { cible: 'o-audit', texte: "Ça coince, mais je ne sais pas d'où ça vient" },
+  { cible: 'o-priorites', texte: 'Tout est urgent, je ne sais plus par où commencer' },
+  { cible: 'o-decisions', texte: 'On décide, mais rien ne change' },
   { cible: 'o-durable', texte: 'Je veux que mon service fonctionne mieux' },
   { cible: 'o-besoin', texte: "Je n'arrive pas à me faire comprendre de mon prestataire" },
 ];
 
-/** Points de départ (source : « Activité Lean management : présentation et offre de services »). */
+/** Points de départ : un par verbe de la ligne « rendre visible, prioriser, faire tenir » (02/01/2027). */
 const pointsDeDepart = [
   {
     id: 'o-audit',
-    etiquette: 'Pour commencer',
-    titre: "État des lieux de l'organisation et des équipes",
-    besoin: "J'ai besoin d'un état des lieux de mon service",
-    description:
-      "Un état des lieux d'un premier service : comment les personnes et l'organisation fonctionnent aujourd'hui.",
-    resultat: "une photographie claire, à partir de laquelle vous décidez d'aller plus loin, ou non.",
+    etiquette: 'Rendre visible ce qui bloque',
+    titre: 'État des lieux',
+    besoin: "Ça coince, mais je ne sais pas d'où ça vient",
+    description: "Regarder comment les personnes et l'organisation fonctionnent aujourd'hui, sur le terrain.",
+    resultat: "les blocages et leurs causes, faits à l'appui.",
   },
   {
-    id: 'o-diagnostic',
-    titre: 'Diagnostic',
-    besoin: 'Je ne sais plus par où commencer',
-    description:
-      "Identifier ce qui fait perdre du temps et de l'énergie, puis bâtir avec vous un plan d'actions priorisées.",
-    resultat: 'comprendre et prioriser.',
-  },
-  {
-    id: 'o-controle',
-    titre: 'Reprendre la main',
-    besoin: 'Je passe mon temps à gérer les urgences',
+    id: 'o-priorites',
+    etiquette: 'Prioriser les actions',
+    titre: "Plan d'action priorisé",
+    besoin: 'Tout est urgent, je ne sais plus par où commencer',
     description: 'Sortir du mode pompier et retrouver du temps pour piloter, avec vos équipes.',
-    resultat: 'retrouver une organisation maîtrisée.',
+    resultat: 'les quelques actions à fort impact, et ce que vous pouvez arrêter.',
+  },
+  {
+    id: 'o-decisions',
+    etiquette: 'Faire tenir les décisions',
+    titre: 'Suivi des décisions',
+    besoin: 'On décide, mais rien ne change',
+    description: 'Mettre en place un suivi simple, que vos équipes font vivre.',
+    resultat: "qui fait quoi, pour quand, et des points d'avancement réguliers.",
   },
 ];
 
@@ -185,7 +185,7 @@ const competences = [
     <div class="wrap">
       <div class="sens-intro">
         <div>
-          <h2>J'entrevois la lumière</h2>
+          <h2>Voir le bout du tunnel</h2>
           <hr class="accent" />
           <p class="punchline">Y voir clair, décider, faire durer.</p>
         </div>
@@ -253,6 +253,8 @@ const competences = [
           </article>
         ))}
       </div>
+
+      <p class="depart">Quel que soit votre point de départ, on commence par faire le point.</p>
 
       <h3 class="groupe">Les accompagnements</h3>
       <div class="liste">
@@ -722,6 +724,11 @@ const competences = [
     background: var(--color-accent);
     border-radius: 4px;
     padding: 0.15rem 0.5rem;
+  }
+  .depart {
+    margin: 1.5rem 0 0;
+    font-weight: 600;
+    color: var(--color-primary);
   }
   details.offre {
     display: block;
