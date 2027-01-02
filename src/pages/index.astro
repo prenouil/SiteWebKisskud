@@ -24,7 +24,8 @@ const pointsDeDepart = [
     etiquette: 'Rendre visible ce qui bloque',
     titre: 'État des lieux',
     besoin: "Ça coince, mais je ne sais pas d'où ça vient",
-    description: "Regarder comment les personnes et l'organisation fonctionnent aujourd'hui, sur le terrain.",
+    description:
+      "Regarder, sur le terrain, comment les personnes et l'organisation fonctionnent aujourd'hui : un diagnostic de bon sens, appuyé sur le Lean et sur les exigences de l'ISO 9001.",
     resultat: "les blocages et leurs causes, faits à l'appui.",
   },
   {
@@ -45,7 +46,7 @@ const pointsDeDepart = [
   },
 ];
 
-type Accompagnement = { id?: string; titre: string; description: string; details?: string[][] };
+type Accompagnement = { id?: string; titre: string; description: string; details?: string[][]; rassurance?: string };
 
 /** Accompagnements rangés sous les trois verbes, comme les points de départ (02/01/2027). */
 const themes: { nom: string; offres: Accompagnement[] }[] = [
@@ -60,6 +61,7 @@ const themes: { nom: string; offres: Accompagnement[] }[] = [
           ['Outils', 'analyse de données, diagramme de Pareto (classer les causes de la plus lourde à la plus légère).'],
           ['Livrable', 'le classement de vos coûts ou de votre temps passé, et les premiers postes sur lesquels agir.'],
         ],
+        rassurance: 'Pas encore de chiffres ? On les construit ensemble.',
       },
       {
         id: 'o-besoin',
@@ -289,6 +291,11 @@ const competences = [
                         </li>
                       ))}
                     </ul>
+                  )}
+                  {a.rassurance && (
+                    <p>
+                      <strong>{a.rassurance}</strong>
+                    </p>
                   )}
                   <a class="lien" href="#contact" data-m={mailR} data-s={a.titre}>
                     En parler →
