@@ -5,21 +5,25 @@
  * À compléter avec les spécifications de l'activité.
  */
 export const site = {
-  name: 'Lumenescit',
+  name: 'Carpe Lumen',
   description:
-    'Lumenescit, conseil en organisation et Lean pour les dirigeants : organisations efficientes, équipes actrices.',
+    "Carpe Lumen, conduite du changement et Lean management : mieux fonctionner, avec les moyens dont vous disposez aujourd'hui.",
   tagline: 'Performance durable, travail soutenable',
-  /** Métier écrit en clair (charte V2, 03/12/2026) */
-  metier: 'Conseil en organisation · Lean',
-  mention: 'Organisations efficientes, équipes actrices',
+  /** Métier écrit en clair (décision du 02/01/2027) */
+  metier: 'Conduite du changement · Lean management',
+  /** Bénéfice, titre principal de l'accueil (décision du 02/01/2027) */
+  mention: "Mieux fonctionner, avec les moyens dont vous disposez aujourd'hui.",
+  /** Ce que fait Carpe Lumen, sous le titre (décision du 02/01/2027) */
+  offre:
+    "J'accompagne votre organisation de sa situation actuelle à une situation cible, construite avec vos équipes.",
   /** Signature (charte V2, décision du 18/12/2026 ; remplace l'accroche « Simplifier ce qui vous est complexe : votre entreprise », vécue comme accusatrice) */
   promesse: 'Discerner dans la complexité',
   /** Situation cible : on cible une situation, pas une population (décision du 18/12/2026) */
-  situation: "Quand une bonne journée de travail devient l'exception",
+  situation: "Qu'une bonne journée de travail redevienne la règle",
   /** Ce que fait la méthode, en trois verbes (décision du 18/12/2026) */
   actions: 'rendre visible ce qui bloque, prioriser les actions, faire tenir les décisions',
   owner: 'Karine RENOUIL',
-  role: 'Consultante · Black Belt Lean Management',
+  role: 'Consultante · Black Belt en Lean Management',
   url: 'https://prenouil.github.io/SiteWebKisskud', // À remplacer par le domaine définitif (voir aussi astro.config.mjs)
   locale: 'fr_FR',
   lang: 'fr',

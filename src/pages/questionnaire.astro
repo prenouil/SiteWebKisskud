@@ -594,7 +594,7 @@ const privacy = url('/confidentialite');
       var r = resultat();
       if (endpoint) {
         var donnees = Object.assign({}, d, {
-          _subject: 'Prise de contact Lumenescit – ' + d.nom + (d.entreprise ? ' (' + d.entreprise + ')' : ''),
+          _subject: 'Prise de contact Carpe Lumen – ' + d.nom + (d.entreprise ? ' (' + d.entreprise + ')' : ''),
           questionnaire: r.passe ? 'Passé (refus)' : 'Rempli',
           profil: r.passe ? '' : r.profil,
           confiance: r.passe ? '' : r.confiance,

@@ -2,11 +2,11 @@
 
 /*
  * Charte graphique : couleurs et polices du site.
- * Source : « Charte graphique V2 – lotus-soleil » (projet Lumenescit, 03/12/2026).
+ * Source : « Charte graphique V2 – lotus-soleil » (projet Carpe Lumen, 03/12/2026).
  * Utilisables dans Tailwind via : bg-primary, text-accent, font-heading…
  */
 @theme {
-  /* Charte Lumenescit V2 (03/12/2026) : le bleu pétrole est la seule couleur de base */
+  /* Charte Carpe Lumen V2 (03/12/2026) : le bleu pétrole est la seule couleur de base */
   --color-primary: #0b4a66; /* bleu pétrole : titres, texte courant, fonds foncés */
   --color-primary-light: #1f6f6f; /* sarcelle foncé : textes secondaires (contraste suffisant sur lin) */
   --color-secondary: #2a8c8c; /* sarcelle clair : feuille du lotus, bordures, décor (jamais pour du texte) */
