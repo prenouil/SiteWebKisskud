@@ -48,11 +48,17 @@ const pointsDeDepart = [
 
 type Accompagnement = { id?: string; titre: string; description: string; details?: string[][]; rassurance?: string; precision?: string };
 
-/** Accompagnements rangés sous les trois verbes, comme les points de départ (02/01/2027). */
+/** Accompagnements rangés sous les trois verbes, comme les points de départ, du plus ciblé au plus large dans chaque thème (02/01/2027). */
 const themes: { nom: string; offres: Accompagnement[] }[] = [
   {
     nom: 'Rendre visible ce qui bloque',
     offres: [
+      {
+        id: 'o-besoin',
+        titre: 'Expression et formalisation du besoin',
+        description:
+          'Clarifier ce dont vous avez vraiment besoin, et vous orienter vers le bon professionnel : expert technique, industriel, psychologue…',
+      },
       {
         titre: 'Voir où partent votre temps et votre argent',
         description:
@@ -63,17 +69,15 @@ const themes: { nom: string; offres: Accompagnement[] }[] = [
         ],
         rassurance: 'Pas encore de chiffres ? On les mesure ensemble.',
       },
-      {
-        id: 'o-besoin',
-        titre: 'Expression et formalisation du besoin',
-        description:
-          'Clarifier ce dont vous avez vraiment besoin, et vous orienter vers le bon professionnel : expert technique, industriel, psychologue…',
-      },
     ],
   },
   {
     nom: 'Prioriser les actions',
     offres: [
+      {
+        titre: 'Chantier Lean sur un manque de ressources',
+        description: 'Intervenir dans une équipe qui manque de ressources pour dégager des gains concrets.',
+      },
       {
         titre: 'Faire de votre stratégie un outil de pilotage concret',
         description:
@@ -92,10 +96,6 @@ const themes: { nom: string; offres: Accompagnement[] }[] = [
         ],
         precision:
           "Pour l'étude de marché, je vous oriente vers un spécialiste (via une expression et une formalisation du besoin, si vous le souhaitez).",
-      },
-      {
-        titre: 'Chantier Lean sur un manque de ressources',
-        description: 'Intervenir dans une équipe qui manque de ressources pour dégager des gains concrets.',
       },
     ],
   },
