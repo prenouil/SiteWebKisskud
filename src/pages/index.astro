@@ -46,7 +46,7 @@ const pointsDeDepart = [
   },
 ];
 
-type Accompagnement = { id?: string; titre: string; description: string; details?: string[][]; rassurance?: string };
+type Accompagnement = { id?: string; titre: string; description: string; details?: string[][]; rassurance?: string; precision?: string };
 
 /** Accompagnements rangés sous les trois verbes, comme les points de départ (02/01/2027). */
 const themes: { nom: string; offres: Accompagnement[] }[] = [
@@ -90,6 +90,8 @@ const themes: { nom: string; offres: Accompagnement[] }[] = [
         details: [
           ['Démarche', 'repérer les savoir-faire de vos équipes, puis les remobiliser sur de nouvelles compétences.'],
         ],
+        precision:
+          "Pour l'étude de marché, je vous oriente vers un spécialiste (via une expression et une formalisation du besoin, si vous le souhaitez).",
       },
       {
         titre: 'Chantier Lean sur un manque de ressources',
@@ -300,6 +302,7 @@ const competences = [
                       ))}
                     </ul>
                   )}
+                  {a.precision && <p>{a.precision}</p>}
                   {a.rassurance && (
                     <p>
                       <strong>{a.rassurance}</strong>
